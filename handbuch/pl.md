@@ -1,0 +1,578 @@
+# MediaCenter · Podręcznik · Windows 2.74.2
+
+[Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski**
+
+Naciśnij F1, wybierz podręcznik online i naciśnij Enter, aby otworzyć go w przeglądarce. Tematy pomocy są też dostępne offline. Niektóre obrazy pokazują niemiecki interfejs.
+
+[Najnowsza wersja](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Ceny i licencje](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+
+## Spis treści
+
+- [Pierwsze kroki](#pierwsze-kroki)
+- [Instalacja i aktualizacje](#instalacja-i-aktualizacje)
+- [Telewizja i nagrania](#telewizja-i-nagrania)
+- [Usługi internetowe](#usługi-internetowe)
+- [Własne multimedia i muzyka](#własne-multimedia-i-muzyka)
+- [Sieć i kopie zapasowe](#sieć-i-kopie-zapasowe)
+- [Pobieranie i formaty wideo](#pobieranie-i-formaty-wideo)
+- [Licencje i pomoc](#licencje-i-pomoc)
+
+## Pierwsze kroki
+
+![W menu F1 wybrano podręcznik online. Pod listą znajdują się przyciski otwierania i zamykania.](bilder/f1-pl.png)
+
+### Kreator konfiguracji
+
+F1 · Kreator konfiguracji
+
+Każdy krok jest opcjonalny. Klawiszem Tab przejdź do pól. Wybierz „Zapisz i kontynuuj”, aby zastosować zmiany, lub „Pomiń krok”, aby zachować poprzednie wartości. Esc zapamiętuje pozycję.
+
+Naciśnij Esc lub wybierz Wznów później przez F1, aby od razu korzystać z MediaCenter. Otwórz kreator ponownie klawiszem F1. Opcja Wznów przy następnym uruchomieniu otwiera kreator jednorazowo przy kolejnym starcie. Jeśli kreator jest wyświetlany przy każdym uruchomieniu, F1 działa w dowolnym momencie.
+
+Po powrocie możesz wznowić od ostatniego kroku lub zacząć od początku. Zapisane ustawienia pozostaną bez zmian. Zakończ usuwa tylko zapamiętaną pozycję. Jeśli źródło nie jest już dostępne, wrócisz do wyboru źródeł.
+
+Zaznacz źródła spacją i zapisz wybór, aby zobaczyć odpowiednie kroki. Dla Vu+ wybierz opcję M3U i Enigma2. Odznaczenie źródła zachowuje konto i zapisane treści.
+
+Z wersji Free można korzystać bez zakupu. Tutaj możesz poprosić o licencję próbną lub aktywować Pro. Po aktywacji przejdź do opcji Wybierz źródła, aby włączyć dodatkowe źródła. Abonamenty usług są oddzielne.
+
+![Wybierz krok po lewej i zaznacz źródła po prawej. Na dole możesz zapisać zmiany lub pominąć krok.](bilder/setup-pl.png)
+
+### Obsługa
+
+Strzałki wybierają sekcje; Prawo rozwija, Lewo zwija. Tab przechodzi do listy, Shift+Tab wraca. Enter odtwarza; klawisz menu kontekstowego otwiera działania. F6 zmienia grupę kontrolek. Odczytywanie pozycji na listach włączysz w ustawieniach dostępności. Enter uruchamia przyciski i rozwija lub zwija gałęzie drzewa. Po kategoriach i treściach Tab dociera także do pozostałych przycisków. Ctrl+F wyszukuje we wszystkich kartach ustawień. Wybierz wynik strzałkami i naciśnij Enter, aby przejść do ustawienia. W sekcji Ogólne → Odtwarzanie możesz włączyć automatyczne odtwarzanie podczas nawigacji.
+
+![F1 otwiera pomoc, F2 diagnostykę, a F6 przechodzi do następnej grupy elementów.](../bilder/tastenkuerzel.png)
+
+### Wprowadzanie głosowe
+
+Naciśnij Ctrl+Shift+M lub rozpocznij dyktowanie. Mów po komunikacie, popraw tekst i naciśnij Enter, aby wykonać polecenie lub wypełnić pole wyszukiwania. Ponownie naciśnij Enter, aby szukać online. Wybierz tryb wyszukiwania, aby podyktować słowo takie jak Pauza. Esc anuluje.
+
+W ustawieniach dostępności włącz ciągły nasłuch. Powiedz „Media Center pauza” lub „Media Center szukaj”. Polecenia działają od razu. Ctrl+Shift+F8 wstrzymuje lub wznawia nasłuch. Wyłącz go w ustawieniach. Okna dialogowe wstrzymują nasłuch. Sterowanie odtwarzaniem w tle wymaga oddzielnej zgody. Inne głosy mogą uruchamiać polecenia. Rozpoznawanie lokalne Windows w języku aplikacji bez zapisu dźwięku.
+
+### Porządkowanie drzewa nawigacji
+
+Przeciągnij element przed inny element lub za nim w tej samej grupie. Możesz też nacisnąć Shift+F10 i przenieść pozycję w górę, w dół, na początek lub na koniec. Możesz również zmienić kolejność grup głównych. Kolejność jest zapisywana. Przywracanie dotyczy tylko wybranej grupy.
+
+### Separatory, źródła i składniki
+
+F6 przełącza grupy. W grupie separatorów Tab przechodzi do następnego widocznego separatora. Strzałki w lewo i w prawo zmieniają szerokość, a w górę i w dół wysokość paneli ułożonych jeden nad drugim. NVDA odczytuje położenie. Przy pierwszym uruchomieniu zaznaczone są wszystkie źródła dostępne w ramach licencji. Źródła internetowe otwierają przeglądarkę po otwarciu pozycji. Wybierz TSDuck do wyszukiwania lokalnych tunerów. Każdy etap jest ogłaszany raz, a następnie podawane są dostępne wartości procentowe. Przycisk „Odczytaj postęp” podaje pełny stan.
+
+Odczyt postępu działa też przy samych ważnych komunikatach. Lokalna analiza zdjęć podaje łączny postęp pobierania.
+
+### Ustawianie komunikatów w drzewie nawigacji
+
+W sekcji Ustawienia → Dostępność wybierz pozycję, poziom, oba komunikaty lub brak komunikatów dodatkowych. Grupy główne znajdują się na poziomie 1. Naciśnij strzałkę w prawo, aby rozwinąć grupę, a potem strzałkę w dół, aby przejść do pierwszego elementu poziomu 2. Pozycja uwzględnia tylko widoczne elementy tej samej grupy. Pozostałe listy mają osobne ustawienie.
+
+![Wybrano aktywny czytnik ekranu i krótkie komunikaty. Pola wyboru pozwalają włączyć opisy programów i filmów.](bilder/options-pl.png)
+
+![Wybrano krótkie komunikaty i ścieżkę z audiodeskrypcją.](../bilder/barrierefreiheit.png)
+
+### Komunikaty pod panelem informacji
+
+Opis pozostaje widoczny. Pasek stanu i odczyt głosowy pozostają bez zmian.
+
+- Tylko błędy i krytyczne ostrzeżenia
+- Także ważne komunikaty
+- Wszystkie komunikaty
+- Bez powiadomień
+
+#### Czytaj informacje o audycjach w przewodniku i telewizji na żywo
+
+Czytaj opisy filmów, seriali i odcinków
+
+Zatrzymaj się na pozycji, aby usłyszeć dostępny opis.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Instalacja i aktualizacje
+
+### Ręczna aktualizacja w systemie Windows
+
+Instalator pokazuje wersję zainstalowaną i nową. Strzałkami wybierz aktualizację albo nową kopię przenośną w osobnym folderze. Naciśnij Tab i Enter, aby przejść dalej.
+
+Aktualizacja zachowuje folder, bazę danych i ustawienia. Wybierz Nie, aby zaktualizować tylko MediaCenter. Tak aktualizuje również narzędzia instalatora dla wszystkich użytkowników. Inne aplikacje mogą z nich korzystać nawet po usunięciu MediaCenter.
+
+### Folder instalacji
+
+Instalator x64 używa %ProgramFiles%; dane są w %AppData%\BarrierefreiesMediaCenter. Przenośnie pozostają przy programie. DPAPI chroni wrażliwe pola konta Windows; do migracji użyj eksportu z hasłem. Podmieniaj bazę po zamknięciu aplikacji.
+
+### Licencja / Aktualizacje programu
+
+Przycisk licencji na ekranie głównym pokazuje edycję i otwiera ustawienia licencji. W sekcji Ustawienia → Aktualizacje można włączyć sprawdzanie aktualizacji przy uruchamianiu. Free otwiera stronę pobierania. W Pro „Aktualizuj teraz” instaluje sprawdzoną aktualizację w bieżącym folderze i ponownie uruchamia MediaCenter, także w wersji przenośnej. Aby przerwać pobieranie aktualizacji, naciśnij Esc, wybierz Anuluj lub zamknij okno. Dotychczasowa wersja pozostanie zainstalowana. Pobieranie można rozpocząć ponownie.
+
+### Wybór kanału i linii wersji
+
+W ustawieniach ogólnych wybierz wersje stabilne lub uwzględnij wersje beta i kandydackie. Możesz pozostać przy bieżącej linii wersji. Wybór dotyczy sprawdzania przy uruchomieniu i ręcznego wyszukiwania. Po opuszczeniu kanału beta zostanie zaproponowana kolejna zgodna wersja stabilna.
+
+### Microsoft Edge WebView2
+
+Instalator i MediaCenter sprawdzają środowisko wbudowanych odtwarzaczy, takich jak Spotify i Joyn. Wybierz „Zainstaluj WebView2”, „Później” lub Esc. Pobranie ze strony Microsoft wymaga internetu. Nawet w trybie przenośnym środowisko jest instalowane w systemie Windows.
+
+Naciśnij F2 i wybierz „Microsoft Edge WebView2”, aby sprawdzić stan i wersję. W razie braku naciśnij Enter lub przycisk instalacji. Kontrola zostanie powtórzona. Napraw MediaCenter, jeśli brakuje pliku ładującego lub jest on uszkodzony.
+
+### Aktualizacje programów dodatkowych
+
+W ustawieniach aktualizacji wybierz odstęp od 1 do 365 dni. Domyślnie jest to 7 dni. Możesz też sprawdzać przy każdym uruchomieniu i po aktualizacji MediaCenter. Wybierz pytanie przed instalacją, automatyczną instalację, same powiadomienia lub instalację automatyczną tylko po aktualizacji MediaCenter. Później lub Esc odkłada instalację. Uruchom ją później w oknie wersji i postępu. Automatyczna instalacja pomija brakujące programy, pliki zarządzane ręcznie i instalator VLC. Po zakończeniu odczyt postępu podaje wykryte wersje.
+
+### Brakujące programy dodatkowe
+
+Zaznacz brakujące narzędzia przy starcie i potwierdź. Bez potwierdzenia nie ma pobierania. F2 pokazuje diagnostykę i wersje. Fokus przechodzi bezpośrednio do wyników. Naciśnij Esc raz, aby wrócić do głównego okna. Dodatkowe wskazówki dla czytnika ekranu można wyłączyć w sekcji Ustawienia → Dostępność. F4 sprawdza TMDB i SubDL; zmienione klucze wracają do Nie sprawdzono. Błędy sieci odróżniono od złych kluczy. Kontrola pokazuje zainstalowane i brakujące narzędzia.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Telewizja i nagrania
+
+### Telewizja i dostawcy
+
+Xtream pobiera XMLTV zwykle co dwanaście godzin. Program i archiwum działają lokalnie. Menu nadawców publicznych wyszukuje bieżącą audycję w mediatece, opcjonalnie z audiodeskrypcją. Sprawdź zgodność wersji. Aktywni dostawcy są pokazywani osobno; wspólny widok jest opcjonalny w ustawieniach.
+
+### Enigma2 (Vu+ / OpenWebif)
+
+Włącz OpenWebif na odbiorniku i połącz go z siecią domową. Podaj adres i sprawdź kanały przed zapisaniem. Kanały TV i radiowe pochodzą z bukietów. Nagrania są zapisywane na komputerze. Timery odbiornika pozostają bez zmian.
+
+Podaj np. http://vuplus.local lub adres IP. Niestandardowy port WWW dopisz do adresu. Port strumienia to zwykle 8001. Bez XMLTV używany jest przewodnik OpenWebif. Używaj tylko w zaufanej sieci domowej. HTTP przesyła dane logowania bez szyfrowania, również w przypadku strumieni z uwierzytelnianiem.
+
+### Zapisywanie widoku i ustawienia mowy
+
+W sekcji Live-TV otwórz „Live-TV-Ansicht anpassen”. Podaj procentową szerokość nawigacji i obrazu. Zero ukrywa obraz. Zapisz widok. Oddzielnie wybierz dane widoczne na ekranie i odczytywane przez NVDA, na przykład bieżący program i pozostały czas.
+
+![Po lewej nawigacja, pośrodku grupy, a po prawej dwanaście kanałów. Wybrano Welt der Berge.](../bilder/live-tv.png)
+
+### Poruszanie się po przewodniku
+
+W sekcji Live-TV otwórz „Programmraster”. Wybierz ulubione kanały i godzinę 20:15. Strzałki w górę i w dół zmieniają kanał dla tej samej godziny, a w lewo i w prawo zmieniają audycję. Enter otwiera opcje oglądania na żywo lub nagrania trwającej albo przyszłej audycji. Naciśnij Escape, aby wrócić.
+
+### Multiview i własna pora wieczorna (Pro)
+
+Zaznacz spacją od dwóch do czterech kanałów i otwórz Multiview. Wybierz dźwięk cyfrą od 1 do 4. Escape zamyka strumienie. W przewodniku opcja „Primetime einstellen (Pro)” zapisuje preferowaną godzinę. Domyślna godzina to 20:15.
+
+### Program i nagrania
+
+Otwórz Program i nagrania w programie TV lub PVR. Shift+F10 otwiera działania. Wyszukiwanie obejmuje lokalny program oraz wczytane audycje Zattoo, waipu.tv i Joyn. Powtórki mają ten sam tytuł. Audiodeskrypcja wymaga oznaczenia.
+
+Spacją zmień wybór przed potwierdzeniem. Kalendarz pozwala anulować przyszłe pojedyncze nagrania. Sprawdź zewnętrzne zmiany u dostawcy. Dziennik zawiera 500 działań. Ponowienie najpierw sprawdza stan. Joyn służy tylko do odczytu.
+
+Pozostaw MediaCenter otwarte i wczytaj kanały. Wybierz 5, 10, 15 lub 30 minut przed emisją. Opcjonalne przełączenie następuje w chwili przypomnienia. Dostosuj listę boczną, widok i komunikaty w opcjach programu.
+
+### Program obok kanałów i planowanie wielu nagrań
+
+W Zattoo i waipu.tv widok „Teraz” pokazuje również następną audycję, jeśli dane są dostępne. Widok wieczorny korzysta z ustawionej godziny. Wybierz „Pokaż program obok kanałów”. Tab przenosi do programu, a Esc z powrotem do kanałów. Program Joyn jest tylko do odczytu.
+
+Po zaznaczeniu audycji Enter otwiera podsumowanie. Zaznacz audycje spacją. Użyj Shift+F10 lub Tab, aby zaplanować zaznaczone audycje. Sprawdź kanał, datę i godzinę, a następnie potwierdź. W panelu bocznym Shift+Tab przenosi do kanałów, a Tab do programu wybranego kanału. Zaznaczenia pozostają po zmianie kanału. Shift+F10 pozwala odznaczyć wszystkie audycje. Esc zamyka panel i usuwa zaznaczenia. Wynik pojawi się przy każdej audycji. Przed ponowną próbą sprawdź niepotwierdzone zlecenia u dostawcy. Wybór wielu audycji jest dostępny również w lokalnym przewodniku, siatce i wyszukiwarce programu.
+
+### Nagrania
+
+W nagraniach PVR spacja zaznacza wiersz. Ctrl+A zaznacza widoczne wiersze, a Ctrl+Shift+A usuwa zaznaczenia. Menu kontekstowe pozwala anulować, usunąć lub przekonwertować odpowiednie nagrania. Usunięcie plików lokalnych wymaga osobnego wyboru. Informacje z przewodnika pozostają zapisane we wpisie.
+
+### Seriale i archiwa
+
+Enter otwiera odcinki. Escape lub Backspace wraca do poprzedniej listy. Spacja zaznacza seriale lub odcinki, a Alt+D dodaje je do kolejki. Na końcu listy przewiń dalej, aby pobrać kolejne wyniki. Rozmiar strony ustawisz w ustawieniach źródeł. Otwórz grupę, aby poznać liczbę odcinków.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Usługi internetowe
+
+### Media online
+
+Mediateki i YouTube otwierają przegląd. Wyszukaj lub wpisz adres. Więcej działań zawiera logowanie i narzędzia. Wybrany plik cookies umożliwia obsługiwane treści konta; potwierdzony dostęp jest pokazywany. Logowania przeglądarki nie są odczytywane automatycznie.
+
+### Kategoria / nadawca
+
+Kategorie są po lewej, a treści po prawej. Enter lub kliknięcie otwiera kategorię. Tab przechodzi do treści, a Shift+Tab wraca. Można sprawdzić stan logowania. Wymagany jest plik cookies; logowanie w przeglądarce nie jest importowane automatycznie.
+
+### waipu.tv
+
+Włącz waipu.tv na liście źródeł (F4). W sekcji Media online → waipu.tv wybierz kanały, ulubione, nagrania lub listę do obejrzenia. Enter wczytuje listę. Zaloguj się w osobnym oknie, jeśli to konieczne. Tab zmienia pole, Alt+F4 anuluje. Po zalogowaniu wrócisz do listy. Wybierz kanał strzałkami i naciśnij Enter. Kanał jest odtwarzany w obszarze wideo MediaCenter. Fokus pozostaje na liście. Ponownie naciśnij Enter lub użyj przycisków odtwarzania, aby wstrzymać lub wznowić, jeśli pozwala na to pakiet. Głośność, zatrzymanie i pełny ekran (F11) działają jak zwykle. „Zarządzaj w waipu.tv” otwiera stronę. Na niej F6 prowadzi do przycisku „Wróć do MediaCenter”. Esc wraca do sekcji. Menu kontekstowe pozwala odświeżyć listę lub otworzyć sekcję w waipu.tv. Na wspólnym komputerze wyloguj się w odtwarzaczu przed zamknięciem. Naciśnij F5 w drzewie lub na listach, aby sprawdzić stan logowania. Ctrl+F5 odświeża bieżącą listę. Shift+F10 otwiera menu kontekstowe dostępnych działań. Stan dotyczy logowania w MediaCenter. Dostępne kanały zależą od pakietu.
+
+### Zattoo
+
+Włącz Zattoo na liście źródeł (F4). W sekcji Media online → Zattoo wybierz kanały, ulubione kanały lub nagrania. Naciśnij Enter, aby wczytać listę. W razie potrzeby zaloguj się bezpośrednio w Zattoo. Tab zmienia pole, a Alt+F4 anuluje logowanie. Wybierz pozycję strzałkami i naciśnij Enter. Esc wraca do sekcji. Ta funkcja jest w fazie testów. Listy zależą od odtwarzacza internetowego i pakietu. Opcja „Zarządzaj w Zattoo” pozwala sprawdzić wybór i wylogować się na współdzielonym komputerze. F6 przenosi do przycisku powrotu do MediaCenter. Naciśnij F5 w drzewie lub na listach, aby sprawdzić stan logowania. Ctrl+F5 odświeża bieżącą listę. Shift+F10 otwiera menu kontekstowe dostępnych działań. Stan dotyczy logowania w MediaCenter. Dostępne kanały zależą od pakietu.
+
+### Zattoo · waipu.tv · Program kanału (EPG)
+
+Wybierz kanał lub ulubioną stację w Zattoo albo waipu.tv. Naciśnij Shift+F10 i wybierz Program kanału (EPG). Strzałkami w górę i w dół wybierz audycję. Klawiszem Tab przejdziesz do bieżącej audycji, wybranej pory wieczornej i wyboru dnia. Dzień zaczyna się o godzinie 4. Dostępne godziny zależą od dostawcy. Enter otwiera opcje nagrywania. Zlecenie jest wysyłane dopiero po potwierdzeniu. Esc zamyka okno.
+
+### Zattoo · waipu.tv · Zarządzaj nagraniami
+
+Na liście kanałów lub ulubionych wybierz Teraz lub Najlepszy czas antenowy. Zattoo i waipu.tv podają audycję i godziny rozpoczęcia oraz zakończenia. Domyślna godzina w programie TV to 20:15. W wersji Pro można ją tam zmienić. Joyn przechodzi do audycji, jeśli jest w programie. W Zattoo i waipu.tv możesz również ustawić godzinę za pomocą Shift+F10.
+
+Naciśnij Shift+F10, aby zaplanować nagranie lub zarządzać nagraniami. Wybierz audycję i, jeśli to możliwe, odcinek lub cały serial. Potwierdź wybór. Dostawca przechowuje nagrania zależnie od pakietu i praw danego kanału. Jeśli brakuje opcji, otwórz odtwarzacz. F6 pozwala wrócić. Odśwież nagrania za pomocą Ctrl+F5.
+
+W sekcji Nagrania naciśnij Enter, aby odtworzyć dostępne nagranie. Spacją zaznacz nagrania do kolejki. Jeśli waipu.tv wyświetla kilka odcinków, wybierz jeden lub naciśnij Esc, aby anulować. W przypadku zaplanowanych nagrań Enter otwiera zarządzanie. Skrót Shift+F10 pozwala również zarządzać ukończonymi nagraniami. Obaj dostawcy umożliwiają odtwarzanie nagrań online bez pobierania plików.
+
+### Spotify, Audible, Amazon Music, Joyn
+
+Naciśnij F4 i wybierz opcję Wybierz źródła mediów, aby włączyć serwisy. W sekcji Media online wybierz serwis. W razie potrzeby zaloguj się przez Zarządzaj, naciśnij F6 i wybierz Powrót do MediaCenter. Lista wczytuje się po zalogowaniu bez eksportowania danych. Wybierz po lewej Moja biblioteka, Polubione utwory lub Telewizja na żywo w Joyn. Enter wczytuje listę po prawej. Wyszukiwanie filtruje wczytane elementy. Drzewo nawigacji pokazuje stan logowania. F5 sprawdza ten stan, a Ctrl+F5 odświeża listę. Strona główna – Polecane zawiera widoczne propozycje serwisu, które mogą być publiczne. Gdy komunikat zasłania listę, otwórz go klawiszem Enter i wróć za pomocą F6 i opcji Powrót do MediaCenter. Opcja Wczytaj więcej elementów dodaje kolejną stronę, jeśli jest dostępna. Enter otwiera serial lub rozpoczyna, wstrzymuje i wznawia odtwarzanie. Shift+F10 otwiera menu. Esc usuwa filtr lub cofa. Lista online jest tymczasowa. Zapisz bieżącą stronę zapisuje lokalny link. Delete usuwa tylko lokalne linki. Dostępność zależy od serwisu i abonamentu.
+
+Naciśnij Enter na wykonawcy, albumie lub liście odtwarzania, aby wyświetlić zawartość. Naciśnij Enter na utworze, aby go odtworzyć. Esc cofa o jeden poziom. Wybierz „Zaloguj się do Joyn”. W telewizji na żywo wybierz kanał i naciśnij Shift+F10, aby otworzyć „Pokaż program TV (EPG)”. Ctrl+strzałka w górę lub w dół zmienia głośność. W Spotify i Amazon Music naciśnij Enter na wykonawcy, aby otworzyć listę. Shift+F10 i Odtwórz bezpośrednio uruchamiają pierwszy dostępny utwór. W Joyn wybierz sezon, jeśli jest dostępny, a następnie odcinek. W Ustawienia → Ogólne → Odtwarzanie możesz wyłączyć automatyczne odtwarzanie kolejnych utworów i płyt audio CD oraz włączyć je oddzielnie dla seriali. Gdy odtwarzacz zgłosi koniec, rozpocznie się kolejna pasująca pozycja z wczytanej listy. Masz dziesięć sekund na anulowanie odcinka klawiszem Esc. Niektóre chronione odtwarzacze nie zgłaszają końca.
+
+Po rozpoczęciu odtwarzania klawiszem Enter poruszaj się po liście strzałkami w górę i w dół. Jeśli odtwarzacz na to pozwala, przewijaj do przodu za pomocą Alt+Strzałka w prawo lub do tyłu za pomocą Alt+Strzałka w lewo. Możesz też użyć osi czasu lub menu kontekstowego. Czytnik ekranu odczyta nową pozycję po jej potwierdzeniu przez usługę.
+
+Listy z różnymi typami treści można filtrować według kategorii. Joyn grupuje kanały w mediatekach. RTL+ oferuje też dostępne treści, dokumenty, podcasty i audiobooki. Odtwarzanie zależy od konta. Samodzielnie decydujesz o komunikatach i plikach cookie. Logowanie Google odbywa się w domyślnej przeglądarce.
+
+![Po lewej sekcje Spotify, po prawej cztery utwory. Fokus znajduje się na Am Fluss.](../bilder/spotify-listen.png)
+
+### YouTube – publiczne filmy
+
+W wersji Free można włączyć YouTube przy wyborze źródeł, a następnie wyszukiwać i odtwarzać publiczne filmy bez logowania. Logowanie przez Google, własne playlisty, subskrypcje kanałów i historia konta YouTube wymagają Pro. Brakujące narzędzia są proponowane jednorazowo przy uruchomieniu. Sprawdzanie można powtórzyć w menu dodatkowych działań.
+
+### Logowanie do YouTube i otwieranie własnych playlist
+
+W sekcji YouTube zaloguj się przez Google w przeglądarce, aby zobaczyć subskrypcje, playlisty i nowe filmy. Enter otwiera wybraną pozycję. Shift+Tab wraca do kategorii. Subskrypcję YouTube anulujesz w menu kontekstowym. Listy YouTube są krótko przechowywane w pamięci podręcznej; historią i subskrypcją można zarządzać na oficjalnych stronach.
+
+### Dostępność usług
+
+Naciśnij F2 i znajdź Dostępność usług, aby sprawdzić ostatnią udaną synchronizację i dostępność funkcji YouTube, Zdjęć Google, Dysku Google, Spotify, Audible, Amazon Music, Joyn, waipu.tv i Zattoo. Dostępność jest niezależna od logowania i abonamentu. Podczas korzystania aplikacja sprawdza stan mniej więcej co pięć minut bez wysyłania do sklepu danych konta ani licencji. Bez połączenia obowiązuje ostatni potwierdzony stan.
+
+Przerwa dotyczy nowych żądań. Trwające odtwarzanie, zapisane logowania, publiczne wyszukiwanie w YouTube i pliki lokalne pozostają dostępne. F5 podaje przyczynę, jeśli ją podano. Przewidywane zakończenie jest orientacyjne. Zaplanowana przerwa kończy się automatycznie. Godziny są zgodne z czasem komputera.
+
+Nagrania i zatwierdzone kopie zapasowe odłożone z powodu przerwy pozostają na komputerze. Po wznowieniu usługi i udanej synchronizacji otwarta aplikacja przesyła je na to samo konto Dysku Google. Jeśli zmieni się plik, konto lub miejsce docelowe, sprawdź zadanie. W przypadku innych błędów ponów przesyłanie nagrania.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Własne multimedia i muzyka
+
+### Moja biblioteka
+
+Wybierz źródła przez F4. Ukrywanie zachowuje dane. Ukończone i sprawdzone pobrania trafiają do biblioteki i opuszczają kolejkę. Kategorie zmienisz w menu kontekstowym. Nieudane pobrania pozostają do ponowienia.
+
+### Media lokalne, Chromecast i nawigacja
+
+Odcinki są pogrupowane według seriali. Enter otwiera odcinki. Escape wraca do serialu, potem do drzewa. Zmień kategorię w menu kontekstowym bez przenoszenia plików.
+
+Wybierz plik lub odcinek, naciśnij Shift+F10 i wybierz Chromecast (Pro) oraz urządzenie w tej samej prywatnej sieci IPv4. Transmisja nie jest szyfrowana. Pozostaw MediaCenter otwarte i zakończ przyciskiem Stop. FFmpeg konwertuje pliki MKV podczas odtwarzania bez możliwości przewijania.
+
+Ctrl+Alt+strzałka w górę lub w dół przenosi element w grupie. Menu kontekstowe podaje cel. Skróty można zmienić. W Zdjęciach Enter pokazuje dostępne dane aparatu i obiektywu.
+
+Klawisz Delete otwiera okno usuwania. Pierwsza opcja zachowuje oryginał. Dla plików lokalnych można wybrać Kosz systemu Windows. Może to mieć wpływ na inne synchronizowane urządzenia. Escape anuluje.
+
+### HörMal, podcasty i DAISY
+
+Free obejmuje DAISY i HörMal, w tym SICHTBAR. Dział Podcasty wymaga wersji Pro.
+
+W mediach online znajdziesz wydarzenia i transmisje HörMal oraz SICHTBAR. Enter otwiera sekcję lub odtwarza odcinek. Esc cofa. W podcastach Enter wyszukuje w Apple Podcasts. Prywatne linki wpisuj tylko w oknie Dodaj kanał RSS. Spacja oznacza publiczne odcinki do pobrania. Shift+F10 otwiera menu kontekstowe.
+
+Konto wczytuje subskrypcje z Nextcloud z GPodder Sync lub z gPodder. Zmiany pozostają lokalne. Postęp nie jest synchronizowany. Kanały prywatne nie obsługują pobierania ani Chromecast. Zapisane dane logowania są powiązane z kontem Windows.
+
+W Moja biblioteka → DAISY otwórz ZIP lub wybierz ncc.html bądź plik OPF w folderze z nagraniami. Z lewej wybierz spis treści, strony lub zakładki, a z prawej pozycję. Enter rozpoczyna odtwarzanie. Otwórz ponownie tę książkę, aby kontynuować.
+
+Dla osobistych odnośników pozostaw zaznaczoną opcję Prywatny kanał RSS. Dane logowania zawsze oznaczają kanał prywatny. Przed otwarciem podcastu lista pokazuje serwer i numer. Dodaj zakładkę podczas słuchania książki DAISY i usuń ją w menu kontekstowym. Do wypożyczania użyj oficjalnych usług dzb lesen.
+
+Otwórz DBSV-Inform w przeglądarce, zaloguj się i pobierz wydanie DAISY, jeśli jest dostępne. Wybierz Otwórz książkę DAISY, a następnie plik w folderze Pobrane.
+
+W HörMal opcja „Więcej wydarzeń” dodaje kolejne terminy na końcu listy i zaznacza pierwsze nowe wydarzenie. Strzałka w górę wraca do poprzedniego terminu.
+
+Jeśli nie otwarto książki, Tab przenosi z drzewa do przycisku otwierania książki DAISY. Rozdziały i zakładki pokazują numer strony, jeśli książka zawiera znaczniki stron. Przycisk za listą i menu kontekstowe pozwalają wstrzymać lub wznowić odtwarzanie. Aby odtworzyć inny element, zaznacz go.
+
+![Książka DAISY zawiera rozdziały i numery stron. Wybrano Die alte Wassermühle na stronie 11.](../bilder/daisy.png)
+
+![HörMal porządkuje wydarzenia według daty. Ostatnia pozycja wczytuje kolejne wydarzenia.](../bilder/hoermal.png)
+
+![Po lewej subskrypcje, a po prawej dwa odcinki zaznaczone do pobrania.](../bilder/podcasts.png)
+
+### Odtwórz lub zapisz płytę audio CD
+
+W sekcji Pobieranie wybierz Odtwórz lub zapisz płytę audio CD. Wybierz napęd, a następnie Otwórz płytę audio CD. Tytuł, wykonawcę, album, rok i gatunek można wpisać bez dostępu do sieci. Wyszukiwanie w MusicBrainz jest opcjonalne.
+
+Jeśli płyta i napęd obsługują CD-Text, MediaCenter odczyta z płyty nazwę albumu, tytuły i wykonawców oraz gatunek, jeśli jest zapisany jako tekst. Automatyczne wyszukiwanie w MusicBrainz uzupełnia brakujące informacje. Ręczne wyszukiwanie pozwala zastąpić dane z płyty. Własne zmiany zostaną zachowane.
+
+Free zapisuje MP3 z przepływnością 320 kbit/s i tagami ID3. Inne formaty i ustawienia jakości są dostępne w Pro.
+
+Pro – Wybierz przepływność w polu Jakość. Domyślne wartości to 320 kbit/s dla MP3 z ID3v2.3, 510 kbit/s dla Opus ze zmienną przepływnością i 512 kbit/s dla AAC w M4A. FLAC jest bezstratny na każdym poziomie. Silniejsza kompresja może wymagać więcej czasu. Domyślny poziom to 12. Wybór dla danego formatu zostaje zapamiętany do zamknięcia okna.
+
+Wyszukaj teraz w MusicBrainz sprawdza jedną płytę. Wyszukiwanie automatyczne jest domyślnie wyłączone. Po włączeniu obejmuje bieżącą płytę i kolejne aż do odznaczenia pola. MusicBrainz otrzymuje identyfikator obliczony na podstawie pozycji utworów. Dźwięk i wpisane dane pozostają na komputerze.
+
+Jeden wynik uzupełnia dostępne informacje o albumie, wykonawcy, roku i tytułach. Jeśli jest kilka wyników, wybierz wydanie i naciśnij Użyj tego wydania. Własne zmiany zostają zachowane. Dane można wpisać bez internetu, także gatunek i wykonawców utworów. Początkowo zaznaczone są wszystkie utwory. Spacja zmienia zaznaczenie. Tab przechodzi do tytułu, a potem wykonawcy. Shift+Tab wraca. Wybierz Zapisz zaznaczone utwory i folder. Numeracja jest automatyczna.
+
+Aby wyszukać tytuły, MetaBrainz Foundation rejestruje identyfikator płyty, adres IP i wersję programu. Dźwięk i wpisane dane pozostają na komputerze. Automatyczne wyszukiwanie można tu w każdej chwili wyłączyć. https://metabrainz.org/privacy Wybierz „Przeszukaj lokalną bazę płyt CD …” i wskaż utworzony osobno plik MusicBrainz-CD.sqlite. Przeszukiwany jest tylko ten plik. Aby pracować bez sieci, wyłącz automatyczne wyszukiwanie online. Enter odtwarza lub wstrzymuje. Spacja zaznacza utwory do zapisania. Tab pozwala zmienić tytuł.
+
+Dla płyty CD w napędzie lub obrazu BIN/CUE otwórz menu listy utworów za pomocą Shift+F10, klawisza Menu lub prawego przycisku myszy. Możesz sterować odtwarzaniem, zaznaczać utwory, edytować tytuł i wykonawcę oraz zapisać jeden utwór lub wszystkie zaznaczone. Esc wraca do listy.
+
+Przed zapisem sprawdź format i jakość w tym samym oknie. W Pro możesz zmienić oba ustawienia. W Free widoczny jest format MP3 z przepływnością 320 kbit/s. Wybierz folder i potwierdź. Anulowanie wyboru folderu przywraca ustawienia. Esc wraca do listy bez zmiany zaznaczeń. Na liście Esc wraca do MediaCenter.
+
+W sekcji Moja biblioteka opcja Płyta audio CD otwiera napęd lub obraz BIN/CUE także w wersji Free. Aby ukryć tę pozycję, naciśnij F4 i zmień wybór źródeł. Po włączeniu lokalnych multimediów opcja DVD i Blu-ray otwiera niezabezpieczone płyty i obrazy ISO/IMG. Filtr Muzyka pokazuje pliki audio. Naciśnij Enter, aby przejść z drzewa do listy. Strzałkami wybierz czynność lub obraz i naciśnij Enter. Escape przywraca fokus do drzewa.
+
+![Zaznaczono utwory 2 i 4. Pod listą można zmienić nazwę.](../bilder/audio-cd-titelliste.png)
+
+![Podsumowanie pokazuje dwa utwory Opus ze zmienną przepływnością 384 kbit/s.](../bilder/audio-cd-speichern.png)
+
+### Obsługa DVD i Blu-ray klawiaturą
+
+W mediach lokalnych naciśnij Enter na niezabezpieczonym obrazie ISO lub IMG. Listy wymagają mpv. Strzałkami wybierz tytuł. Enter rozpoczyna lub wstrzymuje odtwarzanie. Tab zmienia listę, a Enter wybiera rozdział, ścieżkę dźwiękową lub napisy. Esc wraca do tytułów. Spacja zaznacza tytuły do konwersji. Lokalne rozpoznawanie tekstu menu może być niepełne.
+
+W mediach lokalnych wybierz Otwórz napęd optyczny. Włóż niezabezpieczoną płytę DVD lub Blu-ray, wybierz napęd i otwórz płytę. Zaznacz tytuły spacją i wybierz Zapisz tytuły bezpośrednio jako MKV, aby skopiować je bez kodowania. Aby zapisać całą płytę, wybierz Zapisz DVD lub Blu-ray jako ISO w pierwszym oknie.
+
+### Wybierz dźwięk i napisy
+
+Jakość i język są wybierane automatycznie; inne ścieżki wybierzesz w menu kontekstowym. Ustawienia pobierania oferują audiodeskrypcję i dostępne języki. Odczyt napisów początkowo jest wyłączony; Alt+U go włącza. Napisy obrazkowe wymagają tekstu lub OCR.
+
+### Zdjęcia i albumy (Pro)
+
+Otwórz Moja biblioteka → Zdjęcia. Jeśli brakuje tej pozycji, włącz Zdjęcia w wyborze źródeł multimediów. Wybierz album strzałkami. Tab lub Enter przenosi do zdjęć. Enter otwiera informacje o zdjęciu. Escape cofa o jeden poziom.
+
+Na liście zdjęć naciskaj Tab, aż przejdziesz do odpowiedniego separatora. Strzałki w lewo i w prawo zmieniają szerokość kolumn. Czytnik ekranu podaje procentowy udział albumów, zdjęć i podglądu. Escape wraca do listy zdjęć. Szerokości są zapisywane.
+
+Na zdjęciu naciśnij klawisz menu kontekstowego lub Shift+F10 i wybierz opis za pomocą AI. W razie potrzeby zainstaluj lokalną AI. Alt+I pozwala ponownie odczytać wynik. Menu zawiera też ulubione, albumy i pokaz slajdów.
+
+Rozwiń Zdjęcia strzałką w prawo. Ctrl+E edytuje szczegóły. Ctrl+Shift+F łączy filtry. Nadaj nazwę wyszukiwaniu, aby utworzyć inteligentny album. Ctrl+Shift+P ustawia komunikaty i pokaz slajdów. Shift+F10 otwiera zadania dla zdjęcia, widoku lub kolekcji. Grupowanie twarzy wymaga zgody. Wyłączenie usuwa cechy twarzy i nazwy grup. Lokalizacja jest przybliżona. Kosz zachowuje oryginały. Możesz wyeksportować kopię PNG bez metadanych.
+
+Analiza odbywa się lokalnie. Dodaj obsługę GPU do zainstalowanego modelu. W razie potrzeby zadanie przejmie CPU. Importuj z folderów PC lub NAS, WebDAV, Immich, Zdjęć Google lub OneDrive. Kopie zachowują metadane.
+
+Gdy zlecisz opisanie kilku zdjęć w jednym zadaniu, model pozostanie w pamięci do końca zadania. Po każdym zdjęciu kontekst jest czyszczony. W razie błędu program może ponownie załadować model. Przyspieszenie dzięki GPU zależy od komputera. Sprawdź zwłaszcza liczby i tekst na zdjęciach.
+
+Foldery zdjęć zawierają też filmy. Strzałki w górę i w dół wybierają element. Enter odtwarza film. F11 wyświetla zdjęcie na pełnym ekranie. Tylko wtedy strzałki w lewo i w prawo zmieniają zdjęcia. Escape wraca do listy. Pokaz slajdów i analiza pomijają filmy.
+
+Klawisz Delete otwiera okno usuwania. Pierwsza opcja zachowuje oryginał. Dla plików lokalnych można wybrać Kosz systemu Windows. Może to mieć wpływ na inne synchronizowane urządzenia. Escape anuluje.
+
+### Mikser DJ
+
+Ctrl+1 lub Ctrl+2 wczytuje utwór na deck A lub B. Ctrl+Enter płynnie przechodzi do wybranego utworu, Ctrl+3 do drugiego decka. Ctrl+4 odczytuje stan, Ctrl+0 zatrzymuje oba decki.
+
+Wczytaj kolejkę i przeanalizuj tempo. Wybierz gatunek i nastrój według tempa. Każdy plik gra raz.
+
+Wyszukaj wyjścia przed startem. Wybierz osobne wyjścia słuchawek i głośników. Zmiana zatrzymuje oba odtwarzacze.
+
+Przy stałym rytmie mikser szacuje tempo i wejście. Przejście działa także przy niejasnym rytmie lub różnicy ponad 16 procent.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Sieć i kopie zapasowe
+
+### Serwery i sieć
+
+W ustawieniach wybierz Serwery i sieć, a następnie typ połączenia. Dodaj serwer lub folder sieciowy. Enter łączy, Shift+F10 otwiera menu działań, Esc wraca do przycisku. Lokalne multimedia i zdjęcia korzystają z tych samych połączeń. Po awarii sieci połączenia automatyczne są ponawiane. Ręczne rozłączenie wstrzymuje próby do ponownego połączenia lub uruchomienia aplikacji. W listach serwera Tab przechodzi z bibliotek do zawartości. Shift+Tab wraca. Enter otwiera folder. Escape lub Backspace cofa o jeden poziom i przywraca zaznaczenie. „Pozostań zalogowany” zachowuje chroniony token na koncie Windows. Bez zaznaczenia sesja kończy się po zamknięciu.
+
+Sprawdź dostęp przyciskiem testowania połączenia. Aby zatrzymać test, naciśnij Escape lub wybierz przycisk anulowania. Istniejące połączenie pozostanie aktywne. W oknie serwera po anulowaniu klawisz Tab wraca do przycisku testowania, a po udanym teście przechodzi do przycisku łączenia. W Jellyfin możesz też wybrać Quick Connect i potwierdzić kod w aktywnej sesji.
+
+Pozostaw opcjonalną nazwę pustą, aby użyć nazwy serwera, usługi lub ostatniego folderu sieciowego. Powtarzające się nazwy automatyczne są numerowane. Możesz je zmienić za pomocą opcji Edytuj.
+
+W Plex, Jellyfin i Emby (Pro) wybierz film, utwór lub odcinek, a następnie Pobierz oryginał. Spacją zaznaczysz wiele tytułów, sezony lub całe seriale. Shift+F10 otwiera menu działań. Uwzględniane są tylko widoczne zaznaczenia na bieżącej liście. Przed potwierdzeniem sprawdź liczbę plików.
+
+Serwer musi zezwalać na pobieranie. Pliki są zapisywane bez konwersji. Plex używa pierwszej oferowanej wersji i zachowuje oddzielne części. W folderze pobierania Filme zawiera filmy, Serien odcinki według serialu, a Musik pliki dźwiękowe. Istniejące pliki pozostają bez zmian. Aby wznowić pobieranie, połącz się z tym samym kontem na serwerze.
+
+W Jellyfin, Emby lub Plex wybierz film i opcję „Sprawdź jakość wideo”, dostępną także przez Shift+F10. MediaCenter jednorazowo mierzy połączenie z tym serwerem, pobierając do 512 KiB. W Plex odczytuje początek filmu. Jeśli Plex zwróci błąd HTTP 500, MediaCenter spróbuje odczytać ten sam fragment za pomocą funkcji pobierania oryginału. Nie zapisze pliku. Jeśli jest kilka wersji oryginalnych, poleca jedną z zapasem na wahania szybkości. Jeśli szybkość jest nieznana, proponuje pierwszą odpowiednią wersję. „Odtwórz oryginał” uruchamia wybraną wersję. Aby włączyć konwersję, wybierz „Automatycznie przy uruchomieniu” lub stałą jakość. Pomiar odbywa się raz. Jeśli się nie powiedzie, wybierz jakość ręcznie. Wartości określają górną granicę. Żadna usługa nie gwarantuje kodowania sprzętowego. Konwersja może mocno obciążyć procesor serwera. Tylko „Mimo to konwertuj” zezwala na nią dla tego odtworzenia. Escape anuluje. Enter na liście uruchamia bezpośrednie odtwarzanie.
+
+Po przełączeniu między oryginałem a konwersją tego samego filmu pozycja zostaje zachowana. Opcja „Odczytaj stan” podaje rzeczywistą rozdzielczość w pikselach i informuje, czy serwer konwertuje film. x264 to koder programowy. Kodowanie sprzętowe jest zgłaszane tylko po potwierdzeniu. W przeciwnym razie rodzaj kodowania może być nieznany. Shift+F10 otwiera menu kontekstowe. Chromecast przesyła wybrany tytuł, jeśli plik jest obsługiwany. Dźwięk i napisy dotyczą bieżącego odtwarzania. Potwierdzona zmiana jakości jest ogłaszana raz.
+
+### Serwery multimediów, zdjęcia i urządzenia
+
+Pro obsługuje foldery sieciowe, DLNA, Jellyfin, Emby i Plex. Opcjonalna funkcja AI opisuje zdjęcia lokalnie po niemiecku. Urządzenie można zwolnić w ustawieniach.
+
+### Informacje o pliku na serwerze multimediów
+
+W Plex, Jellyfin lub Emby przejdź klawiszem Tab do informacji pod listą. Strzałkami odczytasz rozdzielczość, format, liczbę klatek na sekundę, łączną przepływność i dźwięk. Widoczne są tylko dostępne dane pierwszej wersji oryginalnej. Po konwersji jakość odtwarzania może się zmienić.
+
+### Interfejs WWW i profile
+
+W ustawieniach serwera i sieci otwórz interfejs WWW. Zapisz nazwę administratora i hasło mające co najmniej 12 znaków. Uruchom serwer i otwórz adres w przeglądarce. Użyj danych logowania lub jednorazowego kodu. Zmień nazwę w sekcji Administracja – Użytkownicy i urządzenia. Pozostaw MediaCenter włączone.
+
+Urządzenie musi ufać certyfikatowi. Sprawdź odcisk SHA-256. Używaj tylko zaufanej sieci.
+
+Użyj certyfikatu telefonu
+
+Uruchom serwer. Prześlij tylko MediaCenter-CA.cer zaufaną drogą. Sprawdź odcisk SHA-256 przed instalacją. Nowy adres komputera wymaga nowego certyfikatu.
+
+Free zawiera pilot i program TV. Pro dodaje profile i odtwarzanie w przeglądarce. Niektóre usługi wymagają własnego odtwarzacza oraz konta lub abonamentu. Spacją zaznacz do 20 audycji. Sprawdź wybór i potwierdź nagrania na komputerze. Esc umożliwia powrót.
+
+Biblioteka pokazuje udostępnione treści. Kolejne listy wczytasz w sekcji Serwisy online. Niektóre źródła wymagają otwarcia listy na komputerze.
+
+Udostępniane serwisy korzystają z konta na komputerze. Udostępniaj je tylko zaufanym osobom.
+
+Zezwól na przekierowania HTTP telewizji na żywo
+
+Włącz tylko w razie potrzeby. Między komputerem a dostawcą można przechwycić dane logowania i obraz. Połączenie z telefonem pozostaje szyfrowane. Dotyczy następnego strumienia.
+
+Przy bezpiecznym połączeniu wybierz instalację lub na iPhonie Udostępnij i Do ekranu początkowego. Komputer musi być włączony.
+
+Zaloguj się na ten sam profil i zaakceptuj w ciągu 90 sekund.
+
+Uruchom plik z przewijaniem i udostępnij kod. Każdy potrzebuje dostępu. Prowadzący steruje odtwarzaniem.
+
+Wymagane logowanie. Dodaj gościa w Użytkownicy i urządzenia. Link bez danych dostępowych.
+
+Wykrywa duplikaty i porównuje pierwsze 210 sekund odcinków. Może potrwać. Nie modyfikuje plików.
+
+### Zabezpieczanie bazy i przywracanie kopii
+
+#### Zarządzaj hasłem bazy danych
+
+Otwórz kreator konfiguracji w sekcji Pomoc i wsparcie. Wybierz „Zarządzaj hasłem bazy danych” i potwierdź. Przy kolejnym uruchomieniu wpisz dwa razy to samo hasło liczące co najmniej 12 znaków. Escape anuluje ustawianie hasła.
+
+Przy każdym uruchomieniu trzeba podać hasło do bazy danych, chyba że zostanie zapisane na tym koncie Windows. Na nowym komputerze trzeba będzie podać je ponownie.
+
+Podczas szyfrowania MediaCenter pokazuje szacowany postęp. Naciśnij F2, aby ponownie usłyszeć bieżący etap i procent wykonania. Nie zamykaj programu MediaCenter, dopóki nie pojawi się komunikat końcowy.
+
+Po zaszyfrowaniu baza wymaga MediaCenter w wersji 2.74.0 lub nowszej. Najpierw zaktualizuj starsze instalacje. Wybierz hasło i przechowuj je oddzielnie od kopii. Będzie potrzebne na innym komputerze, nawet jeśli Windows je tutaj zapamięta. Zabezpieczy też dane logowania zapisane w bazie.
+
+Ochrona obejmuje główną bazę i nowe kopie. Starsze kopie, konta internetowe, ustawienia osobiste i dzienniki pozostają bez zmian.
+
+Jeśli zapiszesz hasło, każdy z dostępem do Twojego konta Windows otworzy bazę. W tym samym menu możesz usunąć zapamiętane hasło. Samo hasło nadal będzie ważne. Przed zmianą komputera utwórz nową kopię i sprawdź ją klawiszem F2. Skopiuj pliki multimedialne osobno.
+
+#### Gdy starsza wersja nie otwiera bazy danych
+
+**Sprawdź aktualizacje przed otwarciem**
+
+> Ta baza wymaga nowszej wersji MediaCenter. Sprawdź aktualizacje. Dane pozostaną bez zmian.
+
+#### Przywróć kopię bazy danych
+
+Na nowym komputerze przy pierwszym uruchomieniu zaznacz spacją przywracanie bazy. Wybierz tryb uruchomienia i plik kopii. W razie potrzeby wpisz hasło kopii. Sprawdź nazwę pliku. Domyślnie zaznaczone jest Nie. Wybierz Tak i naciśnij Enter. Escape anuluje wybór.
+
+Tutaj można przywrócić kopię, jeśli w miejscu docelowym nie ma jeszcze bazy. Aby zastąpić istniejącą bazę, otwórz kreator konfiguracji w sekcji Pomoc i wsparcie.
+
+Wybierz kopię .db, .sqlite lub .sqlite3. Jeśli jest zaszyfrowana, użyj hasła z chwili jej utworzenia. Przed zastąpieniem obecnej bazy MediaCenter zapisze jej kopię.
+
+#### Synchronizacja w chmurze, import i eksport
+
+Kreator konfiguracji → Synchronizacja w chmurze, import i eksport
+
+Wszystkie kroki są opcjonalne. Enter przechodzi do pól, a Tab do opisu. „Zapisz i kontynuuj” stosuje zmiany. Esc zapamiętuje krok.
+
+Możesz też zaimportować lub wyeksportować plik. Przesyłane są tylko wybrane nieaktywne konta i pozostają one nieaktywne. Istniejące konta pozostają bez zmian.
+
+Konto HTTP jest dodawane na urządzeniu docelowym jako nieaktywne. Sprawdź adres przed aktywacją. Synchronizacja nie przerywa odtwarzania.
+
+#### Zapisz dla PC, Androida i Android TV
+
+Plik .bmc przenosi wybrane źródła i ustawienia z PC, Androida lub Android TV. Zaplanowane nagrania pozostają. Import .mcconfig zastępuje konfigurację PC i czyści kolejkę oraz harmonogram nagrań.
+
+Naciśnij Ctrl+Shift+B i wybierz .bmc. Importuj przez Ctrl+Shift+I. Na Androidzie użyj kopii z hasłem. Wybierz poszczególne konta serwerów. Licencje i wyjątki bezpieczeństwa pozostają na urządzeniu.
+
+Wybierz klawiszem Enter lub spacją.
+
+Plik i hasło dają dostęp do wybranych kont. Używaj tylko własnych urządzeń. Zaznacz serwery osobno.
+
+**Ustawienia do przeniesienia**
+
+- Dostępne ustawienia motywu, czcionki, ścieżki audio, języka, identyfikatora odtwarzacza i czasu nagrywania
+- Ulubione, historia i grupy kanałów wybranych źródeł Xtream
+
+#### Automatyczna synchronizacja w chmurze
+
+W ustawieniach zaawansowanych, w sekcji kopii zapasowych wybierz Dysk Google lub OneDrive. Na Androidzie i Android TV użyj kopii konfiguracji i tego samego konta. W razie konfliktu wybierz wersję według identyfikatora urządzenia. Wyłączenie zachowuje pliki. Wykonuj osobne kopie bazy.
+
+Przy starcie i co 15 minut działania aplikacji. Użyj wszędzie tego samego hasła. Chroni je konto Windows. Przy pierwszej synchronizacji obowiązują ustawienia z chmury. Wysyłane są tylko zaznaczone dane logowania.
+
+Dodaj nowe dane logowania bez zastępowania obecnych.
+
+Uwzględnij ulubione, historię i grupy Xtream
+
+#### Możliwe komunikaty synchronizacji
+
+> Zapisany wybór jest niejednoznaczny. Synchronizacja wstrzymana. Wybierz źródła ponownie i zapisz.
+
+> Zapisano wybór. Automatyczna synchronizacja czeka na pierwsze logowanie. Uruchom synchronizację ponownie i zaloguj się.
+
+> Wybór zapisano na komputerze. Synchronizacja nie powiodła się. Sprawdź konto i połączenie z Internetem.
+
+> Nie zapisano wyboru. Synchronizacja wstrzymana. Zapisz ponownie.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Pobieranie i formaty wideo
+
+### Składniki i mediateki
+
+Instalator zaznacza brakujące narzędzia. FFmpeg i FFprobe stanowią parę. Można zmienić zaznaczenie. Włącz mediateki i YouTube, aby znaleźć RTL Aktuell i Kabel Eins – Achtung Kontrolle. Otwórz kanał, aby zobaczyć najnowsze publiczne filmy. Możesz wyszukiwać w tytułach i opisach.
+
+### Konfiguracja narzędzi i pobieranie filmów
+
+Wybierz Ustawienia → Aktualizacje → Skonfiguruj dodatkowe narzędzia. Wybierz program. Użyj znalezionej instalacji bez pobierania lub wybierz Tylko dla mnie albo, jeśli dostępne, Wszyscy użytkownicy. Więcej opcji pozwala wybrać plik. TSDuck służy do lokalnych tunerów TV. Lokalny opis zdjęć z użyciem AI (Pro) po potwierdzeniu pobiera około 3,4 GB. Zdjęcia zostają na komputerze.
+
+Przy uruchamianiu każde pole wyboru ma krótki opis. Klawiszem Tab przechodzisz między narzędziami, a spacją zaznaczasz każde z nich osobno, w tym yt-dlp i Deno. Podczas instalacji dla wszystkich użytkowników potwierdź prośbę systemu Windows, jeśli się pojawi.
+
+W YouTube i mediatekach MediaCenter wybiera najlepszą obsługiwaną jakość i uwzględnia preferowaną audiodeskrypcję. Po włączeniu komunikatów usłyszysz informację o rozpoczęciu. Menu kontekstowe informuje, czy film czeka, jest pobierany lub jest wstrzymany.
+
+Nowe odcinki trafiają do folderu o nazwie serialu w katalogu „Serien” w folderze pobierania. S01E02 oznacza sezon 1, odcinek 2. Dotyczy to również seriali rozpoznanych w mediatekach. Pojedyncze programy trafiają do folderu „Filme”. Dotychczasowe pliki pozostają na swoim miejscu.
+
+### Sprawdzanie stanu pobierania za pomocą klawiatury
+
+Wybierz pobierany plik strzałką w górę lub w dół i naciśnij Tab. NVDA odczyta postęp, prędkość i ilość pobranych danych. Jeśli serwer podaje rozmiar, usłyszysz obie wartości w MB, a po zmierzeniu prędkości także szacowany pozostały czas.
+
+W polu stanu strzałki w górę i w dół odświeżają dane tego samego pliku. Enter i spacja również odczytują wartości. Tekst pozostaje nieruchomy podczas czytania. W wąskim oknie NVDA czyta wszystkie wiersze jako jeden. Shift+Tab wraca do listy.
+
+Użyj przycisku pod polem lub menu kontekstowego. Alt+Shift+D odczytuje stan wybranego pliku, a w innych sekcjach aktywnego pobierania. Skrót można zmienić w ustawieniach klawiatury. Wstrzymywanie i wznawianie dotyczy całej kolejki.
+
+### Rozmiar filmów
+
+Wybierz Ustawienia → Dostępność → Czytnik ekranu i komunikaty → Rozmiar pliku. Możesz wyświetlić rozmiar tylko w informacjach, także na liście lub go ukryć. Czytnik odczyta rozmiar po tytule. „Około” oznacza szacunek. Nieznane wartości są pomijane. Rozmiar pobranego pliku może się różnić. 1 GB to 1000 MB.
+
+### Pobieranie i konwersja filmów
+
+Konwersja wideo na komputerze i serwerze wymaga Pro. Zwykłe pobieranie pozostaje bez zmian.
+
+Zaznacz filmy spacją i otwórz menu klawiszami Shift+F10. Wybierz konwersję lub pobranie z konwersją. FFmpeg i FFprobe tworzą kopię MKV w H.265, AV1 albo H.266 z libvvenc. Wybierz jakość lub przybliżony rozmiar w MB. Oryginały pozostają bez zmian. W pobranych plikach otwórz konwersje. Enter odczytuje postęp. Tab prowadzi do wstrzymania, wznowienia lub anulowania. Esc ukrywa okno. Zamknięcie programu anuluje zadania.
+
+Wybierz AVC dla H.264. MKV bez ponownego kodowania obrazu zachowuje obraz i dźwięk przy podobnym rozmiarze pliku. W Plex, Jellyfin lub Emby ustaw fokus na jednym filmie bez zaznaczania pozycji i wybierz Sprawdź wersje na serwerze z menu kontekstowego. Porównaj rozmiary i formaty. Naciśnij Enter, aby pobrać istniejącą wersję. Ścieżki audio mogą się różnić.
+
+Aby pobrać eksperymentalnie H.264, wybierz Konwertuj na serwerze. Klawiszem Tab przejdź do ścieżki audio i maksymalnej jakości. Domyślnie zapisywany jest tylko MKV. Po potwierdzeniu Plex może chwilowo zmienić ścieżkę. Wybierz Oryginał i MKV ze wszystkimi ścieżkami, aby zachować wbudowane ścieżki audio, napisy i rozdziały. HDR konwertuj lokalnie. Potrzebne jest uprawnienie do pobierania.
+
+Na lokalnym filmie naciśnij Shift+F10 i wybierz test AV2. Tab pozwala wybrać czas, rozdzielczość i jakość. Pliki avmenc.exe i avmdec.exe w tools/avm tworzą do ośmiu sekund wideo AV2 bez dźwięku. Nowy folder zawiera plik IVF oraz opcjonalną kopię FFV1 do odtworzenia z wbudowanymi ścieżkami fragmentu.
+
+![Dla dwóch kopii MKV wybrano H.265 i rozmiar około 1500 MB na plik.](../bilder/video-konvertieren.png)
+
+### H.266 i test AV2
+
+H.266 wymaga FFmpeg z libvvenc. Możesz umieścić ffmpeg.exe i ffprobe.exe z tej samej pełnej wersji w tools/ffmpeg-full w folderze danych. Ta para będzie używana tylko do H.266. Test AV2 wymaga plików avmenc.exe i avmdec.exe w tools/avm. Używaj tylko zaufanych programów. Wybierz jeden lokalny film, naciśnij Shift+F10 i potwierdź test AV2. Obok oryginału powstanie sprawdzona próbka IVF bez dźwięku. Trwa najwyżej sekundę i nie można jej odtworzyć w MediaCenter.
+
+[Wróć do spisu treści](#spis-treści)
+
+## Licencje i pomoc
+
+### Interfejs i licencja
+
+W menu Ustawienia → Konto i licencje → Zakupiona licencja aktywuj klucz zamówienia lub zaimportuj podpisany plik licencji. Aktualne ceny licencji na jedno urządzenie lub maksymalnie pięć urządzeń znajdziesz w sklepie. Licencje nie odnawiają się automatycznie. Aby przedłużyć licencję, aktywuj klucz z nowego zamówienia na tym samym urządzeniu. Po wygaśnięciu licencji można nadal korzystać z wersji Free.
+
+[Ceny i licencje](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+
+### Wypróbuj Pro i poproś o przedłużenie
+
+Masz zaproszenie? Wybierz „Zrealizuj kod próbny” przy pierwszym uruchomieniu lub w Ustawienia → Konto i licencje. Podaj adres e-mail odbiorcy, wklej kod za pomocą Ctrl+V, potwierdź powiązanie spacją i wybierz „Aktywuj wersję próbną Pro”. Aktywuj pierwszy komputer w ciągu 14 dni. Każdy komputer zajmuje jedno stałe miejsce. Okres próbny kończy się jednocześnie na wszystkich urządzeniach. Potem nadal możesz korzystać z wersji Free.
+
+Publiczny wniosek o wersję próbną na jeden komputer
+
+Po uruchomieniu Free wybierz „Poproś o licencję próbną” lub „Kontynuuj z Free”. Wniosek nie jest wysyłany automatycznie. Przed potwierdzeniem adresu e-mail zaakceptuj warunki w przeglądarce. Możesz też wybrać w sklepie „Jetzt Testlizenz Beantragen”. W oknie licencji próbnej utwórz kod urządzenia, skopiuj go za pomocą Ctrl+C i wklej w sklepie w ciągu 15 minut. Potwierdź tam swój adres e-mail. Przy aktywnej zakupionej licencji oferta jest ukryta. Podczas testu wybierz „Przedłuż okres próbny”.
+
+Sklep tworzy jednorazowy kod urządzenia dla tego komputera. Ośmiocyfrowy kod z wiadomości służy do potwierdzenia adresu e-mail.
+
+W ustawieniach konta i licencji poproś o wersję próbną Pro. Zakończ kontrolę spamu i zaakceptuj warunki. Otwórz link w wiadomości i wybierz „Testlizenz beantragen” lub wpisz tutaj kod w ciągu 15 minut. Zgłoszenie powstanie dopiero po potwierdzeniu przez link lub ośmiocyfrowy kod. Po potwierdzeniu przez link nie trzeba wpisywać kodu. Sprawdź zgodę w tym samym oknie. Jeden okres próbny na adres i urządzenie. Po zatwierdzeniu wniosku okres próbny rozpoczyna się, gdy aplikacja po raz pierwszy pomyślnie pobierze licencję. Każdy dzień próbny trwa 24 godziny. Otwarte okno może automatycznie pobrać licencję. Kolejne sprawdzenia nie rozpoczynają okresu próbnego od nowa. Tu możesz poprosić o przedłużenie. Po zatwierdzeniu sprawdź stan licencji. Bez przedłużenia lub aktywnej płatnej licencji program wróci do Free. Przy składaniu wniosku sklep otrzymuje, jeśli to możliwe, wartość wyliczoną z identyfikatora sprzętu. Pomaga ona rozpoznać komputer po ponownej instalacji Windows.
+
+Po zamknięciu okna otwórz „Ustawienia → Konto i licencje” i wybierz „Kontynuuj zgłoszenie lub wpisz kod”. Jeśli kod wygasł, wybierz „Poproś o nową wiadomość lub kod urządzenia”. Po zatwierdzeniu wybierz „Sprawdź zgodę i aktywuj” lub „Aktywuj zatwierdzoną licencję próbną” zależnie od widocznego stanu.
+
+Podczas testowania Pro w tytule okna i na przycisku licencji widnieje napis „Pro/Licencja próbna”.
+
+Escape przywraca fokus na stanie licencji. Identyfikator zaczynający się od BMC-T- pomaga obsłudze odszukać licencję próbną. Pole klucza zamówienia pozostaw puste.
+
+Decyzję otrzymasz e-mailem. Licencja próbna jest przypisana do tego komputera i nie wymaga klucza. W przeglądarce możesz podać powód. O przedłużenie można wystąpić tylko raz.
+
+### Korzystanie z Pro offline i import pliku licencji
+
+Dostęp offline trwa maksymalnie 24 godziny w wersji próbnej, 7 dni przy licencji miesięcznej, 30 dni przy rocznej, 90 dni przy jednorazowym zakupie wersji 2.x i 180 dni przy licencji Lifetime.
+
+Okres liczy się od ostatniego pomyślnego sprawdzenia licencji. W sekcji Ustawienia → Konto i licencje znajdziesz pozycję „Dostęp offline do”. Przed podróżą wybierz „Sprawdź teraz stan licencji”. Licencja czasowa wygasa najpóźniej w ustalonym terminie. Po upływie okresu offline aplikacja przechodzi do Free. Pomyślna weryfikacja ważnej licencji automatycznie przywraca Pro.
+
+Po dwóch nieudanych próbach weryfikacji w głównym oknie pojawia się jednorazowe przypomnienie z datą i godziną. W przypadku zakupionych licencji pojawia się w ostatnich 24 godzinach pracy offline, a w przypadku licencji próbnych w ostatnich sześciu godzinach. „Sprawdź teraz” ponawia weryfikację. „Ukryj komunikat” zamyka przypomnienie. Jeśli licencja wygasa wcześniej lub w tym samym czasie, przypomnienie się nie pojawia.
+
+Na komputerze bez internetu otwórz Ustawienia → Konto i licencje → Urządzenie i plik licencji i wybierz „Kopiuj identyfikator urządzenia”. Zaloguj się do sklepu na innym urządzeniu. W sekcji Moje licencje podaj identyfikator urządzenia w formularzu aktywacji offline i pobierz plik. Przenieś go na pierwszy komputer i w tej samej grupie wybierz „Importuj plik licencji”.
+
+Dla pliku liczy się data wystawienia. Ponowny import tego samego pliku nie przedłuża okresu. W razie potrzeby pobierz nowy plik. Pomoc techniczna może przedłużyć dostęp offline na danym urządzeniu do ustalonej daty.
+
+### Porównanie sprzętu dla płatnych licencji
+
+Podczas aktywacji i sprawdzania płatnej licencji online MediaCenter wysyła wartość właściwą dla zamówienia. Pomaga ona rozpoznać komputer w sekcji Moje licencje po ponownej instalacji Windows. Pierwotny identyfikator sprzętu pozostaje na komputerze. W przypadku istniejących licencji sklep uzupełni dane po następnej udanej weryfikacji online w zaktualizowanej aplikacji. Można też wybrać Sprawdź stan licencji teraz. Zgodność jest wskazówką i nie zmienia miejsc ani okresu oczekiwania.
+
+### Dobrowolne raporty o błędach i zgoda
+
+Za Twoją zgodą IT-Service Lippek otrzymuje klucz zgłoszeń, zgodę, wersję programu i edycję (Free, zakupiona Pro lub próbna Pro), nawet jeśli nie ma błędów. Zmiany są zgłaszane. W razie błędu dołączane są kategorie techniczne i losowy numer zgłoszenia.
+
+Klawisz F2 pozwala wyłączyć wysyłanie. Wtedy wysyłana jest tylko informacja o wycofaniu zgody, w razie braku połączenia później. Klucz prywatny zostaje na komputerze. Dzienniki, e-mail, identyfikator urządzenia i klucz licencji nie są wysyłane.
+
+### Automatycznie wysyłaj raporty o błędach technicznych
+
+Pole jest początkowo zaznaczone. Aby odmówić, wybierz „Kontynuuj bez raportów”. MediaCenter zapamięta tę decyzję. Dopiero „Zgadzam się i włączam” uruchamia wysyłanie. Esc odracza decyzję.
+
+Za Twoją zgodą IT-Service Lippek otrzymuje klucz zgłoszeń, zgodę, wersję programu i edycję (Free, zakupiona Pro lub próbna Pro), nawet jeśli nie ma błędów. Zmiany są zgłaszane. W razie błędu dołączane są kategorie techniczne i losowy numer zgłoszenia.
+
+Klawisz F2 pozwala wyłączyć wysyłanie. Wtedy wysyłana jest tylko informacja o wycofaniu zgody, w razie braku połączenia później. Klucz prywatny zostaje na komputerze. Dzienniki, e-mail, identyfikator urządzenia i klucz licencji nie są wysyłane.
+
+[Wróć do spisu treści](#spis-treści)

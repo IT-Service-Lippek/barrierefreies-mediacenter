@@ -1,0 +1,586 @@
+# MediaCenter · User manual · Windows 2.74.2
+
+[Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
+
+Press F1, select the online manual and press Enter to open it in your browser. Help topics are also available offline. Some examples show the German interface.
+
+[Latest version](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Prices and licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+
+## Contents
+
+- [Getting started](#getting-started)
+- [Installation and updates](#installation-and-updates)
+- [TV and recordings](#tv-and-recordings)
+- [Online services](#online-services)
+- [Your media and music](#your-media-and-music)
+- [Network and backups](#network-and-backups)
+- [Downloads and video formats](#downloads-and-video-formats)
+- [Licences and support](#licences-and-support)
+
+## Getting started
+
+![The online manual is selected in the F1 menu. Open and Close are below the list.](bilder/f1-en.png)
+
+### Setup wizard
+
+F1 · Setup wizard
+
+Every step is optional. Press Tab to reach the fields. Choose Save and continue to apply changes or Skip step to keep the previous values. Esc saves your place.
+
+Press Esc or select Resume later via F1 to start using MediaCenter now. Reopen the wizard with F1. Resume at next startup opens it once the next time you start MediaCenter. If you show the wizard at every startup, you can still open it via F1 at any time.
+
+When you reopen the wizard, resume at your last step or start from the beginning. Your saved settings stay in place. Finish clears only the saved position. If the source is no longer available, the wizard returns to source selection.
+
+Select sources with Space and save your choices to see the relevant steps. For Vu+, select the M3U and Enigma2 option. Clearing a source keeps your account and saved content.
+
+Free works without a purchase. Request a trial or activate Pro here. After activation, open Choose sources to enable more sources. Provider subscriptions are separate.
+
+![Select a step on the left and check the sources on the right. Save or skip the step below.](bilder/setup-en.png)
+
+### Controls
+
+Use arrow keys to select areas, Right to expand and Left to collapse. Tab moves directly into the content list; Shift+Tab returns. Enter plays immediately; the context-menu key opens more actions. F6 changes control groups. Enable list positions under Accessibility. Enter activates buttons and expands or collapses tree branches. After categories and contents, Tab also reaches the remaining controls. Ctrl+F searches all settings tabs. Choose a result with the arrow keys and press Enter to focus the setting. Under General → Playback, you can have stations play as you navigate.
+
+![F1 opens help, F2 opens diagnostics and F6 moves to the next control group.](../bilder/tastenkuerzel.png)
+
+### Voice input
+
+Press Ctrl+Shift+M or select Start voice input. Speak when prompted. Edit the text and press Enter to run a command or copy the text to search. Press Enter again to search online. Choose a search-only mode for words like Pause. Escape cancels. Available commands lists commands and sections.
+
+Enable continuous listening under Accessibility to say “Media Center louder”, “Media Center pause” or “Media Center search”. Commands take effect immediately. “Media Center microphone off” pauses listening until restart. Ctrl+Shift+F8 pauses or resumes it. Disable it permanently in settings. Dialogs suspend continuous listening. Background playback controls require separate permission. Other voices and speakers may trigger commands. Uses local Windows speech recognition for the interface language. No audio is saved.
+
+### Arrange the navigation tree
+
+Drag an item before or after another item in the same group. Or press Shift+F10 and choose to move up, down, to the top or to the bottom. You can also move top-level groups. The order is saved. Reset order in this group affects only that group.
+
+### Dividers, sources and components
+
+F6 moves between groups. In the dividers group, Tab moves between visible dividers. Left and Right adjust width. Up and Down adjust height in stacked views. NVDA announces the new position. First start selects all sources available with your licence. For browser sources, opening an item launches your browser. Select TSDuck under Components to scan local TV tuners. Each download and installation phase is announced once, followed by percentages when available. Choose Read progress for full details.
+
+Read progress works even when only important messages are enabled. Local photo AI reports one overall download percentage.
+
+### Choose navigation tree announcements
+
+Under Settings → Accessibility, choose position, level, both or none for the navigation tree. Top-level groups are at level 1. Press Right to expand a group, then Down to reach its first item at level 2. Positions count only visible siblings. The setting for positions in other lists is independent.
+
+![The active screen reader and short announcements are selected. Checkboxes below enable programme and film descriptions.](bilder/options-en.png)
+
+![Short announcements and the audio description track are selected.](../bilder/barrierefreiheit.png)
+
+### Messages below the information panel
+
+The description stays visible. This does not affect the status bar or speech.
+
+- Only errors and critical warnings
+- Include important messages
+- All messages
+- No pop-ups
+
+#### Read programme details while browsing the guide and live TV
+
+Read film, series and episode descriptions aloud
+
+Pause on an item to hear its description if available.
+
+[Back to contents](#contents)
+
+## Installation and updates
+
+### Manual Windows update
+
+When you open a newer installer, it shows the installed and new versions. Use the arrow keys to choose an update or a new portable copy in a separate folder. Press Tab and Enter to continue.
+
+An update keeps the existing folder. Choose No to update only MediaCenter. Choose Yes to also update the tools managed by setup for all users. Other apps can use these tools and they remain installed after removal of MediaCenter. Both choices preserve your database and settings.
+
+### Installation folder
+
+The x64 setup installs under %ProgramFiles%; user data is under %AppData%\BarrierefreiesMediaCenter. Portable mode keeps it beside the program. Optional DPAPI protects sensitive fields for the Windows account; use password-protected export to migrate. Replace databases only with the app closed.
+
+### Licence / Application updates
+
+The licence button on the home screen shows your edition and opens licence management. In Settings → Updates you can turn startup update checks on or off. Available updates appear on the home screen. Free opens the public downloads page. In Pro, “Update now” installs the verified update in the current folder and restarts MediaCenter, including the portable edition. While the update downloads, press Escape, choose Cancel or close the window to stop it. Your current version stays installed. You can start the download again.
+
+### Choose an update channel and version line
+
+In Settings → General → Program updates, choose stable releases or include betas and release candidates. By default you receive stable releases for the installed major version. Stay on the current minor line to receive patches for that line. Both startup and manual checks use your choice. After leaving beta, the next eligible stable release is offered. A new major version requires a separate installation.
+
+### Microsoft Edge WebView2
+
+Setup and MediaCenter check the runtime used by embedded players such as Joyn, Spotify and Audible. If WebView2 is missing, choose “Install WebView2” or postpone with “Later” or Esc. Downloading from Microsoft requires internet access. Even in portable mode, the runtime is installed in Windows on this PC.
+
+Press F2 and select “Microsoft Edge WebView2” in the results for the status and version. If missing, press Enter or use the install button. The check runs again afterwards. If the WebView2 loader is missing or damaged, repair MediaCenter.
+
+### Tool updates
+
+In Settings → Updates → Additional tools, choose an interval of 1 to 365 days. The default is 7 days. You can also check at each launch and after a MediaCenter update. Choose whether to ask before installing, install automatically, notify only or install automatically only after MediaCenter updates. Choose Later or press Esc to postpone. Open the versions, updates and progress dialog to install later. Missing tools, manually managed files and VLC setup are excluded from automatic installation. Read progress announces the detected versions when finished.
+
+### Missing auxiliary programs
+
+Select missing tools at startup and confirm. No download without confirmation. F2 shows diagnostics and versions. Focus goes directly to the results. Press Esc once to return to the main window. You can turn off additional screen reader hints under Settings → Accessibility. F4 has access-check buttons for TMDB and SubDL; edited keys return to Not checked. Network failures are distinguished from invalid keys. The tool check shows installed and missing components.
+
+[Back to contents](#contents)
+
+## TV and recordings
+
+### TV and providers
+
+Xtream normally downloads XMLTV every twelve hours. The guide and archive work locally. Public broadcaster context menus can look for the current programme in the media library, optionally with audio description. Check that available versions match the programme. Active providers appear individually; the combined view is optional in Settings.
+
+### Enigma2 (Vu+ / OpenWebif)
+
+Enable OpenWebif on your receiver and connect it to your home network. Enter its address and check channels before saving. TV and radio come from the receiver’s bouquets. Recordings are saved on your PC. Receiver timers stay unchanged.
+
+Enter an address such as http://vuplus.local or an IP address. Include any custom web port in the address. The streaming port is usually 8001. Without XMLTV, MediaCenter uses the OpenWebif guide. Use only on a trusted home network. HTTP sends credentials unencrypted, including for authenticated streams.
+
+### Save a Live TV view and customize screen reader speech
+
+In Live TV choose Customize Live TV view. Choose More channels, List with preview, Large print or My view. Enter percentages for navigation and video. The channel list gets the remaining width. Zero hides the video column. Save your changes. Moving a divider with a mouse or the arrow keys also saves My view. Under Visible channel row choose Now and Next. In the screen reader group choose Now and Time remaining for a shorter announcement. The channel name is always included.
+
+![Navigation is on the left, channel groups in the middle and twelve sample channels on the right. Welt der Berge is selected.](../bilder/live-tv.png)
+
+### Use the programme timeline with the keyboard
+
+Open Programme timeline in Live TV. To compare the evening schedules, select Favorites only and 20:15. Up and Down change channels at the same time. Left and Right change programmes. The screen reader gives the channel, times and title. Enter opens actions to watch the channel live or record a current or future programme. Escape closes the menu and then the timeline. No programme data marks a gap in the guide.
+
+### Multiview and personal prime time (Pro)
+
+Check two to four Live TV channels with Space and open Multiview (Pro). Press 1 to 4 or use a channel’s audio button to hear it. Each picture reports its connection status. Escape closes all Multiview streams. Choose Set prime time (Pro) in the timeline and save your preferred time. The time button jumps to it on the selected date. The default is 20:15.
+
+### Guide and recordings
+
+Open Guide and recordings in the guide or PVR. Shift+F10 opens programme actions. Searches include the local guide and programmes already loaded from Zattoo, waipu.tv and Joyn. Reruns have the same title and a later start. Audio description requires a recognised label.
+
+Press Space to adjust the selection before confirming. In the calendar, mark future individual recordings for cancellation. Check external changes with your provider. The log shows up to 500 actions. Retrying checks the status first. Joyn is read-only.
+
+Keep MediaCenter open and load channels for reminders. Choose 5, 10, 15 or 30 minutes. Optional switching happens at reminder time. Guide view and announcements controls the side list, initial view and spoken details.
+
+### Guide beside the channel list and multiple recordings
+
+On Zattoo and waipu.tv, Now includes the next programme when available. Prime time uses your chosen time. Select “Show guide alongside channels” to open the selected channel’s guide. Tab moves to the guide and Esc returns to the channels. The Joyn guide is read-only.
+
+When programmes are checked, Enter opens the selection for review. Press Space to check individual programmes on Zattoo and waipu.tv. Use Shift+F10 or Tab to reach “Schedule marked programmes”. Check the channel, date and time, then confirm. Results appear next to each programme. Check unconfirmed requests with the provider before retrying. In the side guide, press Shift+Tab to reach the channels and Tab for the selected channel’s guide. Your selection stays checked across channels. Press Shift+F10 for “Clear all guide selections”. Esc closes the guide and clears the selection. Multiple selection is also available in the local guide, grid and guide search.
+
+### Recordings
+
+In PVR recordings, press Space to check a recording. Ctrl+A checks all visible rows and Ctrl+Shift+A clears the checks. Use the context menu to cancel, remove or convert eligible recordings. Choose explicitly whether to delete local files too. Available programme details from the guide are kept with the entry.
+
+### Series, archives and online lists
+
+Enter opens episodes or archived broadcasts. Escape or Backspace returns to the parent. Use Space to check series or episodes and Alt+D to queue them. Continue down at the end to load more. Set the page size in source settings. New subscription videos load in channel batches. Status checks use the existing login. History and recommendations open in the browser or as lists with your cookie file. Open a programme group for its episode count.
+
+[Back to contents](#contents)
+
+## Online services
+
+### Online media
+
+Media libraries and YouTube open with an overview. Search or enter an address. More actions contains sign-in and web tools. An explicit cookie file enables supported account content; confirmed access is displayed. Browser sign-ins are not read automatically.
+
+### Category / broadcaster
+
+Categories are on the left, contents on the right. Enter or a click opens a category. Tab moves to contents; Shift+Tab returns. Sign-in status can be checked. A cookie file is required; browser sign-in is not imported automatically.
+
+### waipu.tv
+
+Enable waipu.tv in the F4 source selection. Under Online media → waipu.tv, choose channels, favorite channels, recordings or watchlist. Enter loads the list. If prompted, sign in in the separate window. Tab moves between fields, Alt+F4 cancels. After signing in you return to the list. Select a channel with the arrow keys and press Enter. The channel plays in the MediaCenter video area. Focus stays on the list. Press Enter again or use the playback controls to pause and resume if your plan allows it. Volume, Stop and full screen (F11) work as usual. “Manage on waipu.tv” opens the website on request. Press F6 there to reach Back to MediaCenter. Esc returns from the list to the sections. Use the context menu to refresh a list or open that section on waipu.tv. On shared PCs, sign out in the player before closing. Press F5 in the tree or lists to check sign-in. Ctrl+F5 reloads the current list. Shift+F10 opens the context menu with available actions. The status refers to sign-in within MediaCenter. Available channels depend on your plan.
+
+### Zattoo
+
+Enable Zattoo in the F4 source selection. Under Online media → Zattoo, choose channels, favorite channels or recordings. Press Enter to load the list. If prompted, sign in directly with Zattoo. Tab moves between fields and Alt+F4 cancels sign-in. Select an item with the arrow keys and press Enter. Esc returns to the sections. This integration is experimental. Lists depend on the web player and your plan. Use “Manage on Zattoo” to check the selection and sign out on shared PCs. F6 takes you to the button to return to MediaCenter. Press F5 in the tree or lists to check sign-in. Ctrl+F5 reloads the current list. Shift+F10 opens the context menu with available actions. The status refers to sign-in within MediaCenter. Available channels depend on your plan.
+
+### Zattoo · waipu.tv · Channel guide (EPG)
+
+Select a channel or favourite on Zattoo or waipu.tv. Press Shift+F10 and choose Channel guide (EPG). Use Up and Down to choose a programme. Tab takes you to Now, your prime time and the day controls. The guide day starts at 4 am. Coverage depends on the provider. Press Enter or Schedule recording to review the options. A recording is requested only after you confirm. Press Esc to close.
+
+### Zattoo · waipu.tv · Manage recordings
+
+In Channels or Favourites, choose Now or Prime time. Zattoo and waipu.tv show the programme and its start and end times. The TV guide defaults to 20:15. Pro users can change that time there. Joyn jumps to the programme if the guide lists it. In Zattoo and waipu.tv, Shift+F10 also offers Set prime time.
+
+Press Shift+F10 to schedule or manage recordings. Select a programme and, if offered, one episode or the series. Confirm your choice. The provider stores recordings. Your plan and channel rights determine which actions are available. If an action is missing, open the player. F6 takes you back. Refresh Recordings with Ctrl+F5 to check the result.
+
+In Recordings, press Enter to play an available recording. Press Space to mark playable entries for the queue. If waipu.tv lists several episodes, choose one or press Esc to cancel. Enter opens management for scheduled recordings. Use Shift+F10 to manage completed recordings too. Both providers stream recordings online and do not offer file downloads.
+
+### Spotify, Audible, Amazon Music, Joyn
+
+Use F4 → Select media sources to enable each service. Choose the service under Online media. If needed, use Manage to sign in, then press F6 and choose Back to MediaCenter. The list reloads after sign-in. No data export is needed. Select a section on the left, such as My library, Liked songs or Live TV on Joyn. Enter loads the list on the right. Search filters loaded items. The navigation tree shows your sign-in status. Press F5 to check it or Ctrl+F5 to refresh the list. Home – Recommendations shows the suggestions currently displayed by the service, which may be public. If a notice blocks the list, press Enter to open it, then F6 and Back to MediaCenter to return. Load more items appends another page where available. Enter opens a series or plays, pauses and resumes a playable title. Shift+F10 opens the menu. Esc clears the filter or goes back. Online lists are temporary. Save current page stores a link on this PC. Delete removes local links only. Sign-in, available titles and playback depend on the service and your plan.
+
+Press Enter on an artist, album or playlist to browse its contents. Select a track and press Enter to play. Escape goes back one level. Use “Sign in to Joyn” for your account. Under Live TV, select a channel and press Shift+F10. “Show TV guide (EPG)” lists the available programmes and times. Ctrl+Up and Ctrl+Down adjust the volume. In Spotify and Amazon Music, press Enter on an artist to open the list. Shift+F10 and Play directly start the first available track. For Joyn series, select a season if offered, then an episode. In Settings → General → Playback, you can turn off automatic playback for music and audio CDs and enable it separately for series. When the player reports the end, the next matching entry in the loaded list follows. For episodes, press Escape within ten seconds to cancel. Protected players may not report the end.
+
+After starting playback with Enter, use Up and Down to move through the list. Tab and Shift+Tab move to other controls. If the player allows seeking, press Alt+Right to skip forward or Alt+Left to go back. You can also use the timeline or the list’s context menu. Set the interval under Settings → Accessibility → Audio and audio description. The screen reader announces the new time once the provider confirms the position.
+
+Filter mixed lists by category. On Joyn, browse channels under Media libraries. RTL+ also offers accessible content, documentaries, podcasts and audiobooks. Playback depends on your account. You decide how to respond to notices and cookie prompts. Google sign-in stays in your default browser.
+
+![Spotify sections on the left and four saved tracks on the right. Am Fluss has focus.](../bilder/spotify-listen.png)
+
+### YouTube – public videos
+
+You can enable YouTube in the media source selection in Free. Search for and play public videos without signing in. Google sign-in, your playlists, channel subscriptions and YouTube account history require Pro. Missing tools are offered once at startup. To check again, select More actions → Check additional tools.
+
+### Sign in to YouTube and open your playlists
+
+In YouTube, sign in with Google in your browser to see subscriptions, playlists and new uploads. Enter opens the selection. Shift+Tab returns to the category. Use the context menu in YouTube subscriptions to unsubscribe. YouTube lists are cached briefly; history and membership can be managed on the official pages.
+
+### Service availability
+
+Press F2 and find Service availability for the last successful shop check and individual entries for YouTube, Google Photos, Google Drive, Spotify, Audible, Amazon Music, Joyn, waipu.tv and Zattoo. Availability is independent of your sign-in and plan. Checks send no account or licence data to the shop. During use the app checks about every five minutes and keeps the last confirmed settings when offline.
+
+A pause affects new requests. Playback and saved sign-ins are preserved. Public YouTube search and local files remain available. F5 reports the reason if provided. An expected end is an estimate. Scheduled maintenance ends automatically. Times are local to your PC.
+
+Recordings and explicitly approved backups deferred for maintenance stay on the PC. After reactivation and a successful check, the running app sends them automatically to the same Google Drive account. Review the job if the file, account or destination changes. For other recording upload errors use Retry upload.
+
+[Back to contents](#contents)
+
+## Your media and music
+
+### My library
+
+Choose sources under F4. Hiding a source retains its data. Completed, verified downloads appear in My library and leave the download queue. Change categories in the context menu. Failed downloads remain available for retry.
+
+### Local media, Chromecast and navigation
+
+Local media groups episodes by series. Enter opens the episodes. Escape returns to the series, then to the tree. Change category in the context menu corrects the classification without moving files.
+
+For Chromecast (Pro), select one file or episode, press Shift+F10 and choose Stream to external device (Chromecast). Select a receiver on the same private IPv4 network. The transfer is unencrypted. Keep MediaCenter open and use Stop to end the transfer. MKV files are converted by FFmpeg during playback, with no seeking.
+
+Ctrl+Alt+Up or Down moves an item within its group. The context menu names the destination. You can change the keys in Keyboard shortcuts. In Photos, press Enter on a picture to read any available camera and lens details.
+
+Press Delete to remove the selected item. The first option keeps the original. For local files you can choose the Windows Recycle Bin instead. This can affect other devices for synced folders. Escape cancels.
+
+### HörMal, podcasts and DAISY
+
+Free includes DAISY and HörMal, including SICHTBAR. The Podcasts section requires Pro.
+
+Online media includes HörMal events, live streams and SICHTBAR. Enter opens a section or plays an episode. Esc goes back. In Podcasts, Enter searches Apple Podcasts. Enter private links only in Add RSS feed. Space marks public episodes for download. Shift+F10 opens the context menu.
+
+Podcast account reads subscriptions from Nextcloud with GPodder Sync or gPodder. Changes stay local. Playback progress is not synced. Private feeds cannot be downloaded or cast. Saved private sign-ins are bound to your Windows account.
+
+In My library → DAISY, open an audiobook ZIP or select ncc.html or the OPF file in the book folder. Keep the audio files alongside it. Choose contents, pages or bookmarks on the left and an entry on the right. Enter plays from there. Reopen the same book to resume.
+
+Leave Private RSS feed selected for personal links. A username and password always make a feed private. Account feeds show the host and a number until opened. Then the podcast title appears. Set a bookmark while listening to a DAISY book. Remove it from the bookmarks context menu. Use official dzb lesen services for loans.
+
+Open DBSV-Inform in your browser, sign in and download a DAISY issue if available. Use Open DAISY book to choose the file in Downloads.
+
+In HörMal, More events appends dates and selects the first new event. Press Up to return to the previous event.
+
+When no book is open, Tab takes you from the tree directly to Open DAISY book. Chapters and bookmarks show page numbers if the book includes page markers. The button after the list and the context menu offer Pause or Resume for the current item. Select a different item to play it.
+
+![The DAISY book lists chapters and pages. Die alte Wassermühle on page 11 is selected.](../bilder/daisy.png)
+
+![The HörMal calendar lists events by date. The last item loads more events.](../bilder/hoermal.png)
+
+![Podcast subscriptions are on the left. Two episodes on the right are checked for download.](../bilder/podcasts.png)
+
+### Play or save audio CD
+
+Open Downloads and select Play or save audio CD. Choose the drive and then Open audio CD. You can enter the title, artist, album, year and genre offline. MusicBrainz lookup is optional.
+
+If the disc and drive support CD-Text, MediaCenter reads the album, titles and artists directly from the disc. Genre text is included when available. Automatic MusicBrainz lookup fills in missing details. Use “Search MusicBrainz now” to replace details read from the disc. Your own edits are kept.
+
+Free saves MP3 at 320 kbit/s with ID3 tags. Other formats and quality settings are available in Pro.
+
+Pro – Choose the bit rate under Quality. MP3 with ID3v2.3 defaults to 320 kbit/s, Opus with variable bit rate to 510 kbit/s and AAC in M4A to 512 kbit/s. FLAC is lossless at all levels. Higher compression may take longer. The default is level 12. The dialog remembers your choice per format until you close it.
+
+Search MusicBrainz now looks up one CD. Search MusicBrainz automatically starts a search now and for each new audio CD until unchecked. It is off by default. MusicBrainz receives the disc ID calculated from track positions. Audio and your edits stay on this PC.
+
+One match fills in the album, artist, year and titles when available. For multiple matches select an edition and choose Use this edition. Your edits are kept. You can also enter the details offline, including genre and individual track artists. All tracks are initially checked. Space toggles a track. Tab moves to its title and then its artist. Shift+Tab goes back. Choose Save checked tracks and a folder. Track numbers are added automatically.
+
+For track searches, the MetaBrainz Foundation logs the disc ID, your IP address and the app version. Audio and your edits stay on your PC. You can turn off automatic searches here at any time. https://metabrainz.org/privacy Use “Search local CD database …” to select a separately created MusicBrainz-CD.sqlite file. This search only reads that file. Keep automatic online search off to stay offline. Enter plays or pauses. Space selects tracks to save. Tab lets you edit the title.
+
+For a CD in the drive or a BIN/CUE image, press Shift+F10 or the Menu key in the track list, or right-click a track. The menu lets you control playback, check tracks, edit the track title and artist and save one track or all checked tracks. Press Esc to return to the list.
+
+Review the format and quality in the same window before saving. In Pro you can change both. Free shows MP3 at 320 kbit/s. Select “Choose folder and save …” and confirm the folder. Cancelling folder selection takes you back to the format settings. Esc returns to the track list with your check marks intact. Press Esc in the list to return to MediaCenter.
+
+In My library, Audio CD opens a drive or BIN/CUE image, even in Free. Hide the entry in the source selection with F4. When local media are enabled, DVD and Blu-ray opens unprotected discs and ISO/IMG images. Under Local media, Music filters audio files. Press Enter to move from the tree to the list. Use the arrow keys to select an action or a listed image and press Enter. Press Escape in the list to return to the tree.
+
+![Tracks 2 and 4 are checked. You can edit the name below the track list.](../bilder/audio-cd-titelliste.png)
+
+![The review shows two tracks in Opus format with a variable bit rate of 384 kbit/s.](../bilder/audio-cd-speichern.png)
+
+### DVD and Blu-ray keyboard navigation
+
+In Local media, press Enter on an unprotected ISO or IMG image. The lists require mpv. Without it, normal playback starts. Shift+F10 offers the default player.
+
+The longest title is suggested as the main feature. Use arrow keys and press Enter to play, pause or resume a title. Tab through chapters, audio tracks and subtitles and press Enter to select. Esc returns from a track or chapter list to titles. Resume uses the saved position. Press Space to check titles, choose Convert selected titles and select a folder.
+
+Use arrow keys and Enter in the original menu. Local text recognition may miss some words and cannot tell which button is highlighted.
+
+In Local media, choose Open disc drive. Insert an unprotected DVD or Blu-ray, select the drive and open the disc. Use Space to check titles. Save titles directly as MKV copies the selection without re-encoding. For an image of the whole disc, choose Save DVD or Blu-ray as ISO in the drive dialog.
+
+### Select audio and subtitles
+
+Quality and audio language are chosen automatically; select other tracks in the context menu. Download settings offers audio description and multiple available audio languages. Subtitle speech starts off; Alt+U enables it. Image subtitles require text subtitles or OCR.
+
+### Photos and albums (Pro)
+
+Open My library → Photos. If the entry is missing, enable Photos under Select media sources. Select an album with the arrow keys. Tab or Enter moves to the photos. Enter opens image information. Escape goes back one level at a time.
+
+From the photo list, press Tab until you reach the divider you want. Left and Right change the column widths. Your screen reader announces the percentages for albums, photos and preview. Escape returns to the photo list. The widths are saved.
+
+On a photo, press the context menu key or Shift+F10 and choose Describe photo with AI. Install the local AI first if required. Press Alt+I to review the result. The menu also includes favourites, albums and slideshow controls.
+
+Expand Photos with Right. Ctrl+E edits details, tags and ratings. Ctrl+Shift+F combines filters. Name a search to create a smart album. Ctrl+Shift+P changes spoken details, music and slides. Shift+F10 opens photo tasks for one photo, visible photos or the collection. Pause, stop or resume unfinished work. Face groups require consent. Matching names merge groups. Switching recognition off erases facial features and group names for this source. Locations are approximate. Export a fresh PNG without metadata. The collection bin keeps the original file.
+
+Analysis stays on your computer. Add GPU support once to an existing caption model. The CPU takes over when needed. Import from separate PC or NAS folders, WebDAV, Immich, Google Photos or OneDrive. Local folders can be checked every five minutes. Copies include metadata.
+
+When you request captions for several photos in one job, the model stays loaded until the job ends. The image context is cleared after each photo. The MediaCenter may reload the model after an error. GPU speed depends on your computer. Double-check numbers and text in photos.
+
+Photo folders also include videos. Use Up and Down to select a photo or video. Enter plays a video. On a photo, F11 opens full screen. Only there do Left and Right change photos. Escape returns to the list. Slideshows and image analysis skip videos.
+
+Press Delete to remove the selected item. The first option keeps the original. For local files you can choose the Windows Recycle Bin instead. This can affect other devices for synced folders. Escape cancels.
+
+### DJ mixer
+
+Ctrl+1 or Ctrl+2 loads deck A or B. Ctrl+Enter crossfades to the selected track, Ctrl+3 to the other deck. Ctrl+4 reads the status, Ctrl+0 stops both decks.
+
+Import the queue and analyse tempo. Optionally select genre and tempo-based mood for Auto-DJ. Each file plays once.
+
+Find outputs before starting. Select separate main and headphone outputs for preview. Changing devices stops both decks.
+
+On a steady beat the mixer estimates timing and tempo. A normal fade works even with an unclear beat or speed changes over 16 percent.
+
+[Back to contents](#contents)
+
+## Network and backups
+
+### Servers & network
+
+In Settings → Servers & network, select a connection type and add a server or network folder. Enter connects a saved item. Shift+F10 opens its actions and Escape returns to the previous control. Local media and Photos share the same connections. Automatic connections retry after network failures. Disconnect temporarily pauses retries until you reconnect or restart the app. In server lists, Tab moves from libraries to content. Shift+Tab goes back. Enter opens a folder. Escape or Backspace returns one level and restores your selection. “Stay signed in” protects the sign-in token for your Windows account. Otherwise sign-in ends when you quit.
+
+Choose “Test connection” to check access. Press Escape during the test or choose “Cancel operation”. An existing connection stays open. In the server dialog, press Tab after cancellation to return to the test button or after success to reach the connect button. For Jellyfin, you can also choose Quick Connect and confirm the code in a signed-in session.
+
+Leave the optional display name blank to use the server or service name. Network folders use the last folder name. Automatic names are numbered if necessary. You can rename connections under Edit.
+
+On Plex, Jellyfin and Emby (Pro), select a movie, song or episode and choose Download original. Press Space to mark several items, seasons or entire series. Shift+F10 opens the actions. Only visible marks in the current list count. Check the file count before confirming.
+
+The server must allow downloads. Files are saved without conversion. If Plex offers multiple versions, the first is used. Split movies keep their separate parts. In the download folder, look under Filme for movies, Serien for episodes grouped by series and Musik for audio. Existing files are kept. To resume, reconnect to the same server account.
+
+In Jellyfin, Emby or Plex, select a video and choose “Check video quality” on the page or with Shift+F10. MediaCenter measures the connection to this server once using up to 512 KiB. For Plex it reads the start of the video. If Plex returns HTTP 500, MediaCenter tries to read the same sample via the original file download. It does not save a file. If several originals are available, it recommends one that leaves room for speed fluctuations. If speed is unknown, it offers the first suitable version. “Play original” starts the selected original. For conversion, choose “Automatic at playback start” or a fixed quality. Speed is measured once. If measurement fails, choose a quality manually. Each setting is an upper limit. None of the three services guarantees hardware encoding in advance. The server CPU may be heavily loaded. Only “Convert anyway” allows conversion for this playback. Escape cancels. Enter in the video list still plays directly.
+
+Switching between the original and a converted stream keeps your position in the same video. During playback, “Read status aloud” reports the actual resolution in pixels and whether the server is converting the video. x264 is a software encoder. Hardware encoding is reported only when confirmed. Otherwise the encoder may be unknown. Shift+F10 opens the context menu. Chromecast sends the selected title if a suitable file is available. Audio and subtitle tracks control current playback. The confirmed quality change is announced once.
+
+### Media servers, photos and switching devices
+
+Pro supports network folders, DLNA, Jellyfin, Emby and Plex. Optional AI descriptions run locally. Release this device directly from Settings.
+
+### Media server file information
+
+In Plex, Jellyfin or Emby, press Tab to reach the information pane below the list. Use the arrow keys to read resolution, format, frame rate, total bit rate and audio. Only data supplied for the first original version is shown. Playback quality may differ after conversion.
+
+### Web interface and profiles
+
+Under Server and network in Settings, open the web interface. Save your administrator username and a password of at least 12 characters. Start the server and open the address in a browser. Sign in with your name and password or a single-use code. Change the name in Administration – Users and devices. Keep MediaCenter running.
+
+Your device must trust the certificate on your home network. Check the SHA-256 fingerprint. Use only on a trusted network.
+
+Use mobile certificate
+
+Start the server. Transfer only MediaCenter-CA.cer using a trusted channel. Check the SHA-256 fingerprint before installing. A new PC address requires a new certificate.
+
+Free includes PC remote control and the TV guide. Pro adds profiles and browser playback. Some services require the provider’s player and an account or subscription. Use Space to select up to 20 shows. Review your selection and confirm recordings on the PC. Escape goes back.
+
+The library shows shared content. Load additional lists in Online services. Some sources require an open list on the PC.
+
+Shared online services use your PC sign-in. Only share with trusted people.
+
+Allow HTTP redirects for live TV
+
+Enable only if needed. Credentials and video may be intercepted between PC and provider. The phone connection on your home network stays encrypted. Applies to the next stream.
+
+On a trusted connection choose Install app or, on iPhone, Share and Add to Home Screen. Keep the PC on.
+
+Sign in with the same profile on the other device. Accept there within 90 seconds.
+
+Play a seekable file, then share the code. Everyone needs access to the item. The host controls seeking and pause.
+
+Sign-in required. Create a guest in Users and devices. The link contains no credentials.
+
+Checks local duplicates and compares the first 210 seconds of episodes. May take time. Originals remain unchanged.
+
+### Protect your database and restore a backup
+
+#### Manage database password
+
+Open the setup wizard under Help and support. Choose Manage database password and confirm. At the next start, enter the same password twice, using at least 12 characters. Escape cancels password setup.
+
+Enter the database password at every startup unless you save it for this Windows account. You will need it again on a new PC.
+
+During encryption, MediaCenter shows the estimated progress. Press F2 to hear the current step and percentage again. Keep MediaCenter open until the final message appears.
+
+Once encrypted, this database requires MediaCenter 2.74.0 or later. Update older installations first. Choose a password and keep it separate from the backup. You will need it on a new PC even if Windows remembers it here. It will also protect the sign-in details saved in your database.
+
+This protects the main database and new backups. Older backups, web accounts, preferences and logs stay as they are.
+
+If you remember the password, anyone using your Windows account can open the database. Use the same menu to remove the saved password. The password itself stays valid. Make a new backup before moving and check it with F2. Copy your media files separately.
+
+#### If an older version cannot open the database
+
+**Check for updates before opening**
+
+> This database needs a newer version of MediaCenter. Check for an update. Your data will stay unchanged.
+
+#### Restore a database backup
+
+On a new PC, press Space to select Restore database backup at first start. Choose a start mode and then the backup file. Enter the backup password if asked. Check the file name. No is selected by default. Choose Yes and press Enter. Press Escape to cancel.
+
+You can restore a backup here if there is no database at the destination. To replace an existing one, open the setup wizard under Help and support.
+
+Choose a .db, .sqlite or .sqlite3 backup. If it is encrypted, enter the password used when you made it. MediaCenter saves the current database before replacing it.
+
+#### Cloud sync, import and export
+
+Setup wizard → Cloud sync, import and export
+
+All steps are optional. Press Enter for the fields or Tab for details. Save and continue applies your changes. Esc remembers this step.
+
+You can also import or export a file. Inactive accounts are transferred only when selected and remain inactive. Existing accounts are unchanged.
+
+An HTTP login is added as inactive on the receiving device. Check the address before enabling it. Sync keeps playback running.
+
+#### Back up for PC, Android and Android TV
+
+Import selected sources and settings from PC, Android or Android TV with .bmc. Scheduled recordings are kept. A full .mcconfig import replaces PC settings and clears the queue and recording schedule.
+
+Press Ctrl+Shift+B and select .bmc. Use Ctrl+Shift+I to import. On Android choose a password-protected backup. Select direct server accounts individually. Licences and insecure connection exceptions remain on each device.
+
+Select with Enter or Space.
+
+Anyone with the file and password can use the selected accounts. Transfer only to your own devices. Select media servers individually.
+
+**Settings you can transfer**
+
+- Available theme, font size, audio track, language, streaming user agent and recording times
+- Xtream favourites, history and custom channel groups for selected sources
+
+#### Automatic cloud sync
+
+Choose Google Drive or OneDrive in Settings, Advanced, Data backup. On Android and Android TV use Back up or restore configuration. Use the same cloud account. Each device has its own ID. Resolve conflicts by choosing a device ID. Turning off sync keeps the cloud files. Back up your database separately.
+
+At startup and every 15 minutes while running. Use the same password on all devices. It is protected by your Windows account. Existing cloud settings apply on first sync. Only checked logins are sent.
+
+Add missing logins from the cloud. Keep existing ones.
+
+Include Xtream favorites, history and groups with logins
+
+#### Messages you may see during sync
+
+> The saved selection is ambiguous. Sync is paused. Select your sources again and save.
+
+> Selection saved. Automatic sync is waiting for your first sign-in. Start sync again and sign in.
+
+> Selection saved on this PC. Cloud sync failed. Check your sign-in and internet connection.
+
+> Could not save your selection. Sync is paused. Please save again.
+
+[Back to contents](#contents)
+
+## Downloads and video formats
+
+### Components and media libraries
+
+Setup selects missing tools. FFmpeg and FFprobe are a pair. You can change each selection. Enable media libraries and YouTube to find RTL Aktuell and Kabel Eins – Achtung Kontrolle in Media libraries. Open a channel to see its latest public videos. Search there by title or description.
+
+### Set up tools and download videos
+
+Go to Settings → Updates → Set up additional tools. Select a tool. Use an existing installation without downloading, or choose Just for me or, if available, All users. More options lets you choose a file. TSDuck is for local TV tuners. Local AI image descriptions (Pro) require a separate download of about 3.4 GB after confirmation. Photos stay on your PC.
+
+Each startup checkbox has a short description. Press Tab to move between tools and Space to select each one individually, including yt-dlp and Deno. To install for all users, confirm the Windows prompt if it appears.
+
+For YouTube and media libraries, MediaCenter selects the best supported download quality available, taking preferred audio description into account. If announcements are enabled you hear “Download started”. The context menu shows whether a title is queued, downloading or paused.
+
+New episodes go in a folder named after the series under “Serien” in the download folder. S01E02 means season 1, episode 2. This also applies to recognised series from media libraries. Standalone programmes go under “Filme”. Existing files stay where they are.
+
+### Check download status with the keyboard
+
+Select a file in Downloads with Up or Down. Press Tab to enter the status field. NVDA reads the progress, speed and amount received. When the server reports the file size, you hear both amounts in MB and, once the speed is known, the estimated time remaining.
+
+In the status field, press Up or Down to refresh the same download. Enter and Space also read the current values. Text wraps in narrow windows. NVDA reads it as one line. The values stay still while you read. Shift+Tab returns to the list.
+
+Choose Speak download status below the field or in the context menu. Alt+Shift+D reads the selected download in Downloads or the active download elsewhere. Change it in Settings → Keyboard shortcuts. Pause and Resume control the queue.
+
+### Video file sizes
+
+In Settings → Accessibility → Screen reader and announcements → File size, choose the information panel, the panel and list, or hide sizes. In the list your screen reader reads the size with the title. “About” marks estimates. Unknown sizes are omitted. The downloaded file may differ. 1 GB is 1,000 MB.
+
+### Download and convert videos
+
+Video conversion on this PC and on a media server requires Pro. Standard downloads are unchanged.
+
+Check one or more videos with Space. Press Shift+F10 and choose Convert video, Convert checked videos or Download and convert. For a regular download choose Download.
+
+MKV copies require FFmpeg and FFprobe. Choose H.265, AV1 or H.266 with libvvenc. Choose a quality preset or an approximate target size in MB per file. Smaller files can reduce quality. The actual size may vary. Originals are kept. Allow extra space for the copy.
+
+In Downloads, open Conversions. Select a job and press Enter to hear progress. Tab to pause, resume or cancel. Esc hides the window while jobs continue. Quitting MediaCenter cancels active conversions.
+
+Choose AVC for H.264. MKV without video re-encoding copies picture and sound without loss and keeps a similar file size. In Plex, Jellyfin or Emby, focus one film with no items checked and choose Check server versions from the context menu. Compare sizes and formats and press Enter to download an existing version. Audio tracks may differ.
+
+For experimental H.264 downloads, choose Convert on the server. Use Tab to select the audio track and maximum quality. Only the MKV is saved by default. Plex may temporarily switch tracks after confirmation. Choose Original and MKV with all tracks to retain embedded audio, subtitles and chapters. Convert HDR locally. Download permission is required.
+
+For a local video, press Shift+F10 and choose AV2 test. Tab through duration, resolution and quality. The tools avmenc.exe and avmdec.exe in tools/avm create up to eight seconds of silent AV2 video. The new folder contains the IVF file and optionally a playable FFV1 test copy with the clip’s embedded tracks.
+
+![Two MKV copies will use H.265 with a target of 1500 MB per file.](../bilder/video-konvertieren.png)
+
+### H.266 and AV2 test
+
+H.266 requires FFmpeg with libvvenc. Optionally put ffmpeg.exe and ffprobe.exe from the same full build in tools/ffmpeg-full in the data folder. This pair is used only for H.266. The AV2 test requires avmenc.exe and avmdec.exe under tools/avm. Use trusted tools only. Select one video in Local media, press Shift+F10 and confirm AV2 test. It writes and checks a silent IVF sample next to the original. It lasts up to one second and cannot be played in MediaCenter.
+
+[Back to contents](#contents)
+
+## Licences and support
+
+### Interface and license
+
+Under Settings → Account & licences → Purchased licence, activate your order key or import a signed license file. See the shop for current prices for one device or up to five devices. Licences do not renew automatically. To extend it, activate the new order key on the same device. The license status shows the term. Free remains available after expiry.
+
+[Prices and licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+
+### Try Pro and request an extension
+
+Have an invitation? Select “Redeem trial code” at first launch or in Settings → Account & licences. Enter the recipient email address, paste the code with Ctrl+V, press Space to confirm device binding and choose “Activate Pro trial”. Activate the first PC within 14 days. All devices share the same end date. Each PC occupies one fixed slot. Free remains available after expiry.
+
+Public trial request for one PC
+
+When Free first asks, choose “Request trial” or “Continue with Free”. No request is sent automatically. Accept the trial terms in the browser before verifying your email. Alternatively, select “Jetzt Testlizenz Beantragen” in the shop. Create a device code in the app’s trial dialog, copy it with Ctrl+C and paste it into the shop within 15 minutes. Confirm your email there. An active purchase hides the offer. During a trial, choose “Extend trial”.
+
+The shop creates the device code for this PC. It works once. The separate eight-digit code sent by email verifies your email address.
+
+In Settings → Account & licences, request a Pro trial. Complete the spam check and accept the terms. Follow the email link and select “Testlizenz beantragen” or enter the code here. Both expire in 15 minutes. Only confirmation via the link or the eight-digit code creates the support ticket. If you use the link, you do not need to enter the code. Check approval in the same dialog. One trial per address and device. Once approved, the trial starts when the app first retrieves the licence successfully. Each trial day lasts 24 hours. An open trial dialog can retrieve the licence automatically. Later checks do not restart the trial. You can request an extension there. Check licence status once approved. Without an extension or activated paid licence, the app returns to Free. When you apply, the shop receives a value derived from your hardware ID if available. This helps identify the PC after Windows is reinstalled.
+
+If you closed the dialog, open Settings → Account & licences and choose “Continue request or enter code”. If the code has expired, choose “Request a new email or device code”. After approval, choose “Check approval and activate” or “Activate approved trial”, depending on the status shown.
+
+During a Pro trial, the window title and licence button show “Pro/Trial”.
+
+Press Escape to return to the licence status. The licence ID starting with BMC-T- helps support identify your trial. Leave the order key field empty for a trial.
+
+You will receive an email with the decision. Your trial is tied to this PC and needs no licence key. You can give a reason in the browser. You can request an extension once per trial.
+
+### Use Pro offline and import a licence file
+
+Offline access lasts up to 24 hours for a trial, 7 days for a monthly licence, 30 days for an annual licence, 90 days for a one-time 2.x purchase and 180 days for Lifetime.
+
+The period starts at the last successful licence check. See “Offline access until” under Settings → Account & licences. Before travelling, select “Check licence status now”. A fixed-term licence always ends by its expiry date. If confirmation lapses, the app switches to Free. A successful check automatically restores Pro if the licence is still valid.
+
+After two unsuccessful checks, the main window shows one reminder with the date and time. It appears within the last 24 hours of offline use for purchases or six hours for trials. “Check now” retries the check. “Dismiss reminder” closes the message. There is no reminder if the licence itself ends at or before that time.
+
+On the offline PC, go to Settings → Account & licences → Device and licence file and choose “Copy device ID”. Sign in to the shop on another device. Under My licences, enter the device ID under Offline activation and download the file. Transfer it to the first PC and choose “Import license file” in the same section.
+
+For files, time runs from issue. Importing the same file again cannot extend access. Download a new file if needed. Support can approve a longer offline period for a specific device until a fixed date.
+
+### Hardware comparison for paid licences
+
+When activating or checking a paid licence online, MediaCenter sends an order-specific value. It helps identify the same PC under My licences after reinstalling Windows. The original hardware ID stays on the PC. For existing licences the shop adds the value during the next successful online check with the updated app. You can also choose Check licence status now. A match is advisory. It does not change seats or the waiting period.
+
+### Optional error reports and consent
+
+With your consent, IT-Service Lippek receives the reporting key, consent, app version and edition (Free, Pro purchase or Pro trial) even without an error. Changes are reported. Errors add technical categories and a random report number.
+
+Turn reporting off with F2. The app then sends only the withdrawal, retrying later if offline. The private key stays on your PC. Logs, email address, device ID and licence key are excluded.
+
+### Automatically send technical error reports
+
+The box is initially checked. Choose “Continue without reports” to decline. MediaCenter remembers your choice. Only “Agree and enable” starts reporting. Press Esc to decide later.
+
+With your consent, IT-Service Lippek receives the reporting key, consent, app version and edition (Free, Pro purchase or Pro trial) even without an error. Changes are reported. Errors add technical categories and a random report number.
+
+Turn reporting off with F2. The app then sends only the withdrawal, retrying later if offline. The private key stays on your PC. Logs, email address, device ID and licence key are excluded.
+
+[Back to contents](#contents)

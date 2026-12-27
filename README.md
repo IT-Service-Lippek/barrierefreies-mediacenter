@@ -2,6 +2,8 @@
 
 [Deutsch](#deutsch) · [English](#english)
 
+[Handbuch](handbuch/de.md) · [User manual](handbuch/en.md) · [Manuel](handbuch/fr.md) · [Manual](handbuch/es.md) · [Manuale](handbuch/it.md) · [Handleiding](handbuch/nl.md) · [Podręcznik](handbuch/pl.md)
+
 ## Deutsch
 
 Mit dem Barrierefreien MediaCenter für Windows können Sie mit Maus, Tastatur, Sprache oder Screenreader fernsehen, Mediatheken durchsuchen und YouTube-Videos abspielen. So finden Sie etwa eine verpasste Sendung in der Mediathek des Senders und starten sie direkt in der App.
