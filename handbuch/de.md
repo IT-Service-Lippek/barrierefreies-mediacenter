@@ -1,4 +1,4 @@
-# MediaCenter · Handbuch · Windows 2.74.2
+# MediaCenter · Handbuch · Windows 2.76.0
 
 **Deutsch** · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -14,6 +14,10 @@ Mit F1 öffnen Sie die Hilfe. Wählen Sie „Handbuch – Online-Version im Brow
 - [Online-Dienste](#online-dienste)
 - [Eigene Medien und Musik](#eigene-medien-und-musik)
 - [Netzwerk und Datensicherung](#netzwerk-und-datensicherung)
+  - [Benutzerverwaltung](#benutzerverwaltung)
+  - [Webserver und Netzwerk](#webserver-und-netzwerk)
+  - [Externer Zugriff über HTTPS](#externer-zugriff-über-https)
+  - [Verfahren zur Domainprüfung](#verfahren-zur-domainprüfung)
 - [Downloads und Videoformate](#downloads-und-videoformate)
 - [Lizenz und Support](#lizenz-und-support)
 
@@ -34,6 +38,8 @@ Beim erneuten Öffnen können Sie zum letzten Schritt zurückkehren oder von vor
 Markieren Sie Ihre Quellen mit der Leertaste und speichern Sie die Auswahl. Danach erscheinen hier die passenden Schritte. Für Vu+ wählen Sie die Option mit M3U und Enigma2. Das Abwählen einer Quelle löscht weder das Konto noch die gespeicherten Inhalte.
 
 Free ist ohne Kauf nutzbar. Hier können Sie eine Testlizenz beantragen oder Pro aktivieren. Nach einer Freischaltung können Sie unter „Quellen auswählen“ weitere Quellen einschalten. Abos anderer Anbieter sind separat.
+
+Strg+K · Meine Startseite und Befehle. Umschalt+F1 · Hilfe zum aktuellen Bereich.
 
 ![Links wählen Sie einen Schritt. Rechts markieren Sie die gewünschten Quellen. Unten können Sie speichern oder den Schritt überspringen.](bilder/setup-de.png)
 
@@ -222,6 +228,8 @@ In der Medienauswahl können Sie YouTube auch in Free aktivieren. Öffentliche V
 
 In YouTube öffnet „Mit Google anmelden“ den Browser. Danach stehen Abos, eigene Playlists und neue Videos der abonnierten Kanäle bereit. Enter öffnet die Auswahl, Umschalt+Tab kehrt zur Kategorie zurück. In der YouTube-Aboliste lässt sich ein Abo über das Kontextmenü beenden. YouTube-Listen werden kurz zwischengespeichert; Verlauf und Mitgliedschaft lassen sich über die offiziellen Verwaltungsseiten bearbeiten.
 
+Unter „YouTube-Konto und Freigaben“ oder „Weitere Aktionen“ können Sie die Verbindung zu YouTube und YouTube Music trennen. Wenn Sie auch den Verlaufsimport freigegeben haben, wählen Sie, welche Verbindung Sie trennen möchten. Die importierte Liste bleibt auf diesem PC, bis Sie ausdrücklich das Löschen wählen. Sie können das auch später nachholen. Ihr Verlauf bei Google und Ihre Dateien in Google Drive bleiben erhalten.
+
 ### Freigaben der Dienste
 
 F2 zeigt unter „Freigaben der Dienste“ den letzten erfolgreichen Abgleich mit dem Shop. Darunter finden Sie die einzelnen Funktionen von YouTube, Google Fotos und Google Drive sowie Spotify, Audible, Amazon Music, Joyn, waipu.tv und Zattoo. Die Freigabe ist unabhängig von Ihrer Anmeldung und Ihrem Tarif. Der Shop erhält bei der Prüfung keine Konto- oder Lizenzdaten. Bei Nutzung prüft das MediaCenter etwa alle fünf Minuten. Ohne Verbindung gilt der letzte bestätigte Stand.
@@ -344,6 +352,16 @@ Vor dem Start „Ausgänge suchen“ wählen. Für das Vorhören Hauptausgang un
 
 Bei regelmäßigem Takt passt das Mischpult Tempo und Einsatz näherungsweise an. Bei unklarer Taktlage oder mehr als 16 Prozent Tempoänderung bleibt die normale Überblendung möglich.
 
+#### Webserver und Netzwerk → DJ-Mischpult → DJ-Sets, Titelvorschlag und Lautstärkeausgleich
+
+Tempo und Takt analysieren → Lautstärke analysierter lokaler Titel angleichen
+
+Passenden Titel vorschlagen → Auf Deck A laden / Auf Deck B laden
+
+Name des DJ-Sets → DJ-Set speichern
+
+Gespeicherte DJ-Sets → DJ-Set laden. Ersetzt die DJ-Titelliste und die Mixeinstellungen am PC. Die Wiedergabe startet erst auf Wunsch.
+
 [Zum Inhalt](#inhalt)
 
 ## Netzwerk und Datensicherung
@@ -364,6 +382,22 @@ Bei Jellyfin, Emby und Plex wählen Sie ein Video und dann „Videoqualität pr�
 
 Wenn Sie beim selben Video zwischen Original und Umwandlung wechseln, bleibt die aktuelle Position erhalten. Mit „Status vorlesen“ hören Sie während der Wiedergabe die tatsächliche Auflösung in Pixeln und ob der Server das Video umwandelt. x264 bedeutet Software-Kodierung. Ein Hardware-Encoder wird nur bei Bestätigung genannt. Fehlt die Bestätigung, ist die Art der Kodierung unbekannt. Umschalt+F10 öffnet das Kontextmenü. Chromecast überträgt den ausgewählten Titel, sofern eine passende Datei verfügbar ist. Audiospur und Untertitel steuern die laufende Wiedergabe. Beim Qualitätswechsel wird das bestätigte Ergebnis einmal angesagt.
 
+#### Benutzerverwaltung
+
+In den Einstellungen finden Sie die Benutzerverwaltung. Am PC und im Browser gilt für jedes Profil dasselbe Passwort. Bei mehreren Konten wählen Sie beim Start ein Profil. Die optionale PIN gilt nur in Ihrem Windows-Konto. Die Verbindungseinstellungen können Sie bei laufendem Webserver speichern. Ein sofortiger Neustart meldet Browser ab und beendet laufende Browserstreams. Sie können den Neustart auch aufschieben.
+
+**Einstellungen → Benutzerverwaltung → Anmeldung für diesen PC einrichten**
+
+Verwenden Sie Ihr MediaCenter-Konto. Die PC-PIN gilt nur hier. Für den Browser und die Datenbank gelten weiterhin die jeweiligen Passwörter.
+
+- **Mit Passwort, ohne gespeicherte Anmeldung**
+- **PIN für diesen PC festlegen** — Geben Sie Ihr Passwort und zweimal dieselbe neue PIN mit 6 bis 12 Ziffern ein.
+- **Anmeldung für dieses Windows-Konto merken** — Bei jedem Start öffnet sich dieses Profil automatisch. Alle Personen mit Zugang zu diesem Windows-Konto können es nutzen. Nur auf einem privaten PC speichern.
+
+**Einstellungen → Benutzerverwaltung → Gespeicherte Anmeldung oder PIN entfernen**
+
+**Einstellungen → Benutzerverwaltung → Auch bei nur einem Konto die Anmeldung verlangen**
+
 ### Medienserver, Fotos und Gerätewechsel
 
 Pro unterstützt Netzwerkordner, DLNA, Jellyfin, Emby und Plex. Die optionale KI beschreibt Bilder lokal. Den Geräteplatz können Sie direkt in den Einstellungen freigeben.
@@ -372,15 +406,88 @@ Pro unterstützt Netzwerkordner, DLNA, Jellyfin, Emby und Plex. Die optionale KI
 
 Wechseln Sie bei Plex, Jellyfin oder Emby mit Tab ins Informationsfeld unter der Liste. Mit den Pfeiltasten lesen Sie Auflösung, Format, Bildrate, Gesamtbitrate und Ton zeilenweise. Die Angaben beziehen sich auf die erste angebotene Originalfassung. Fehlende Angaben lässt das MediaCenter aus. Die Wiedergabequalität nach einer Umwandlung kann abweichen.
 
-### Webinterface und Profile
+### Webserver und Netzwerk
 
-Öffnen Sie in den Einstellungen unter Server und Netzwerk das Webinterface. Speichern Sie Ihren Benutzernamen für die Administration und ein Passwort mit mindestens 12 Zeichen. Starten Sie den Server und öffnen Sie die angezeigte Adresse im Browser. Melden Sie sich mit Name und Passwort oder einem Einmalcode an. Unter „Administration – Benutzer und Geräte“ ändern Sie den Namen. Lassen Sie das MediaCenter geöffnet.
+Richten Sie unter Einstellungen → Benutzerverwaltung ein Administratorkonto mit mindestens 12 Zeichen im Passwort ein. PC und Browser verwenden dasselbe Konto. Unter Server & Netzwerk → Webserver und Netzwerk starten Sie den Webserver. Öffnen Sie die angezeigte Adresse im Browser. Melden Sie sich mit Ihrem Benutzernamen und Passwort oder einem Einmalcode an. Lassen Sie das MediaCenter geöffnet.
+
+#### Webserver neu starten
+
+Konten verwalten Sie unter „Benutzerverwaltung“. Sie können den laufenden Webserver bearbeiten. Wählen Sie anschließend „Speichern“.
+
+Jetzt nur den Webserver neu starten? Dabei werden Browser abgemeldet und laufende Browserstreams beendet. Mit „Nein“ speichern Sie für den nächsten Serverstart. „Abbrechen“ lässt alles unverändert.
+
+#### Heimnetz-Zertifikat für mein Windows-Konto installieren
+
+Bei 127.0.0.1 bleibt die Verbindung auf diesem PC. Der Browser kann HTTP als „Nicht sicher“ kennzeichnen. Für Handy oder Tablet wählen Sie am PC die Heimnetzadresse mit HTTPS und prüfen das Zertifikat.
 
 Für das Heimnetz muss Ihr Gerät dem Zertifikat vertrauen. Vergleichen Sie den SHA-256-Fingerabdruck. Nur in einem vertrauenswürdigen Heimnetz verwenden.
 
-Handy-Zertifikat verwenden
+Dies fügt das angezeigte Serverzertifikat zu den vertrauenswürdigen Stammzertifikaten Ihres Windows-Kontos hinzu. Andere Programme können ihm ebenfalls vertrauen. Prüfen Sie die Adresse und den Fingerabdruck. Nur auf Ihrem eigenen PC bestätigen. Andere Geräte bleiben unverändert. Fortfahren?
+
+#### Handy-Zertifikat verwenden
 
 Starten Sie den Server. Übertragen Sie nur MediaCenter-CA.cer über einen vertrauten Weg. Prüfen Sie vor der Installation den SHA-256-Fingerabdruck. Bei einem Wechsel der PC-Adresse brauchen Sie ein neues Zertifikat.
+
+Bei einer Browserwarnung brechen Sie die Anmeldung ab. Vergleichen Sie die Adresse und den SHA-256-Fingerabdruck des genannten Zertifikats mit den Angaben im Webinterface-Menü am PC. Bei Abweichungen stellen Sie keine Verbindung her.
+
+#### Externer Zugriff über HTTPS
+
+Wählen Sie ein eigenes Mitgliedskonto ohne Fernbedienung. Nur dessen freigegebene Medien sind von außen erreichbar. Das Passwort braucht mindestens 15 Zeichen. Prüfen Sie Freigaben und Router vor dem Start. Änderungen am Mitglied machen eine erneute Freigabe nötig.
+
+**Reverse Proxy auf diesem PC**
+
+Im Reverse Proxy das öffentliche Zertifikat für die Domain anfordern und die automatische Verlängerung einrichten. Das Heimnetz-Zertifikat bleibt getrennt.
+
+**Direkt mit Zertifikat**
+
+Für Let’s Encrypt benötigen Sie einen ACME-Client wie win-acme. Lassen Sie ihn die Domain bestätigen und das Zertifikat erneuern. Wählen Sie die PEM-Kette und den Schlüssel aus. MediaCenter prüft beide Dateien alle fünf Minuten.
+
+#### Direkt mit Let’s Encrypt
+
+**Öffentliche Domain ohne https://** · **Mitglied** → **Zertifikatsassistent für Let’s Encrypt**
+
+Geben Sie Ihre Domain ein. TLS-ALPN-01 ist voreingestellt. Testen Sie das Verfahren vor dem echten Antrag. Router und Firewall ändern Sie selbst.
+
+#### Verfahren zur Domainprüfung
+
+TLS-ALPN-01 nutzt nur TCP 443. HTTP-01 braucht zusätzlich TCP 80. DNS-01 benötigt für die Prüfung keine eingehenden Ports. Wählen Sie do.de, ALL-INKL, Cloudflare, IONOS, Hetzner Cloud oder die manuelle TXT-Eingabe. Der interne Webport bleibt privat.
+
+Für den Zugriff von außen leiten Sie TCP 443 an den angezeigten HTTPS-Port weiter. Eine erfolgreiche DNS-Prüfung allein macht den PC noch nicht erreichbar. Lassen Sie den internen Webport im Heimnetz.
+
+[Let’s Encrypt · TLS-ALPN-01, HTTP-01, DNS-01](https://letsencrypt.org/docs/challenge-types/)
+
+**DNS-01 · DNS-Anbieter**
+
+- **do.de** — Verwenden Sie den speziellen Let’s-Encrypt-Token. do.de löscht nach Namen. Reservieren Sie den Prüfnamen für das MediaCenter und starten Sie keine parallele Prüfung.
+- **ALL-INKL** — Nutzen Sie einen KAS-Zugang mit DNS-Rechten. Das Passwort kann weitere Funktionen freigeben. Alternativ wählen Sie die manuelle TXT-Eingabe.
+- **Cloudflare, IONOS, Hetzner Cloud** — Verwenden Sie ein API-Token mit DNS-Schreibrecht nur für diese Zone. Das MediaCenter legt einen TXT-Eintrag an und entfernt ihn nach der Prüfung.
+
+**DNS-01 · TXT-Eintrag manuell setzen**
+
+Legen Sie beim DNS-Anbieter einen zusätzlichen TXT-Eintrag an. Kopieren Sie Namen und Wert mit Strg+A und Strg+C. Manche Anbieter ergänzen die Domain selbst. Bestehende Einträge unverändert lassen.
+
+**TXT-Eintrag prüfen**
+
+Entfernen Sie erst nach Abschluss der Prüfung den neu angelegten TXT-Eintrag. Warten Sie auf den Hinweis im Assistenten.
+
+Bei jeder neuen Prüfung hinterlegen Sie den TXT-Eintrag selbst. Die Verlängerung erfolgt manuell. Ablaufwarnungen bleiben aktiv.
+
+#### Zertifikatsassistent für Let’s Encrypt
+
+Der Testlauf prüft die Domain und verwirft das Testzertifikat. Beim echten Antrag erscheint der Domainname in öffentlichen Zertifikatsprotokollen.
+
+1. Nutzungsvereinbarung im Browser lesen (PDF)
+2. Ich verwalte diese Domain und stimme der Nutzungsvereinbarung von Let’s Encrypt zu.
+3. Testlauf bei Let’s Encrypt starten
+4. Öffentliches Zertifikat beantragen
+5. Zertifikat übernehmen
+6. Speichern
+
+**Automatisch verlängern, solange der Webserver läuft**
+
+Bei automatischer Verlängerung müssen der Webserver laufen und das gewählte Prüfverfahren weiter funktionieren. Prüfen Sie bei einer Ablaufwarnung die Freigabe und das Ablaufdatum. Bei manueller DNS-Prüfung starten Sie den Assistenten rechtzeitig erneut.
+
+#### Mediathek
 
 Free bietet die PC-Fernbedienung und den Programmführer. Pro ergänzt Profile und Wiedergabe im Browser. Manche Angebote benötigen den Player des Anbieters und ein eigenes Konto oder Abo. Im Programm markieren Sie mit der Leertaste bis zu 20 Sendungen. Prüfen Sie die Auswahl und bestätigen Sie die Aufnahmen am PC. Esc führt zurück.
 
@@ -388,9 +495,23 @@ Die Mediathek zeigt freigegebene Inhalte. Unter „Online-Anbieter“ können Si
 
 Freigegebene Online-Anbieter verwenden die Anmeldung am PC. Geben Sie diese nur für vertraute Personen frei.
 
-HTTP-Weiterleitung für Live-TV erlauben
+#### Verbindung für die Wiedergabe (HTTP/HTTPS)
 
-Nur bei Bedarf einschalten. Zwischen PC und TV-Anbieter können Zugangsdaten und Bildinhalte mitgelesen werden. Die Verbindung zum Handy bleibt im Heimnetz verschlüsselt. Die Änderung gilt ab dem nächsten Stream.
+Nur HTTPS
+
+HTTP-Links werden nur über HTTPS versucht. Ist das nicht möglich, startet die Wiedergabe nicht.
+
+HTTPS bevorzugen
+
+Bei einem HTTP-Link zuerst HTTPS versuchen. Ist HTTPS nicht erreichbar, wird der HTTP-Link verwendet. Bei Zertifikatsfehlern wird abgebrochen.
+
+HTTP ausdrücklich zulassen
+
+HTTP-Links direkt öffnen. HTTPS-Links bleiben verschlüsselt.
+
+Gilt für die nächste Wiedergabe am PC und im Web. Über HTTP können andere Zugangsdaten und Inhalte mitlesen. Anmeldung und Programmführer verwenden weiterhin die eingetragenen Adressen.
+
+Für Live-TV und die Mediathek gelten noch unterschiedliche Regeln. Erst eine Auswahl ersetzt beide Regeln.
 
 Bei sicherer Verbindung im Browsermenü „App installieren“ oder auf dem iPhone „Teilen“ und „Zum Home-Bildschirm“ wählen. Der PC muss laufen.
 
@@ -401,6 +522,18 @@ Erst eine spulbare Datei starten, dann den Raumcode teilen. Alle benötigen Zugr
 Anmeldung erforderlich. Gast unter Benutzer und Geräte anlegen. Der Link enthält keine Zugangsdaten.
 
 Prüft lokale Dateien auf identische Inhalte und vergleicht die ersten 210 Sekunden von Serienfolgen. Kann länger dauern. Originale bleiben unverändert.
+
+#### Fernsehprogramm → Barrierefreiheit
+
+Alle Sendungen · Audiodeskription · Untertitel · Gebärdensprache · Mindestens eine Hilfe → Suche
+
+#### Einstellungen → Startseite anpassen
+
+Wählen Sie bis zu 12 Funktionen. Die Reihenfolge entspricht Ihrer Auswahl. → Schnellzugriffe speichern → Meine Startseite
+
+#### Administration → Cloud-Vorschau
+
+Vergleichen Sie die Einstellungen, die der PC übernehmen würde. Die Vorschau zählt eingehende Einträge einschließlich möglicher Duplikate. Sie speichert und überträgt keine Änderungen. Die Synchronisierung steuern Sie am PC. → Mit Cloud vergleichen
 
 ### Datenbank schützen und Sicherung wiederherstellen
 
@@ -466,6 +599,10 @@ Beim Start und alle 15 Minuten, solange das MediaCenter läuft. Verwenden Sie au
 Neue Zugänge aus der Cloud hinzufügen. Bestehende bleiben erhalten.
 
 Xtream-Favoriten, Verlauf und Gruppen mit den Zugängen übertragen
+
+Bei einem möglichen doppelten Zugang zeigt die Liste die Quellennummer. Markieren Sie für den Versand nur den gewünschten Eintrag. Beim Empfang können Sie die mögliche Doppelung überspringen oder einen getrennten Zugang anlegen. Überspringen lässt die anderen Änderungen zu. Vorhandene Zugänge bleiben erhalten. HTTP-Freigaben werden auf diesem PC separat eingestellt.
+
+Mehrere lokale Zugänge passen zur selben Quelle. Favoriten, Sendergruppen und Verlauf warten auf eine eindeutige Zuordnung. Der nächste Abgleich prüft sie erneut.
 
 #### Mögliche Meldungen bei der Synchronisierung
 

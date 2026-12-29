@@ -1,4 +1,4 @@
-# MediaCenter · Podręcznik · Windows 2.74.2
+# MediaCenter · Podręcznik · Windows 2.76.0
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski**
 
@@ -14,6 +14,10 @@ Naciśnij F1, wybierz podręcznik online i naciśnij Enter, aby otworzyć go w p
 - [Usługi internetowe](#usługi-internetowe)
 - [Własne multimedia i muzyka](#własne-multimedia-i-muzyka)
 - [Sieć i kopie zapasowe](#sieć-i-kopie-zapasowe)
+  - [Zarządzanie użytkownikami](#zarządzanie-użytkownikami)
+  - [Serwer WWW i sieć](#serwer-www-i-sieć)
+  - [Dostęp zewnętrzny HTTPS](#dostęp-zewnętrzny-https)
+  - [Metoda weryfikacji domeny](#metoda-weryfikacji-domeny)
 - [Pobieranie i formaty wideo](#pobieranie-i-formaty-wideo)
 - [Licencje i pomoc](#licencje-i-pomoc)
 
@@ -34,6 +38,8 @@ Po powrocie możesz wznowić od ostatniego kroku lub zacząć od początku. Zapi
 Zaznacz źródła spacją i zapisz wybór, aby zobaczyć odpowiednie kroki. Dla Vu+ wybierz opcję M3U i Enigma2. Odznaczenie źródła zachowuje konto i zapisane treści.
 
 Z wersji Free można korzystać bez zakupu. Tutaj możesz poprosić o licencję próbną lub aktywować Pro. Po aktywacji przejdź do opcji Wybierz źródła, aby włączyć dodatkowe źródła. Abonamenty usług są oddzielne.
+
+Ctrl+K · Strona główna i polecenia. Shift+F1 · Pomoc kontekstowa.
 
 ![Wybierz krok po lewej i zaznacz źródła po prawej. Na dole możesz zapisać zmiany lub pominąć krok.](bilder/setup-pl.png)
 
@@ -220,6 +226,8 @@ W wersji Free można włączyć YouTube przy wyborze źródeł, a następnie wys
 
 W sekcji YouTube zaloguj się przez Google w przeglądarce, aby zobaczyć subskrypcje, playlisty i nowe filmy. Enter otwiera wybraną pozycję. Shift+Tab wraca do kategorii. Subskrypcję YouTube anulujesz w menu kontekstowym. Listy YouTube są krótko przechowywane w pamięci podręcznej; historią i subskrypcją można zarządzać na oficjalnych stronach.
 
+W menu „Konto YouTube i uprawnienia” lub „Więcej działań” możesz odłączyć YouTube i YouTube Music. Jeżeli zezwolono też na import historii, wybierz połączenie do rozłączenia. Zaimportowana lista pozostanie na komputerze do czasu jej usunięcia. Można to zrobić od razu lub później. Historia w Google i pliki na Dysku Google pozostaną bez zmian.
+
 ### Dostępność usług
 
 Naciśnij F2 i znajdź Dostępność usług, aby sprawdzić ostatnią udaną synchronizację i dostępność funkcji YouTube, Zdjęć Google, Dysku Google, Spotify, Audible, Amazon Music, Joyn, waipu.tv i Zattoo. Dostępność jest niezależna od logowania i abonamentu. Podczas korzystania aplikacja sprawdza stan mniej więcej co pięć minut bez wysyłania do sklepu danych konta ani licencji. Bez połączenia obowiązuje ostatni potwierdzony stan.
@@ -334,6 +342,16 @@ Wyszukaj wyjścia przed startem. Wybierz osobne wyjścia słuchawek i głośnik�
 
 Przy stałym rytmie mikser szacuje tempo i wejście. Przejście działa także przy niejasnym rytmie lub różnicy ponad 16 procent.
 
+#### Serwer WWW i sieć → Mikser DJ → Sety DJ, propozycja utworu i wyrównanie głośności
+
+Analizuj tempo i rytm → Wyrównaj głośność przeanalizowanych lokalnych utworów
+
+Zaproponuj pasujący utwór → Wczytaj na deck A / Wczytaj na deck B
+
+Nazwa setu DJ → Zapisz set DJ
+
+Zapisane sety DJ → Wczytaj set DJ. Zastępuje listę DJ i ustawienia miksu na komputerze bez uruchamiania odtwarzania.
+
 [Wróć do spisu treści](#spis-treści)
 
 ## Sieć i kopie zapasowe
@@ -354,6 +372,22 @@ W Jellyfin, Emby lub Plex wybierz film i opcję „Sprawdź jakość wideo”, d
 
 Po przełączeniu między oryginałem a konwersją tego samego filmu pozycja zostaje zachowana. Opcja „Odczytaj stan” podaje rzeczywistą rozdzielczość w pikselach i informuje, czy serwer konwertuje film. x264 to koder programowy. Kodowanie sprzętowe jest zgłaszane tylko po potwierdzeniu. W przeciwnym razie rodzaj kodowania może być nieznany. Shift+F10 otwiera menu kontekstowe. Chromecast przesyła wybrany tytuł, jeśli plik jest obsługiwany. Dźwięk i napisy dotyczą bieżącego odtwarzania. Potwierdzona zmiana jakości jest ogłaszana raz.
 
+#### Zarządzanie użytkownikami
+
+Użytkownikami można zarządzać w ustawieniach. Każdy profil ma to samo hasło na komputerze i w przeglądarce. Przy kilku kontach wybierz profil podczas uruchamiania. Opcjonalny PIN działa tylko na danym koncie Windows. Ustawienia połączenia można zapisać podczas pracy serwera. Ponowne uruchomienie wyloguje użytkowników przeglądarek i przerwie odtwarzanie. Można je odłożyć.
+
+**Ustawienia → Zarządzanie użytkownikami → Skonfiguruj logowanie na tym komputerze**
+
+Użyj konta MediaCenter. PIN działa tylko tutaj. W przeglądarce i bazie danych nadal obowiązują osobne hasła.
+
+- **Hasło bez zapamiętywania**
+- **Ustaw PIN na tym komputerze** — Podaj hasło i dwa razy ten sam PIN od 6 do 12 cyfr.
+- **Zapamiętaj dla tego konta Windows** — Profil otworzy się automatycznie dla każdej osoby z dostępem do tego konta Windows. Zapisuj tylko na prywatnym komputerze.
+
+**Ustawienia → Zarządzanie użytkownikami → Usuń zapisane logowanie lub PIN**
+
+**Ustawienia → Zarządzanie użytkownikami → Wymagaj logowania również przy jednym koncie**
+
 ### Serwery multimediów, zdjęcia i urządzenia
 
 Pro obsługuje foldery sieciowe, DLNA, Jellyfin, Emby i Plex. Opcjonalna funkcja AI opisuje zdjęcia lokalnie po niemiecku. Urządzenie można zwolnić w ustawieniach.
@@ -362,15 +396,88 @@ Pro obsługuje foldery sieciowe, DLNA, Jellyfin, Emby i Plex. Opcjonalna funkcja
 
 W Plex, Jellyfin lub Emby przejdź klawiszem Tab do informacji pod listą. Strzałkami odczytasz rozdzielczość, format, liczbę klatek na sekundę, łączną przepływność i dźwięk. Widoczne są tylko dostępne dane pierwszej wersji oryginalnej. Po konwersji jakość odtwarzania może się zmienić.
 
-### Interfejs WWW i profile
+### Serwer WWW i sieć
 
-W ustawieniach serwera i sieci otwórz interfejs WWW. Zapisz nazwę administratora i hasło mające co najmniej 12 znaków. Uruchom serwer i otwórz adres w przeglądarce. Użyj danych logowania lub jednorazowego kodu. Zmień nazwę w sekcji Administracja – Użytkownicy i urządzenia. Pozostaw MediaCenter włączone.
+W ustawieniach otwórz zarządzanie użytkownikami i utwórz konto administratora z hasłem zawierającym co najmniej 12 znaków. Komputer i przeglądarka używają tego samego konta. Uruchom serwer WWW w sekcji Serwery i sieć. Otwórz wskazany adres w przeglądarce i zaloguj się za pomocą danych konta lub kodu jednorazowego. Pozostaw MediaCenter otwarte.
+
+#### Uruchom ponownie serwer WWW
+
+Kontami zarządzasz w sekcji Zarządzanie użytkownikami. Możesz zmienić ustawienia działającego serwera. Następnie wybierz Zapisz.
+
+Uruchomić ponownie tylko serwer WWW? Przeglądarki zostaną wylogowane i odtwarzanie w nich zostanie przerwane. Nie zapisuje zmiany na następny start. Anuluj nic nie zmienia.
+
+#### Zainstaluj certyfikat sieci domowej dla mojego konta Windows
+
+Przy adresie 127.0.0.1 połączenie pozostaje na tym komputerze. Przeglądarka może oznaczyć HTTP jako niezabezpieczone. Na potrzeby telefonu lub tabletu wybierz na komputerze adres HTTPS sieci domowej i sprawdź certyfikat.
 
 Urządzenie musi ufać certyfikatowi. Sprawdź odcisk SHA-256. Używaj tylko zaufanej sieci.
 
-Użyj certyfikatu telefonu
+Certyfikat serwera zostanie dodany do zaufanych certyfikatów głównych konta Windows. Inne programy również mogą mu ufać. Sprawdź adres i odcisk. Potwierdź tylko na własnym komputerze. Pozostałe urządzenia nie zmienią się. Kontynuować?
+
+#### Użyj certyfikatu telefonu
 
 Uruchom serwer. Prześlij tylko MediaCenter-CA.cer zaufaną drogą. Sprawdź odcisk SHA-256 przed instalacją. Nowy adres komputera wymaga nowego certyfikatu.
+
+W razie ostrzeżenia przeglądarki anuluj logowanie. Porównaj adres i odcisk SHA-256 wskazanego certyfikatu z ustawieniami interfejsu WWW na komputerze. Jeśli się różnią, nie łącz się.
+
+#### Dostęp zewnętrzny HTTPS
+
+Wybierz osobne konto członka bez pilota. Dostępne będą tylko udostępnione mu media. Hasło musi mieć co najmniej 15 znaków. Sprawdź router i udziały. Po zmianie konta ponownie zezwól na dostęp.
+
+**Odwrotne proxy na tym komputerze**
+
+Uzyskaj certyfikat publiczny domeny na odwrotnym serwerze proxy i włącz odnawianie. Certyfikat lokalny jest oddzielny.
+
+**Bezpośrednio z certyfikatem**
+
+Do weryfikacji domeny i odnawiania certyfikatu Let’s Encrypt użyj klienta ACME, np. win-acme. Wybierz łańcuch PEM i klucz. MediaCenter sprawdza oba pliki co pięć minut.
+
+#### Bezpośrednio z Let’s Encrypt
+
+**Domena publiczna bez https://** · **Użytkownik** → **Kreator certyfikatów Let’s Encrypt**
+
+Wpisz domenę. Domyślną metodą jest TLS-ALPN-01. Przetestuj metodę przed złożeniem wniosku. Skonfiguruj router i zaporę samodzielnie.
+
+#### Metoda weryfikacji domeny
+
+TLS-ALPN-01 używa tylko TCP 443. HTTP-01 wymaga także TCP 80. DNS-01 nie wymaga portów przychodzących do weryfikacji. Wybierz do.de, ALL-INKL, Cloudflare, IONOS, Hetzner Cloud lub ręczne dodanie TXT. Nie udostępniaj wewnętrznego portu WWW.
+
+Aby uzyskać dostęp z zewnątrz, przekieruj port TCP 443 na wskazany port HTTPS. Sama weryfikacja DNS nie zapewnia dostępu do komputera. Wewnętrzny port WWW pozostaw w sieci domowej.
+
+[Let’s Encrypt · TLS-ALPN-01, HTTP-01, DNS-01](https://letsencrypt.org/docs/challenge-types/)
+
+**DNS-01 · Dostawca DNS**
+
+- **do.de** — Użyj dedykowanego tokenu Let’s Encrypt. do.de usuwa według nazwy. Zarezerwuj ją dla MediaCenter i unikaj równoczesnych weryfikacji.
+- **ALL-INKL** — Użyj konta KAS z uprawnieniami DNS. Hasło może dawać szerszy dostęp. Możesz również dodać rekord TXT ręcznie.
+- **Cloudflare, IONOS, Hetzner Cloud** — Użyj tokenu API z prawem zapisu DNS tylko w tej strefie. MediaCenter utworzy rekord TXT i usunie go po weryfikacji.
+
+**DNS-01 · Ustaw rekord TXT ręcznie**
+
+Dodaj rekord TXT u dostawcy DNS. Skopiuj nazwę i wartość klawiszami Ctrl+A i Ctrl+C. Niektórzy dostawcy dodają domenę. Nie zmieniaj innych rekordów.
+
+**Sprawdź rekord TXT**
+
+Poczekaj na komunikat kreatora o zakończeniu weryfikacji. Usuń tylko nowo dodany rekord TXT.
+
+Przy każdej weryfikacji dodaj rekord TXT samodzielnie. Odnawianie jest ręczne. Ostrzeżenia o wygaśnięciu pozostają aktywne.
+
+#### Kreator certyfikatów Let’s Encrypt
+
+Test sprawdza domenę i usuwa certyfikat testowy. Po złożeniu właściwego wniosku nazwa domeny pojawi się w publicznych rejestrach certyfikatów.
+
+1. Przeczytaj umowę w przeglądarce (PDF)
+2. Zarządzam tą domeną i akceptuję umowę z Let’s Encrypt.
+3. Uruchom test w Let’s Encrypt
+4. Zamów certyfikat publiczny
+5. Zastosuj certyfikat
+6. Zapisz
+
+**Odnawiaj automatycznie, gdy serwer WWW działa**
+
+Automatyczne odnawianie wymaga działającego serwera WWW i dostępnej metody weryfikacji. Po otrzymaniu ostrzeżenia sprawdź ustawienia udostępniania i termin ważności. Przy ręcznej weryfikacji DNS uruchom kreator ponownie przed tym terminem.
+
+#### Biblioteka
 
 Free zawiera pilot i program TV. Pro dodaje profile i odtwarzanie w przeglądarce. Niektóre usługi wymagają własnego odtwarzacza oraz konta lub abonamentu. Spacją zaznacz do 20 audycji. Sprawdź wybór i potwierdź nagrania na komputerze. Esc umożliwia powrót.
 
@@ -378,9 +485,23 @@ Biblioteka pokazuje udostępnione treści. Kolejne listy wczytasz w sekcji Serwi
 
 Udostępniane serwisy korzystają z konta na komputerze. Udostępniaj je tylko zaufanym osobom.
 
-Zezwól na przekierowania HTTP telewizji na żywo
+#### Połączenie do odtwarzania (HTTP/HTTPS)
 
-Włącz tylko w razie potrzeby. Między komputerem a dostawcą można przechwycić dane logowania i obraz. Połączenie z telefonem pozostaje szyfrowane. Dotyczy następnego strumienia.
+Tylko HTTPS
+
+Łącza HTTP są otwierane wyłącznie przez HTTPS. W razie niepowodzenia odtwarzanie się nie rozpocznie.
+
+Preferuj HTTPS
+
+W przypadku łączy HTTP najpierw spróbuj HTTPS. Jeśli jest niedostępne, użyj łącza HTTP. Błąd certyfikatu przerywa próbę.
+
+Zezwalaj jawnie na HTTP
+
+Otwieraj łącza HTTP bezpośrednio. Łącza HTTPS pozostaną szyfrowane.
+
+Dotyczy kolejnego odtwarzania na komputerze i w przeglądarce. HTTP może ujawnić dane logowania i treści. Logowanie i program TV nadal używają ustawionych adresów.
+
+Telewizja na żywo i biblioteka mają różne reguły. Wybór trybu zastąpi obie.
 
 Przy bezpiecznym połączeniu wybierz instalację lub na iPhonie Udostępnij i Do ekranu początkowego. Komputer musi być włączony.
 
@@ -391,6 +512,18 @@ Uruchom plik z przewijaniem i udostępnij kod. Każdy potrzebuje dostępu. Prowa
 Wymagane logowanie. Dodaj gościa w Użytkownicy i urządzenia. Link bez danych dostępowych.
 
 Wykrywa duplikaty i porównuje pierwsze 210 sekund odcinków. Może potrwać. Nie modyfikuje plików.
+
+#### Program TV → Dostępność
+
+Wszystkie programy · Audiodeskrypcja · Napisy · Język migowy · Co najmniej jedno ułatwienie → Szukaj
+
+#### Ustawienia → Dostosuj stronę główną
+
+Wybierz do 12 funkcji. Pojawią się w kolejności wyboru. → Zapisz skróty → Moja strona główna
+
+#### Administracja → Podgląd chmury
+
+Porównaj ustawienia, które komputer by odebrał. Liczby obejmują możliwe duplikaty. Podgląd nie zapisuje ani nie wysyła zmian. Zarządzaj synchronizacją na komputerze. → Porównaj z chmurą
 
 ### Zabezpieczanie bazy i przywracanie kopii
 
@@ -456,6 +589,10 @@ Przy starcie i co 15 minut działania aplikacji. Użyj wszędzie tego samego has
 Dodaj nowe dane logowania bez zastępowania obecnych.
 
 Uwzględnij ulubione, historię i grupy Xtream
+
+Przy możliwych duplikatach wyświetlany jest numer źródła. Zaznacz tylko źródło do wysłania. Przy odbiorze można pominąć możliwy duplikat lub dodać osobne konto. Pominięcie pozwala zastosować inne zmiany. Istniejące konta zostają zachowane. Ustaw uprawnienia HTTP osobno na tym komputerze.
+
+Kilka kont lokalnych pasuje do tego samego źródła. Ulubione, grupy kanałów i historia zostaną ponownie sprawdzone przy następnej synchronizacji.
 
 #### Możliwe komunikaty synchronizacji
 

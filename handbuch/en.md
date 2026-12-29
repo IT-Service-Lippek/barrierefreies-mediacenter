@@ -1,4 +1,4 @@
-# MediaCenter · User manual · Windows 2.74.2
+# MediaCenter · User manual · Windows 2.76.0
 
 [Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -14,6 +14,10 @@ Press F1, select the online manual and press Enter to open it in your browser. H
 - [Online services](#online-services)
 - [Your media and music](#your-media-and-music)
 - [Network and backups](#network-and-backups)
+  - [User management](#user-management)
+  - [Web server and network](#web-server-and-network)
+  - [External HTTPS access](#external-https-access)
+  - [Domain validation method](#domain-validation-method)
 - [Downloads and video formats](#downloads-and-video-formats)
 - [Licences and support](#licences-and-support)
 
@@ -34,6 +38,8 @@ When you reopen the wizard, resume at your last step or start from the beginning
 Select sources with Space and save your choices to see the relevant steps. For Vu+, select the M3U and Enigma2 option. Clearing a source keeps your account and saved content.
 
 Free works without a purchase. Request a trial or activate Pro here. After activation, open Choose sources to enable more sources. Provider subscriptions are separate.
+
+Ctrl+K · Home and commands. Shift+F1 · Context help.
 
 ![Select a step on the left and check the sources on the right. Save or skip the step below.](bilder/setup-en.png)
 
@@ -220,6 +226,8 @@ You can enable YouTube in the media source selection in Free. Search for and pla
 
 In YouTube, sign in with Google in your browser to see subscriptions, playlists and new uploads. Enter opens the selection. Shift+Tab returns to the category. Use the context menu in YouTube subscriptions to unsubscribe. YouTube lists are cached briefly; history and membership can be managed on the official pages.
 
+Under “YouTube account and permissions” or “More actions”, disconnect YouTube and YouTube Music. If you also granted history access, choose which connection to remove. The imported list stays on this PC until you explicitly delete it, now or later. This does not change your Google history or Google Drive files.
+
 ### Service availability
 
 Press F2 and find Service availability for the last successful shop check and individual entries for YouTube, Google Photos, Google Drive, Spotify, Audible, Amazon Music, Joyn, waipu.tv and Zattoo. Availability is independent of your sign-in and plan. Checks send no account or licence data to the shop. During use the app checks about every five minutes and keeps the last confirmed settings when offline.
@@ -338,6 +346,16 @@ Find outputs before starting. Select separate main and headphone outputs for pre
 
 On a steady beat the mixer estimates timing and tempo. A normal fade works even with an unclear beat or speed changes over 16 percent.
 
+#### Web server and network → DJ mixer → DJ sets, track suggestion and volume levelling
+
+Analyse tempo and beat → Match volume of analysed local tracks
+
+Suggest a matching track → Load onto deck A / Load onto deck B
+
+DJ set name → Save DJ set
+
+Saved DJ sets → Load DJ set. Replaces the DJ list and mix settings on the PC. Playback stays stopped.
+
 [Back to contents](#contents)
 
 ## Network and backups
@@ -358,6 +376,22 @@ In Jellyfin, Emby or Plex, select a video and choose “Check video quality” o
 
 Switching between the original and a converted stream keeps your position in the same video. During playback, “Read status aloud” reports the actual resolution in pixels and whether the server is converting the video. x264 is a software encoder. Hardware encoding is reported only when confirmed. Otherwise the encoder may be unknown. Shift+F10 opens the context menu. Chromecast sends the selected title if a suitable file is available. Audio and subtitle tracks control current playback. The confirmed quality change is announced once.
 
+#### User management
+
+Manage users in Settings. Each profile uses the same password on the PC and in the browser. With several accounts, choose a profile at startup. The optional PIN works only in your Windows account. You can save connection settings while the server is running. Restarting signs out browsers and stops browser streams. You can also defer the restart.
+
+**Settings → User management → Set up sign-in for this PC**
+
+Use your MediaCenter account. The PC PIN works only here. Your browser and database still use their respective passwords.
+
+- **Password without saved sign-in**
+- **Set a PIN for this PC** — Enter your password and the same new PIN of 6 to 12 digits twice.
+- **Remember sign-in for this Windows account** — This profile opens automatically. Anyone using this Windows account can access it. Save on a private PC only.
+
+**Settings → User management → Forget saved sign-in or PIN**
+
+**Settings → User management → Require sign-in even with a single account**
+
 ### Media servers, photos and switching devices
 
 Pro supports network folders, DLNA, Jellyfin, Emby and Plex. Optional AI descriptions run locally. Release this device directly from Settings.
@@ -366,15 +400,88 @@ Pro supports network folders, DLNA, Jellyfin, Emby and Plex. Optional AI descrip
 
 In Plex, Jellyfin or Emby, press Tab to reach the information pane below the list. Use the arrow keys to read resolution, format, frame rate, total bit rate and audio. Only data supplied for the first original version is shown. Playback quality may differ after conversion.
 
-### Web interface and profiles
+### Web server and network
 
-Under Server and network in Settings, open the web interface. Save your administrator username and a password of at least 12 characters. Start the server and open the address in a browser. Sign in with your name and password or a single-use code. Change the name in Administration – Users and devices. Keep MediaCenter running.
+Under Settings, open user management and create an administrator account with a password of at least 12 characters. The PC and browser share the same account. Start the web server under Servers & network. Open the displayed address in your browser and sign in with your username and password or a one-time code. Keep MediaCenter open.
+
+#### Restart web server
+
+Manage accounts under User management. You can edit settings while the server is running. Then choose Save.
+
+Restart just the web server now? This signs browsers out and ends their streams. No saves for the next server start. Cancel leaves everything unchanged.
+
+#### Install home network certificate for my Windows account
+
+At 127.0.0.1 the connection stays on this PC. Your browser may label HTTP as “Not secure”. For a phone or tablet, select the HTTPS home network address on the PC and verify the certificate.
 
 Your device must trust the certificate on your home network. Check the SHA-256 fingerprint. Use only on a trusted network.
 
-Use mobile certificate
+This adds the server certificate shown to your Windows account’s trusted roots. Other programs can trust it too. Check the address and fingerprint. Only confirm on your own PC. Other devices remain unchanged. Continue?
+
+#### Use mobile certificate
 
 Start the server. Transfer only MediaCenter-CA.cer using a trusted channel. Check the SHA-256 fingerprint before installing. A new PC address requires a new certificate.
+
+If the browser warns you, cancel sign-in. Compare the address and SHA-256 fingerprint of the named certificate with the web interface settings on the PC. Do not connect if they differ.
+
+#### External HTTPS access
+
+Choose a dedicated member without remote control. Only its shared media are accessible externally. Use at least 15 password characters. Check shares and router before starting. Authorize again after changing the member.
+
+**Reverse proxy on this PC**
+
+Request the public certificate for the domain in the reverse proxy and set up automatic renewal. The LAN certificate is separate.
+
+**Direct with certificate**
+
+For Let’s Encrypt, use an ACME client such as win-acme to verify the domain and renew the certificate. Select the PEM chain and key. MediaCenter checks both files every five minutes.
+
+#### Direct with Let’s Encrypt
+
+**Public domain without https://** · **Member** → **Let’s Encrypt certificate wizard**
+
+Enter your domain. TLS-ALPN-01 is the default. Test the method before requesting a live certificate. Configure your router and firewall yourself.
+
+#### Domain validation method
+
+TLS-ALPN-01 uses only TCP 443. HTTP-01 also needs TCP 80. DNS-01 needs no inbound ports for validation. Choose do.de, ALL-INKL, Cloudflare, IONOS, Hetzner Cloud or manual TXT entry. Keep the internal web port private.
+
+For external access, forward TCP 443 to the indicated HTTPS port. A successful DNS check alone does not make the PC reachable. Keep the internal web port on the home network.
+
+[Let’s Encrypt · TLS-ALPN-01, HTTP-01, DNS-01](https://letsencrypt.org/docs/challenge-types/)
+
+**DNS-01 · DNS provider**
+
+- **do.de** — Use the dedicated Let’s Encrypt token. do.de deletes by name. Reserve this validation name for MediaCenter and avoid concurrent validations.
+- **ALL-INKL** — Use a KAS account with DNS permissions. Its password may grant broader access. You can also choose manual TXT entry.
+- **Cloudflare, IONOS, Hetzner Cloud** — Use an API token with DNS write access limited to this zone. MediaCenter creates a TXT record and removes it after validation.
+
+**DNS-01 · Set TXT record manually**
+
+Add a TXT record at your DNS provider. Copy the name and value using Ctrl+A and Ctrl+C. Some providers append the domain automatically. Leave existing records unchanged.
+
+**Check TXT record**
+
+Wait until the wizard says the check is complete. Remove only the new TXT record.
+
+Add the TXT record yourself for each new validation. Renewal is manual. Expiry warnings stay enabled.
+
+#### Let’s Encrypt certificate wizard
+
+The test checks the domain and discards the test certificate. A production request puts the domain name in public certificate logs.
+
+1. Read subscriber agreement in browser (PDF)
+2. I control this domain and agree to the Let’s Encrypt Subscriber Agreement.
+3. Start Let’s Encrypt staging test
+4. Request public certificate
+5. Use certificate
+6. Save
+
+**Renew automatically while the web server is running**
+
+For automatic renewal, keep the web server running and the selected validation method available. If an expiry warning appears, check the sharing settings and expiry date. For manual DNS validation, run the wizard again before expiry.
+
+#### Library
 
 Free includes PC remote control and the TV guide. Pro adds profiles and browser playback. Some services require the provider’s player and an account or subscription. Use Space to select up to 20 shows. Review your selection and confirm recordings on the PC. Escape goes back.
 
@@ -382,9 +489,23 @@ The library shows shared content. Load additional lists in Online services. Some
 
 Shared online services use your PC sign-in. Only share with trusted people.
 
-Allow HTTP redirects for live TV
+#### Playback connection (HTTP/HTTPS)
 
-Enable only if needed. Credentials and video may be intercepted between PC and provider. The phone connection on your home network stays encrypted. Applies to the next stream.
+HTTPS only
+
+HTTP links are tried over HTTPS only. If that fails, playback stops.
+
+Prefer HTTPS
+
+Try HTTP links over HTTPS first. Use the HTTP link if HTTPS is unreachable. Stop on certificate errors.
+
+Explicitly allow HTTP
+
+Open HTTP links directly. HTTPS links remain encrypted.
+
+Applies to the next playback on PC and web. HTTP can expose credentials and content. Login and guide still use the configured addresses.
+
+Live TV and the library have different rules. Selecting a mode replaces both.
 
 On a trusted connection choose Install app or, on iPhone, Share and Add to Home Screen. Keep the PC on.
 
@@ -395,6 +516,18 @@ Play a seekable file, then share the code. Everyone needs access to the item. Th
 Sign-in required. Create a guest in Users and devices. The link contains no credentials.
 
 Checks local duplicates and compares the first 210 seconds of episodes. May take time. Originals remain unchanged.
+
+#### TV guide → Accessibility
+
+All programmes · Audio description · Subtitles · Sign language · Any accessibility feature → Search
+
+#### Settings → Customize home
+
+Select up to 12 features. They appear in the order you select them. → Save shortcuts → My home
+
+#### Administration → Cloud preview
+
+Compare settings the PC would receive. Counts include possible duplicates. The preview does not save or upload changes. Manage sync on the PC. → Compare with cloud
 
 ### Protect your database and restore a backup
 
@@ -460,6 +593,10 @@ At startup and every 15 minutes while running. Use the same password on all devi
 Add missing logins from the cloud. Keep existing ones.
 
 Include Xtream favorites, history and groups with logins
+
+Possible duplicates are identified by source number. Select only the entry you want to send. When receiving, you can skip a possible duplicate or add a separate account. Skipping allows other changes to proceed. Existing accounts are kept. Set HTTP permissions separately on this PC.
+
+Multiple local accounts match the same source. Favourites, channel groups and history are on hold. The next sync will check again.
 
 #### Messages you may see during sync
 

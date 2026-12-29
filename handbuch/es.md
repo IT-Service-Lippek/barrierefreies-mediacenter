@@ -1,4 +1,4 @@
-# MediaCenter · Manual · Windows 2.74.2
+# MediaCenter · Manual · Windows 2.76.0
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · **Español** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -14,6 +14,10 @@ Pulsa F1, selecciona el manual en línea y pulsa Intro para abrirlo en el navega
 - [Servicios en línea](#servicios-en-línea)
 - [Multimedia y música](#multimedia-y-música)
 - [Red y copias de seguridad](#red-y-copias-de-seguridad)
+  - [Gestión de usuarios](#gestión-de-usuarios)
+  - [Servidor web y red](#servidor-web-y-red)
+  - [Acceso externo HTTPS](#acceso-externo-https)
+  - [Método de validación del dominio](#método-de-validación-del-dominio)
 - [Descargas y formatos de vídeo](#descargas-y-formatos-de-vídeo)
 - [Licencias y soporte](#licencias-y-soporte)
 
@@ -34,6 +38,8 @@ Al volver, puede continuar en el último paso o empezar desde el principio. Se c
 Marque las fuentes con la barra espaciadora y guarde la selección para ver los pasos correspondientes. Para Vu+, elija la opción M3U y Enigma2. Desmarcar una fuente conserva su cuenta y sus contenidos.
 
 Puede usar Free sin comprar nada. Aquí puede solicitar una prueba o activar Pro. Tras la activación, abra Elegir fuentes para habilitar otras fuentes. Las suscripciones de terceros son independientes.
+
+Ctrl+K · Inicio y comandos. Shift+F1 · Ayuda contextual.
 
 ![Elige un paso a la izquierda y marca las fuentes a la derecha. Abajo puedes guardar o saltar el paso.](bilder/setup-es.png)
 
@@ -220,6 +226,8 @@ En Free puede activar YouTube en la selección de fuentes para buscar y reproduc
 
 En YouTube, inicia sesión con Google en el navegador para ver tus suscripciones, listas y vídeos nuevos. Intro abre la selección. Mayús+Tab vuelve a la categoría. Use el menú contextual de suscripciones de YouTube para darse de baja. Las listas de YouTube se guardan brevemente en caché; el historial y la suscripción se gestionan en las páginas oficiales.
 
+En «Cuenta de YouTube y permisos» o «Más acciones» puedes desconectar YouTube y YouTube Music. Si también autorizaste la importación del historial, elige qué conexión quieres quitar. La lista importada permanecerá en este PC hasta que decidas eliminarla, ahora o más tarde. Se conservan el historial en Google y los archivos de Google Drive.
+
 ### Disponibilidad de servicios
 
 Pulse F2 y busque Disponibilidad de servicios para ver la última comprobación correcta y los permisos de YouTube, Google Fotos, Google Drive, Spotify, Audible, Amazon Music, Joyn, waipu.tv y Zattoo. Son independientes de su sesión y su plan. Durante el uso se comprueban cada cinco minutos aproximadamente sin enviar datos de cuenta o licencia a la tienda. Sin conexión se conserva el último estado confirmado.
@@ -334,6 +342,16 @@ Busca salidas antes de empezar. Usa salidas separadas para auriculares y altavoz
 
 El mezclador estima el tempo y el ritmo estable. Con ritmo incierto o diferencias superiores al 16 % sigue disponible el fundido.
 
+#### Servidor web y red → Mezclador DJ → Sets de DJ, sugerencia y ajuste de volumen
+
+Analizar tempo y ritmo → Igualar el volumen de las pistas locales analizadas
+
+Sugerir pista compatible → Cargar en el deck A / Cargar en el deck B
+
+Nombre del set de DJ → Guardar set de DJ
+
+Sets de DJ guardados → Cargar set de DJ. Sustituye la lista y los ajustes de mezcla del PC sin iniciar la reproducción.
+
 [Volver al índice](#índice)
 
 ## Red y copias de seguridad
@@ -354,6 +372,22 @@ En Jellyfin, Emby o Plex, seleccione un vídeo y elija «Comprobar calidad de v�
 
 Al cambiar entre el original y la conversión del mismo vídeo, se conserva la posición actual. «Leer estado en voz alta» indica la resolución real en píxeles y si el servidor convierte el vídeo. x264 es un codificador por software. La codificación por hardware solo se indica si está confirmada. En caso contrario, el tipo de codificación puede ser desconocido. Mayús+F10 abre el menú contextual. Chromecast envía el título elegido si hay un archivo compatible. Audio y subtítulos controlan la reproducción actual. El cambio confirmado de calidad se anuncia una vez.
 
+#### Gestión de usuarios
+
+Gestione los usuarios en Ajustes. Cada perfil usa la misma contraseña en el PC y en el navegador. Si hay varias cuentas, elija el perfil al iniciar. El PIN opcional solo funciona en su cuenta de Windows. Puede guardar los ajustes de conexión con el servidor en marcha. El reinicio cierra las sesiones del navegador e interrumpe la reproducción. También puede aplazarlo.
+
+**Ajustes → Gestión de usuarios → Configurar inicio de sesión en este PC**
+
+Use su cuenta de MediaCenter. El PIN solo sirve aquí. El navegador y la base de datos mantienen sus contraseñas.
+
+- **Contraseña sin recordar la sesión**
+- **Crear PIN para este PC** — Escriba su contraseña y dos veces el mismo PIN de 6 a 12 dígitos.
+- **Recordar en esta cuenta de Windows** — Este perfil se abre automáticamente para cualquiera que use esta cuenta de Windows. Guárdelo solo en un PC privado.
+
+**Ajustes → Gestión de usuarios → Olvidar inicio de sesión o PIN**
+
+**Ajustes → Gestión de usuarios → Pedir inicio de sesión incluso con una sola cuenta**
+
 ### Servidores multimedia, fotos y dispositivos
 
 Pro permite usar carpetas de red, DLNA, Jellyfin, Emby y Plex. La IA opcional describe las fotos en alemán en el equipo. Puedes liberar el dispositivo en los ajustes.
@@ -362,15 +396,88 @@ Pro permite usar carpetas de red, DLNA, Jellyfin, Emby y Plex. La IA opcional de
 
 En Plex, Jellyfin o Emby, pulse Tab para ir al panel de información bajo la lista. Use las flechas para leer la resolución, el formato, los fotogramas por segundo, la tasa de bits total y el audio. Solo se muestran los datos disponibles de la primera versión original. La calidad de reproducción puede cambiar al convertir.
 
-### Interfaz web y perfiles
+### Servidor web y red
 
-En Servidor y red, abra la interfaz web. Guarde el nombre de administrador y una contraseña de al menos 12 caracteres. Inicie el servidor y abra la dirección en el navegador. Entre con sus datos o un código de un solo uso. Cambie el nombre en Administración – Usuarios y dispositivos. Deje MediaCenter abierto.
+En Ajustes, abra la gestión de usuarios y cree una cuenta de administrador con una contraseña de al menos 12 caracteres. El PC y el navegador comparten la cuenta. Inicie el servidor web en Servidores y red. Abra la dirección indicada en el navegador e inicie sesión con sus credenciales o un código de un solo uso. Mantenga abierto MediaCenter.
+
+#### Reiniciar servidor web
+
+Gestione las cuentas en Gestión de usuarios. Puede cambiar el servidor en marcha. Después pulse Guardar.
+
+¿Reiniciar solo el servidor web ahora? Se cerrarán las sesiones y las reproducciones del navegador. No guarda para el próximo inicio. Cancelar no cambia nada.
+
+#### Instalar el certificado de la red local para mi cuenta de Windows
+
+Con 127.0.0.1 la conexión permanece en este PC. El navegador puede indicar «No seguro» para HTTP. Para un móvil o tableta, seleccione la dirección HTTPS de la red doméstica en el PC y compruebe el certificado.
 
 El dispositivo debe confiar en el certificado. Compruebe la huella SHA-256. Use solo redes de confianza.
 
-Usar certificado móvil
+El certificado del servidor se añadirá a las raíces de confianza de su cuenta de Windows. Otros programas también podrán confiar en él. Compruebe la dirección y la huella. Confirme solo en su PC. Los demás dispositivos no cambian. ¿Continuar?
+
+#### Usar certificado móvil
 
 Inicie el servidor. Transfiera solo MediaCenter-CA.cer por un canal seguro. Verifique la huella SHA-256 antes de instalar. Una dirección nueva requiere un certificado nuevo.
+
+Si el navegador muestra un aviso, cancele el acceso. Compare la dirección y la huella SHA-256 del certificado indicado con la configuración de la interfaz web del PC. Si difieren, no se conecte.
+
+#### Acceso externo HTTPS
+
+Elija un miembro dedicado sin mando a distancia. Solo se verán sus medios compartidos. Use al menos 15 caracteres. Revise permisos y router antes de iniciar. Vuelva a autorizar tras cambios.
+
+**Proxy inverso en este PC**
+
+Solicite el certificado público del dominio en el proxy inverso y configure la renovación automática. El certificado local es independiente.
+
+**Directo con certificado**
+
+Para Let’s Encrypt, use un cliente ACME como win-acme para verificar el dominio y renovar el certificado. Elija la cadena PEM y la clave. MediaCenter revisa ambos archivos cada cinco minutos.
+
+#### Directo con Let’s Encrypt
+
+**Dominio público sin https://** · **Miembro** → **Asistente de certificados de Let’s Encrypt**
+
+Introduzca su dominio. TLS-ALPN-01 es la opción predeterminada. Pruebe el método antes de la solicitud real. Configure el router y el cortafuegos.
+
+#### Método de validación del dominio
+
+TLS-ALPN-01 solo usa TCP 443. HTTP-01 también necesita TCP 80. DNS-01 no exige puertos entrantes para validar. Elija do.de, ALL-INKL, Cloudflare, IONOS, Hetzner Cloud o TXT manual. Mantenga el puerto web interno privado.
+
+Para el acceso externo, redirija el puerto TCP 443 al puerto HTTPS indicado. La verificación DNS por sí sola no hace que el PC sea accesible. Reserve el puerto web interno para la red local.
+
+[Let’s Encrypt · TLS-ALPN-01, HTTP-01, DNS-01](https://letsencrypt.org/docs/challenge-types/)
+
+**DNS-01 · Proveedor DNS**
+
+- **do.de** — Use el token específico de Let’s Encrypt. do.de borra por nombre. Reserve este nombre para MediaCenter y evite validaciones simultáneas.
+- **ALL-INKL** — Use una cuenta KAS con permisos DNS. La contraseña puede dar más acceso. También puede introducir el TXT manualmente.
+- **Cloudflare, IONOS, Hetzner Cloud** — Use un token API con permiso de escritura DNS solo en esta zona. MediaCenter crea un TXT y lo elimina tras la validación.
+
+**DNS-01 · Crear registro TXT manualmente**
+
+Añada un TXT en su proveedor DNS. Copie nombre y valor con Ctrl+A y Ctrl+C. Algunos proveedores añaden el dominio. Conserve los demás registros.
+
+**Comprobar el TXT**
+
+Espere a que el asistente confirme el final de la verificación. Elimine solo el nuevo registro TXT.
+
+Añada el TXT en cada validación. La renovación es manual. Los avisos de caducidad siguen activos.
+
+#### Asistente de certificados de Let’s Encrypt
+
+La prueba verifica el dominio y descarta el certificado de prueba. La solicitud real publica el nombre del dominio en los registros públicos de certificados.
+
+1. Leer el acuerdo en el navegador (PDF)
+2. Controlo este dominio y acepto el acuerdo de Let’s Encrypt.
+3. Iniciar prueba con Let’s Encrypt
+4. Solicitar certificado público
+5. Usar certificado
+6. Guardar
+
+**Renovar automáticamente mientras se ejecuta el servidor web**
+
+Para la renovación automática, mantenga el servidor web en marcha y el método de verificación disponible. Si recibe un aviso, revise los ajustes de acceso y la fecha de caducidad. Con DNS manual, vuelva a ejecutar el asistente antes de esa fecha.
+
+#### Biblioteca
 
 Free incluye el mando y la guía de TV. Pro añade perfiles y reproducción en el navegador. Algunos servicios requieren su propio reproductor y una cuenta o suscripción. Marque hasta 20 programas con Espacio, revíselos y confirme la grabación en el PC. Esc vuelve atrás.
 
@@ -378,9 +485,23 @@ La biblioteca muestra contenido compartido. Cargue más listas en Servicios en l
 
 Los servicios compartidos usan la sesión del PC. Compártalos solo con personas de confianza.
 
-Permitir redirecciones HTTP para TV en vivo
+#### Conexión para reproducir (HTTP/HTTPS)
 
-Active solo si es necesario. Entre el PC y el proveedor se pueden interceptar credenciales y vídeo. El enlace al móvil sigue cifrado. Se aplica al siguiente flujo.
+Solo HTTPS
+
+Los enlaces HTTP solo se abren mediante HTTPS. Si falla, no se reproduce el contenido.
+
+Preferir HTTPS
+
+Con enlaces HTTP se intenta HTTPS primero. Si no está disponible, se usa el enlace HTTP. Se detiene si hay errores de certificado.
+
+Permitir HTTP expresamente
+
+Abrir los enlaces HTTP directamente. Los enlaces HTTPS siguen cifrados.
+
+Se aplica a la próxima reproducción en PC y web. HTTP puede exponer credenciales y contenido. El acceso y la guía usan las direcciones configuradas.
+
+La TV en directo y la biblioteca tienen reglas distintas. Al elegir un modo se sustituyen ambas.
 
 Con conexión segura, instalar la aplicación o en iPhone usar Compartir y Añadir a inicio. Mantén el PC encendido.
 
@@ -391,6 +512,18 @@ Inicia un archivo que permita saltos y comparte el código. Todos necesitan acce
 Se requiere acceso. Crea un invitado en Usuarios y dispositivos. Enlace sin credenciales.
 
 Detecta duplicados locales y compara los primeros 210 segundos de episodios. Puede tardar. No modifica archivos.
+
+#### Guía TV → Accesibilidad
+
+Todos los programas · Audiodescripción · Subtítulos · Lengua de signos · Al menos una ayuda → Buscar
+
+#### Ajustes → Personalizar inicio
+
+Elija hasta 12 funciones. Aparecerán en el orden de selección. → Guardar accesos → Mi inicio
+
+#### Administración → Vista previa de la nube
+
+Compare los ajustes que recibiría el PC. Las cifras incluyen posibles duplicados. La vista previa no guarda ni envía cambios. Gestione la sincronización en el PC. → Comparar con la nube
 
 ### Proteger la base de datos y restaurar una copia
 
@@ -456,6 +589,10 @@ Al iniciar y cada 15 minutos con la aplicación abierta. Use la misma contraseñ
 Añadir nuevos accesos sin reemplazar los existentes.
 
 Incluir favoritos, historial y grupos de Xtream con los accesos
+
+Cada posible duplicado muestra el número de fuente. Marque solo la fuente que quiera enviar. Al recibir puede omitir el posible duplicado o añadir una cuenta separada. Si lo omite, se permiten los demás cambios. Se conservan las cuentas existentes. Configure los permisos HTTP por separado en este PC.
+
+Varios accesos locales coinciden con la misma fuente. Los favoritos, grupos e historial pendientes se comprobarán en la próxima sincronización.
 
 #### Posibles mensajes de sincronización
 

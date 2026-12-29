@@ -1,4 +1,4 @@
-# MediaCenter · Handleiding · Windows 2.74.2
+# MediaCenter · Handleiding · Windows 2.76.0
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md)
 
@@ -14,6 +14,10 @@ Druk op F1, kies de online handleiding en druk op Enter om deze in de browser te
 - [Online diensten](#online-diensten)
 - [Eigen media en muziek](#eigen-media-en-muziek)
 - [Netwerk en reservekopieën](#netwerk-en-reservekopieën)
+  - [Gebruikersbeheer](#gebruikersbeheer)
+  - [Webserver en netwerk](#webserver-en-netwerk)
+  - [Externe HTTPS-toegang](#externe-https-toegang)
+  - [Methode voor domeincontrole](#methode-voor-domeincontrole)
 - [Downloads en videoformaten](#downloads-en-videoformaten)
 - [Licenties en ondersteuning](#licenties-en-ondersteuning)
 
@@ -34,6 +38,8 @@ Wanneer u terugkeert, kunt u bij de laatste stap verdergaan of opnieuw beginnen.
 Vink bronnen aan met de spatiebalk en sla uw keuze op om de bijbehorende stappen te zien. Kies voor Vu+ de optie met M3U en Enigma2. Bij uitvinken blijven uw account en opgeslagen inhoud behouden.
 
 U kunt Free zonder aankoop gebruiken. Vraag hier een proeflicentie aan of activeer Pro. Na activering kunt u via Bronnen kiezen extra bronnen inschakelen. Abonnementen op diensten staan hier los van.
+
+Ctrl+K · Startpagina en opdrachten. Shift+F1 · Contextgevoelige hulp.
 
 ![Kies links een stap en vink rechts de bronnen aan. Onderaan kunt u opslaan of de stap overslaan.](bilder/setup-nl.png)
 
@@ -220,6 +226,8 @@ Schakel in Free YouTube in bij de mediabronnen om zonder aanmelden openbare vide
 
 Log bij YouTube via de browser in met Google om abonnementen, playlists en nieuwe video’s te bekijken. Enter opent de selectie. Shift+Tab keert terug naar de categorie. Gebruik het contextmenu van YouTube-abonnementen om op te zeggen. YouTube-lijsten worden kort gecachet; geschiedenis en lidmaatschap beheert u op de officiële pagina’s.
 
+Via ‘YouTube-account en machtigingen’ of ‘Meer acties’ kunt u YouTube en YouTube Music ontkoppelen. Als u ook het importeren van de geschiedenis hebt toegestaan, kiest u welke verbinding u verbreekt. De geïmporteerde lijst blijft op deze pc staan totdat u deze zelf verwijdert, nu of later. Uw geschiedenis bij Google en uw bestanden op Google Drive blijven behouden.
+
 ### Beschikbaarheid van diensten
 
 Druk op F2 en zoek Beschikbaarheid van diensten voor de laatste geslaagde controle en de toegangsstatus van YouTube, Google Foto’s, Google Drive, Spotify, Audible, Amazon Music, Joyn, waipu.tv en Zattoo. Die staat los van uw aanmelding en abonnement. Tijdens gebruik controleert de app dit ongeveer elke vijf minuten zonder account- of licentiegegevens naar de winkel te sturen. Offline blijft de laatste bevestigde status gelden.
@@ -334,6 +342,16 @@ Zoek uitgangen voor de start. Kies aparte uitgangen voor hoofdtelefoon en luidsp
 
 Bij een vast ritme schat de mixer tempo en inzet. Overvloeien kan ook bij een onzeker ritme of meer dan 16 procent verschil.
 
+#### Webserver en netwerk → DJ-mengpaneel → DJ-sets, tracksuggestie en volumenormalisatie
+
+Tempo en ritme analyseren → Volume van geanalyseerde lokale nummers gelijkmaken
+
+Passend nummer voorstellen → Op deck A laden / Op deck B laden
+
+Naam van de DJ-set → DJ-set opslaan
+
+Opgeslagen DJ-sets → DJ-set laden. Vervangt de DJ-lijst en mixinstellingen op de pc zonder af te spelen.
+
 [Terug naar de inhoud](#inhoud)
 
 ## Netwerk en reservekopieën
@@ -354,6 +372,22 @@ Kies in Jellyfin, Emby of Plex een video en vervolgens ‘Videokwaliteit control
 
 Bij het wisselen tussen de originele en de omgezette versie van dezelfde video blijft de positie behouden. ‘Status voorlezen’ vermeldt de werkelijke resolutie in pixels en of de server de video omzet. x264 is een software-encoder. Hardwarecodering wordt alleen gemeld als deze is bevestigd. Anders kan het type codering onbekend zijn. Shift+F10 opent het contextmenu. Chromecast verstuurt de geselecteerde titel als een geschikt bestand beschikbaar is. Audio en ondertitels gelden voor de huidige weergave. De bevestigde kwaliteitswijziging wordt eenmaal gemeld.
 
+#### Gebruikersbeheer
+
+Beheer gebruikers in de instellingen. Elk profiel gebruikt op de pc en in de browser hetzelfde wachtwoord. Kies bij meerdere accounts een profiel bij het opstarten. De optionele pincode werkt alleen in uw Windows-account. U kunt de verbinding instellen terwijl de server draait. Opnieuw starten meldt browsers af en onderbreekt het afspelen. U kunt dit ook uitstellen.
+
+**Instellingen → Gebruikersbeheer → Aanmelding op deze pc instellen**
+
+Gebruik uw MediaCenter-account. De pincode geldt alleen hier. Browser en database gebruiken hun eigen wachtwoord.
+
+- **Wachtwoord zonder opslaan**
+- **Pincode voor deze pc instellen** — Voer uw wachtwoord in en tweemaal dezelfde pincode van 6 tot 12 cijfers.
+- **Aanmelding voor dit Windows-account onthouden** — Iedereen met toegang tot dit Windows-account opent dit profiel automatisch. Alleen opslaan op een privécomputer.
+
+**Instellingen → Gebruikersbeheer → Opgeslagen aanmelding of pincode verwijderen**
+
+**Instellingen → Gebruikersbeheer → Ook bij één account om aanmelding vragen**
+
 ### Mediaservers, foto’s en apparaten
 
 Pro ondersteunt netwerkmappen, DLNA, Jellyfin, Emby en Plex. De optionele AI beschrijft foto’s lokaal in het Duits. Geef dit apparaat vrij via de instellingen.
@@ -362,15 +396,88 @@ Pro ondersteunt netwerkmappen, DLNA, Jellyfin, Emby en Plex. De optionele AI bes
 
 Druk in Plex, Jellyfin of Emby op Tab om naar het informatievak onder de lijst te gaan. Lees de resolutie, het formaat, de beeldsnelheid, de totale bitsnelheid en het geluid met de pijltjestoetsen. Alleen beschikbare gegevens van de eerste originele versie worden getoond. De afspeelkwaliteit kan na conversie afwijken.
 
-### Webinterface en profielen
+### Webserver en netwerk
 
-Open de webinterface via Server en netwerk in de instellingen. Sla de beheerdersnaam en een wachtwoord van minstens 12 tekens op. Start de server en open het adres in de browser. Gebruik uw gegevens of een eenmalige code. Wijzig de naam in Beheer – Gebruikers en apparaten. Laat MediaCenter open.
+Open gebruikersbeheer in de instellingen en maak een beheerdersaccount met een wachtwoord van minstens 12 tekens. De pc en de browser gebruiken hetzelfde account. Start de webserver via Servers en netwerk. Open het getoonde adres in de browser en meld u aan met uw gegevens of een eenmalige code. Laat MediaCenter open.
+
+#### Webserver herstarten
+
+Beheer accounts via Gebruikersbeheer. U kunt de actieve server wijzigen. Kies daarna Opslaan.
+
+Alleen de webserver nu herstarten? Browsers worden afgemeld en streams gestopt. Nee bewaart voor de volgende start. Annuleren wijzigt niets.
+
+#### Thuisnetwerkcertificaat voor mijn Windows-account installeren
+
+Bij 127.0.0.1 blijft de verbinding op deze pc. De browser kan HTTP als ‘Niet beveiligd’ markeren. Kies voor telefoon of tablet op de pc het HTTPS-adres van het thuisnetwerk en controleer het certificaat.
 
 Vertrouw het certificaat op uw apparaat en controleer de SHA-256-vingerafdruk. Gebruik alleen een vertrouwd netwerk.
 
-Mobiel certificaat gebruiken
+Het servercertificaat wordt toegevoegd aan de vertrouwde basiscertificaten van uw Windows-account. Andere programma’s kunnen het ook vertrouwen. Controleer adres en vingerafdruk. Bevestig alleen op uw eigen pc. Andere apparaten blijven ongewijzigd. Doorgaan?
+
+#### Mobiel certificaat gebruiken
 
 Start de server. Verzend alleen MediaCenter-CA.cer via een vertrouwd kanaal. Controleer de SHA-256-vingerafdruk voor installatie. Bij een ander pc-adres is een nieuw certificaat nodig.
+
+Annuleer bij een browserwaarschuwing het aanmelden. Vergelijk het adres en de SHA-256-vingerafdruk van het genoemde certificaat met de webinstellingen op de pc. Maak bij verschillen geen verbinding.
+
+#### Externe HTTPS-toegang
+
+Kies een apart lid zonder afstandsbediening. Alleen diens gedeelde media zijn beschikbaar. Gebruik minstens 15 tekens. Controleer router en delen voor de start. Geef na wijzigingen opnieuw toestemming.
+
+**Reverse proxy op deze pc**
+
+Vraag het openbare certificaat voor het domein aan in de reverse proxy en stel automatische verlenging in. Het lokale certificaat staat hier los van.
+
+**Direct met certificaat**
+
+Gebruik voor Let’s Encrypt een ACME-client zoals win-acme om het domein te bevestigen en het certificaat te vernieuwen. Selecteer de PEM-keten en sleutel. MediaCenter controleert beide bestanden elke vijf minuten.
+
+#### Direct met Let’s Encrypt
+
+**Openbaar domein zonder https://** · **Lid** → **Certificaatwizard voor Let’s Encrypt**
+
+Voer uw domein in. TLS-ALPN-01 is de standaard. Test de methode vóór de echte aanvraag. Stel de router en firewall zelf in.
+
+#### Methode voor domeincontrole
+
+TLS-ALPN-01 gebruikt alleen TCP 443. HTTP-01 vereist ook TCP 80. DNS-01 vereist geen inkomende poorten voor de controle. Kies do.de, ALL-INKL, Cloudflare, IONOS, Hetzner Cloud of handmatige TXT-invoer. Houd de interne webpoort privé.
+
+Stuur voor externe toegang TCP-poort 443 door naar de aangegeven HTTPS-poort. Een geslaagde DNS-controle alleen maakt de pc nog niet bereikbaar. Houd de interne webpoort binnen het thuisnetwerk.
+
+[Let’s Encrypt · TLS-ALPN-01, HTTP-01, DNS-01](https://letsencrypt.org/docs/challenge-types/)
+
+**DNS-01 · DNS-provider**
+
+- **do.de** — Gebruik het speciale Let’s Encrypt-token. do.de verwijdert op naam. Reserveer de naam voor MediaCenter en vermijd gelijktijdige controles.
+- **ALL-INKL** — Gebruik een KAS-account met DNS-rechten. Het wachtwoord kan ruimere toegang geven. U kunt het TXT-record ook zelf invoeren.
+- **Cloudflare, IONOS, Hetzner Cloud** — Gebruik een API-token met DNS-schrijfrecht voor alleen deze zone. MediaCenter maakt een TXT-record en verwijdert het na controle.
+
+**DNS-01 · TXT-record handmatig instellen**
+
+Voeg bij de DNS-provider een TXT-record toe. Kopieer naam en waarde met Ctrl+A en Ctrl+C. Sommige providers voegen het domein toe. Laat bestaande records staan.
+
+**TXT-record controleren**
+
+Wacht tot de wizard meldt dat de controle klaar is. Verwijder dan alleen het nieuwe TXT-record.
+
+Voer bij elke controle zelf het TXT-record in. U verlengt handmatig. Verloopmeldingen blijven actief.
+
+#### Certificaatwizard voor Let’s Encrypt
+
+De test controleert het domein en verwijdert het testcertificaat. Bij de echte aanvraag verschijnt de domeinnaam in openbare certificaatlogboeken.
+
+1. Voorwaarden in de browser lezen (PDF)
+2. Ik beheer dit domein en ga akkoord met de voorwaarden van Let’s Encrypt.
+3. Test bij Let’s Encrypt starten
+4. Openbaar certificaat aanvragen
+5. Certificaat gebruiken
+6. Opslaan
+
+**Automatisch verlengen zolang de webserver draait**
+
+Voor automatische verlenging moet de webserver blijven draaien en de gekozen controlemethode beschikbaar blijven. Controleer bij een waarschuwing de toegangsinstellingen en de vervaldatum. Start bij handmatige DNS-controle de wizard opnieuw vóór die datum.
+
+#### Bibliotheek
 
 Free biedt afstandsbediening en tv-gids. Pro voegt profielen en afspelen in de browser toe. Sommige diensten vereisen hun eigen speler en een account of abonnement. Selecteer met Spatie tot 20 programma’s. Controleer en bevestig op de pc. Esc gaat terug.
 
@@ -378,9 +485,23 @@ De bibliotheek toont gedeelde inhoud. Laad extra lijsten via Online diensten. Vo
 
 Gedeelde diensten gebruiken uw pc-aanmelding. Deel alleen met vertrouwde personen.
 
-HTTP-omleidingen voor live-tv toestaan
+#### Verbinding voor afspelen (HTTP/HTTPS)
 
-Alleen indien nodig. Inloggegevens en beeld kunnen tussen pc en aanbieder worden onderschept. De verbinding met uw telefoon blijft versleuteld. Geldt vanaf de volgende stream.
+Alleen HTTPS
+
+HTTP-links worden alleen via HTTPS geopend. Als dat niet lukt, start het afspelen niet.
+
+Voorkeur voor HTTPS
+
+Probeer HTTP-links eerst via HTTPS. Gebruik de HTTP-link als HTTPS onbereikbaar is. Stop bij certificaatfouten.
+
+HTTP uitdrukkelijk toestaan
+
+Open HTTP-links direct. HTTPS-links blijven versleuteld.
+
+Geldt vanaf de volgende weergave op pc en web. Via HTTP kunnen anderen inloggegevens en inhoud meelezen. Aanmelding en gids gebruiken de ingestelde adressen.
+
+Live-tv en de bibliotheek hebben verschillende regels. Een keuze vervangt beide regels.
 
 Kies via een veilige verbinding App installeren of op iPhone Deel en Zet op beginscherm. Laat de pc aan.
 
@@ -391,6 +512,18 @@ Start een doorzoekbaar bestand en deel de code. Iedereen heeft toegang nodig. De
 Aanmelden vereist. Maak een gast onder Gebruikers en apparaten. De link bevat geen inloggegevens.
 
 Zoekt lokale duplicaten en vergelijkt de eerste 210 seconden van afleveringen. Dit kan duren. Bestanden blijven intact.
+
+#### Tv-gids → Toegankelijkheid
+
+Alle programma’s · Audiodescriptie · Ondertiteling · Gebarentaal · Minstens één hulpmiddel → Zoeken
+
+#### Instellingen → Startpagina aanpassen
+
+Kies tot 12 functies. Ze verschijnen in de volgorde van selectie. → Snelkoppelingen opslaan → Mijn startpagina
+
+#### Beheer → Cloudvoorbeeld
+
+Vergelijk de instellingen die de pc zou ontvangen. De aantallen omvatten mogelijke duplicaten. Het voorbeeld slaat geen wijzigingen op en verstuurt ze niet. Beheer synchronisatie op de pc. → Vergelijken met de cloud
 
 ### Database beveiligen en back-up terugzetten
 
@@ -456,6 +589,10 @@ Bij het starten en elke 15 minuten zolang de app draait. Gebruik overal hetzelfd
 Nieuwe aanmeldingen toevoegen. Bestaande blijven behouden.
 
 Xtream-favorieten, geschiedenis en groepen meenemen
+
+Bij mogelijke dubbele accounts staat het bronnummer. Selecteer alleen de gewenste bron om te verzenden. Bij ontvangst kunt u een mogelijk duplicaat overslaan of een apart account toevoegen. De andere wijzigingen kunnen doorgaan. Bestaande accounts blijven behouden. Stel HTTP-machtigingen afzonderlijk in op deze pc.
+
+Meerdere lokale accounts passen bij dezelfde bron. Favorieten, groepen en geschiedenis worden bij de volgende synchronisatie opnieuw gecontroleerd.
 
 #### Mogelijke meldingen tijdens synchronisatie
 
