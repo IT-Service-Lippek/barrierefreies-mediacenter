@@ -1,4 +1,4 @@
-# MediaCenter · Handbuch · Windows 2.76.0
+# MediaCenter · Handbuch · Windows 2.76.1
 
 **Deutsch** · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -672,7 +672,13 @@ Für H.266 brauchen Sie FFmpeg mit libvvenc. Als Alternative zur normalen Instal
 
 ### Oberfläche und Lizenz
 
-Unter Einstellungen → Konto & Lizenzen → Kauflizenz können Sie den Bestellschlüssel aktivieren oder eine signierte Lizenzdatei importieren. Im Shop finden Sie die aktuellen Preise für ein Gerät oder bis zu fünf Geräte. Keine automatische Verlängerung. Für eine Verlängerung aktivieren Sie den neuen Bestellschlüssel auf demselben Gerät. Die Anzeige nennt die Laufzeit. Nach Ablauf können Sie Free weiter nutzen.
+Unter Einstellungen → Konto & Lizenzen → Kauflizenz können Sie den Bestellschlüssel aktivieren oder eine signierte Lizenzdatei importieren.
+
+Der Shop zeigt die Preise für ein oder bis zu fünf Geräte. Bei einer Einmalzahlung für einen Monat oder ein Jahr endet die Lizenz automatisch. Sie können danach Free weiter nutzen. Dauerlizenzen für Version 2.x und Lifetime müssen Sie nicht verlängern.
+
+Für ein Abo brauchen Sie ein Kundenkonto. Bei der Tarifwahl sehen Sie den Folgepreis und den voraussichtlichen ersten Abbuchungstermin. Die Auswahl allein schließt kein Abo ab. Bezahlen Sie zunächst nur die erste Laufzeit. Bestätigen Sie dann die Verlängerung auf der Bestellbestätigungsseite oder später unter „Meine Lizenzen“ und zusätzlich bei Stripe oder PayPal. Ohne beide Bestätigungen gibt es keine Folgeabbuchung.
+
+Ein bestätigtes Monatsabo verlängert sich monatlich. Beim Jahresabo zahlen Sie nach dem ersten Jahr standardmäßig monatlich zum vereinbarten Monatspreis.
 
 [Preise und Lizenzen](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 

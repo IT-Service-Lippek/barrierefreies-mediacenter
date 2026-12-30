@@ -1,4 +1,4 @@
-# MediaCenter · Handleiding · Windows 2.76.0
+# MediaCenter · Handleiding · Windows 2.76.1
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md)
 
@@ -658,7 +658,13 @@ H.266 vereist FFmpeg met libvvenc. Plaats eventueel ffmpeg.exe en ffprobe.exe ui
 
 ### Interface en licentie
 
-Activeer de bestelsleutel of importeer een ondertekend licentiebestand via Instellingen → Account en licenties → Gekochte licentie. In de winkel vindt u de actuele prijzen voor één apparaat of maximaal vijf apparaten. Geen automatische verlenging. Activeer de sleutel van een nieuwe bestelling op hetzelfde apparaat om te verlengen. Na afloop kun je Free blijven gebruiken.
+Activeer de bestelsleutel of importeer een ondertekend licentiebestand via Instellingen → Account en licenties → Gekochte licentie.
+
+De winkel toont de prijzen voor één of maximaal vijf apparaten. Bij een eenmalige betaling voor een maand of een jaar verloopt je licentie vanzelf aan het eind van die periode. Je kunt Free blijven gebruiken. Permanente licenties voor versie 2.x en Lifetime hoef je niet te verlengen.
+
+Voor een abonnement heb je een klantaccount nodig. Bij de tariefkeuze zie je de verlengingsprijs en de verwachte datum van de eerste vervolgafschrijving. Alleen een tarief kiezen sluit nog geen abonnement af. Betaal eerst de eerste periode. Bevestig de verlenging op de bestelbevestigingspagina of later onder ‘Mijn licenties’ en ook bij Stripe of PayPal. Zonder beide bevestigingen volgen er geen afschrijvingen.
+
+Een bevestigd maandabonnement wordt elke maand verlengd. Na het eerste jaar wordt een jaarabonnement standaard maandelijks gefactureerd tegen de afgesproken maandprijs.
 
 [Prijzen en licenties](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 

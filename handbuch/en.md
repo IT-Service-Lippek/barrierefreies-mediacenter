@@ -1,4 +1,4 @@
-# MediaCenter · User manual · Windows 2.76.0
+# MediaCenter · User manual · Windows 2.76.1
 
 [Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -666,7 +666,13 @@ H.266 requires FFmpeg with libvvenc. Optionally put ffmpeg.exe and ffprobe.exe f
 
 ### Interface and license
 
-Under Settings → Account & licences → Purchased licence, activate your order key or import a signed license file. See the shop for current prices for one device or up to five devices. Licences do not renew automatically. To extend it, activate the new order key on the same device. The license status shows the term. Free remains available after expiry.
+Under Settings → Account & licences → Purchased licence, activate your order key or import a signed license file.
+
+The shop lists prices for one device or up to five. A one-off payment for one month or one year covers that term only. Your licence expires automatically and you can continue using Free. Perpetual licences for version 2.x and Lifetime need no renewal.
+
+A subscription requires a customer account. When choosing a plan, you can see the renewal price and the estimated date of the first recurring charge. Selecting a plan alone does not start a subscription. Pay for the initial term first. Confirm renewal on the order confirmation page or later under “My licences”, and also with Stripe or PayPal. There are no further charges without both confirmations.
+
+A confirmed monthly subscription renews every month. After the first year, an annual subscription defaults to monthly billing at the agreed monthly price.
 
 [Prices and licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 

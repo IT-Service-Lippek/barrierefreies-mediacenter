@@ -1,4 +1,4 @@
-# MediaCenter · Podręcznik · Windows 2.76.0
+# MediaCenter · Podręcznik · Windows 2.76.1
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski**
 
@@ -658,7 +658,13 @@ H.266 wymaga FFmpeg z libvvenc. Możesz umieścić ffmpeg.exe i ffprobe.exe z te
 
 ### Interfejs i licencja
 
-W menu Ustawienia → Konto i licencje → Zakupiona licencja aktywuj klucz zamówienia lub zaimportuj podpisany plik licencji. Aktualne ceny licencji na jedno urządzenie lub maksymalnie pięć urządzeń znajdziesz w sklepie. Licencje nie odnawiają się automatycznie. Aby przedłużyć licencję, aktywuj klucz z nowego zamówienia na tym samym urządzeniu. Po wygaśnięciu licencji można nadal korzystać z wersji Free.
+W menu Ustawienia → Konto i licencje → Zakupiona licencja aktywuj klucz zamówienia lub zaimportuj podpisany plik licencji.
+
+W sklepie znajdziesz ceny dla jednego urządzenia lub maksymalnie pięciu urządzeń. Po jednorazowej opłacie za miesiąc lub rok licencja wygasa automatycznie po tym okresie. Nadal możesz korzystać z wersji Free. Licencje bezterminowe na wersję 2.x i Lifetime nie wymagają odnowienia.
+
+Do subskrypcji potrzebujesz konta klienta. Przy wyborze planu zobaczysz cenę odnowienia i przewidywaną datę pierwszej kolejnej płatności. Sam wybór planu nie uruchamia subskrypcji. Najpierw opłać pierwszy okres. Następnie potwierdź odnowienie na stronie potwierdzenia zamówienia lub później w sekcji „Moje licencje”, a także w serwisie Stripe lub PayPal. Bez obu potwierdzeń nie będzie kolejnych obciążeń.
+
+Potwierdzona subskrypcja miesięczna odnawia się co miesiąc. Po pierwszym roku subskrypcja roczna jest domyślnie rozliczana co miesiąc według uzgodnionej stawki miesięcznej.
 
 [Ceny i licencje](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 

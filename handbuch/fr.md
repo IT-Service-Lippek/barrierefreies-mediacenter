@@ -1,4 +1,4 @@
-# MediaCenter · Manuel · Windows 2.76.0
+# MediaCenter · Manuel · Windows 2.76.1
 
 [Deutsch](de.md) · [English](en.md) · **Français** · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -658,7 +658,13 @@ H.266 nécessite FFmpeg avec libvvenc. Vous pouvez placer ffmpeg.exe et ffprobe.
 
 ### Interface et licence
 
-Dans Paramètres → Compte et licences → Licence achetée, activez la clé de votre commande ou importez un fichier de licence signé. La boutique indique les tarifs pour un appareil ou jusqu’à cinq appareils. Le renouvellement est manuel. Pour prolonger la licence, activez la clé de la nouvelle commande sur le même appareil. Après expiration, vous pouvez utiliser Free.
+Dans Paramètres → Compte et licences → Licence achetée, activez la clé de votre commande ou importez un fichier de licence signé.
+
+La boutique indique les tarifs pour un ou jusqu’à cinq appareils. En cas de paiement unique pour un mois ou un an, la licence expire automatiquement à la fin de la période. Vous pouvez continuer à utiliser Free. Les licences permanentes pour la version 2.x et Lifetime ne nécessitent aucun renouvellement.
+
+Un compte client est nécessaire pour vous abonner. Lors du choix du tarif, vous voyez le prix du renouvellement et la date prévue du premier prélèvement récurrent. Ce choix seul ne vous engage pas. Réglez la première période, puis confirmez le renouvellement sur la page de confirmation de la commande ou plus tard dans « Mes licences », ainsi qu’auprès de Stripe ou PayPal. Sans ces deux confirmations, aucun autre prélèvement ne sera effectué.
+
+L’abonnement mensuel confirmé se renouvelle chaque mois. Après la première année, la facturation de l’abonnement annuel devient mensuelle par défaut, au tarif mensuel convenu.
 
 [Tarifs et licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
