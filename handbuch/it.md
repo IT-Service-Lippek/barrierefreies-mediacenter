@@ -4,7 +4,7 @@
 
 Premi F1, seleziona il manuale online e premi Invio per aprirlo nel browser. Gli argomenti della guida sono disponibili anche offline. Alcune immagini mostrano l’interfaccia in tedesco.
 
-[Ultima versione](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Prezzi e licenze](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Ultima versione](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Prezzi e licenze](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 ## Indice
 

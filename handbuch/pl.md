@@ -4,7 +4,7 @@
 
 Naciśnij F1, wybierz podręcznik online i naciśnij Enter, aby otworzyć go w przeglądarce. Tematy pomocy są też dostępne offline. Niektóre obrazy pokazują niemiecki interfejs.
 
-[Najnowsza wersja](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Ceny i licencje](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Najnowsza wersja](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Ceny i licencje](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 ## Spis treści
 

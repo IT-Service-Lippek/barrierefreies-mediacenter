@@ -4,7 +4,7 @@
 
 Mit F1 öffnen Sie die Hilfe. Wählen Sie „Handbuch – Online-Version im Browser öffnen“ und drücken Sie Enter. Die Hilfethemen sind auch ohne Internet verfügbar. Einige Bilder zeigen die deutsche Oberfläche.
 
-[Aktuelle Version](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Preise und Lizenzen](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Aktuelle Version](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Preise und Lizenzen](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 ## Inhalt
 

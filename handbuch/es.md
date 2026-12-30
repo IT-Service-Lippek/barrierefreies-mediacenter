@@ -4,7 +4,7 @@
 
 Pulsa F1, selecciona el manual en línea y pulsa Intro para abrirlo en el navegador. Los temas de ayuda también están disponibles sin conexión. Algunas imágenes muestran la interfaz en alemán.
 
-[Última versión](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Precios y licencias](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Última versión](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Precios y licencias](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 ## Índice
 

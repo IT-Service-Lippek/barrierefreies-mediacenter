@@ -4,7 +4,7 @@
 
 Druk op F1, kies de online handleiding en druk op Enter om deze in de browser te openen. De helponderwerpen zijn ook offline beschikbaar. Enkele afbeeldingen tonen de Duitse interface.
 
-[Nieuwste versie](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [Prijzen en licenties](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Nieuwste versie](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Prijzen en licenties](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 ## Inhoud
 

@@ -145,9 +145,9 @@ Weitere Ansichten aus Version 2.70.1 mit Beispielsendern
 
 ### Downloads und Versionshinweise
 
-[Aktuelle Windows-Version herunterladen](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [MediaCenter im Shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Aktuelle Windows-Version herunterladen](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [MediaCenter im Shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
-Für jede veröffentlichte Version finden Sie die Änderungen auf der Release-Seite. Die zugehörigen Windows-Dateien stehen dort unter „Assets“. [Zu den Downloads und Versionshinweisen](https://github.com/blinddark/barrierefreies-mediacenter/releases)
+Für jede veröffentlichte Version finden Sie die Änderungen auf der Release-Seite. Die zugehörigen Windows-Dateien stehen dort unter „Assets“. [Zu den Downloads und Versionshinweisen](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases)
 
 ## English
 
@@ -290,6 +290,6 @@ Additional views from version 2.70.1 with sample channels
 
 ### Downloads and release notes
 
-[Download the latest stable Windows release](https://github.com/blinddark/barrierefreies-mediacenter/releases/latest) · [MediaCenter shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
+[Download the latest stable Windows release](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [MediaCenter shop](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
-Each published release has its own page describing what changed. The Windows downloads for that version appear under “Assets”. [View downloads and release notes](https://github.com/blinddark/barrierefreies-mediacenter/releases)
+Each published release has its own page describing what changed. The Windows downloads for that version appear under “Assets”. [View downloads and release notes](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases)
