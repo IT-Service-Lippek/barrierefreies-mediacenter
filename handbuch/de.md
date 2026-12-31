@@ -1,4 +1,4 @@
-# MediaCenter · Handbuch · Windows 2.76.1
+# MediaCenter · Handbuch · Windows 2.76.2
 
 **Deutsch** · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -725,6 +725,8 @@ Für H.266 brauchen Sie FFmpeg mit libvvenc. Als Alternative zur normalen Instal
 ## Lizenz und Support
 
 ### Oberfläche und Lizenz
+
+Über „Lizenz“ können Sie Pro kaufen und nach Zahlungseingang automatisch übernehmen. Vergleichen Sie im Shop die letzten sechs Zeichen der Gerätekennung und setzen Sie das Häkchen nur bei Übereinstimmung. Öffnen Sie das MediaCenter innerhalb einer Stunde. Bei älteren Bestellungen wählen Sie „Bestellschlüssel eingeben“. Unter „Lizenz wechseln“ sehen Sie im angemeldeten Shopkonto weitere Lizenzen oder Upgrades. Ein Wechsel gibt den alten Platz nicht frei. Unter „Pro-Geräte verwalten“ prüfen Sie die Geräte mit Ihrem Bestellschlüssel oder Einladungscode.
 
 Unter Einstellungen → Konto & Lizenzen → Kauflizenz können Sie den Bestellschlüssel aktivieren oder eine signierte Lizenzdatei importieren.
 

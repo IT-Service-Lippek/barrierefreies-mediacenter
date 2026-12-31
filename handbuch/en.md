@@ -1,4 +1,4 @@
-# MediaCenter · User manual · Windows 2.76.1
+# MediaCenter · User manual · Windows 2.76.2
 
 [Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -717,6 +717,8 @@ H.266 requires FFmpeg with libvvenc. Optionally put ffmpeg.exe and ffprobe.exe f
 ## Licences and support
 
 ### Interface and license
+
+Open Licence to buy Pro and activate it automatically after payment. Check the last six characters of the device ID in the shop. Tick the box only if they match. Open MediaCenter within one hour. For earlier purchases, choose Enter order key. Switch licence opens your shop account for other licences or upgrades. Switching keeps the previous slot occupied. Use Manage Pro devices with your order key or invitation code to review devices.
 
 Under Settings → Account & licences → Purchased licence, activate your order key or import a signed license file.
 

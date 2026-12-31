@@ -1,4 +1,4 @@
-# MediaCenter · Handleiding · Windows 2.76.1
+# MediaCenter · Handleiding · Windows 2.76.2
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md)
 
@@ -704,6 +704,8 @@ H.266 vereist FFmpeg met libvvenc. Plaats eventueel ffmpeg.exe en ffprobe.exe ui
 ## Licenties en ondersteuning
 
 ### Interface en licentie
+
+Koop Pro via Licentie en activeer na betaling. Vink het vakje alleen aan als de laatste zes tekens van de apparaat-ID overeenkomen. Open MediaCenter binnen een uur. Voer bij eerdere aankopen de bestelsleutel in. Via Licentie wisselen ziet u andere licenties en upgrades in uw winkelaccount. De oude plaats blijft bezet. Beheer apparaten met de bestelsleutel of uitnodigingscode.
 
 Activeer de bestelsleutel of importeer een ondertekend licentiebestand via Instellingen → Account en licenties → Gekochte licentie.
 

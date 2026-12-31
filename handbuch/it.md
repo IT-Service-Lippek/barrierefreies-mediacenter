@@ -1,4 +1,4 @@
-# MediaCenter · Manuale · Windows 2.76.1
+# MediaCenter · Manuale · Windows 2.76.2
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · **Italiano** · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -704,6 +704,8 @@ H.266 richiede FFmpeg con libvvenc. È possibile collocare ffmpeg.exe e ffprobe.
 ## Licenze e assistenza
 
 ### Interfaccia e licenza
+
+Apri Licenza per acquistare Pro e attivarlo dopo il pagamento. Spunta la casella solo se gli ultimi sei caratteri dell’ID coincidono. Apri MediaCenter entro un’ora. Per acquisti precedenti inserisci la chiave dell’ordine. Cambia licenza apre l’account con licenze o aggiornamenti senza liberare il posto precedente. Gestisci i dispositivi con la chiave o il codice di invito.
 
 In Impostazioni → Account e licenze → Licenza acquistata, attiva la chiave dell’ordine o importa un file di licenza firmato.
 
