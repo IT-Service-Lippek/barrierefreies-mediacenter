@@ -6,6 +6,53 @@ Naciśnij F1, wybierz podręcznik online i naciśnij Enter, aby otworzyć go w p
 
 [Najnowsza wersja](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Ceny i licencje](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter dla każdego
+
+[Spis treści](#spis-treści)
+
+Dziś wybierasz muzykę na spotkanie z przyjaciółmi, jutro oglądasz serial, a w poniedziałek wracasz do audiobooka. Wybierz, od czego chcesz zacząć. Klawisz **F1** zawsze otwiera pomoc.
+
+- [Muzyka i seriale](#muzyka-i-seriale)
+- [Oglądanie telewizji podczas wybierania kanału](#telewizja-z-podglądem)
+- [Napisy i język migowy](#napisy-i-język-migowy)
+- [Czytnik ekranu i audiodeskrypcja](#czytnik-ekranu-i-audiodeskrypcja)
+- [Tekst i kontrast](#tekst-i-kontrast)
+- [Książki DAISY](#książki-daisy)
+
+### Muzyka i seriale
+
+Naciśnij **F4** i włącz Spotify na liście źródeł multimediów. Otwórz Spotify w sekcji multimediów online. W razie potrzeby zaloguj się i wybierz listę odtwarzania. Na pierwszym utworze naciśnij **Enter**. Możliwość odtwarzania zależy od usługi i rodzaju konta.
+
+Aby nadrobić odcinek, wyszukaj tytuł serialu w bibliotece nadawcy. Wybierz odcinek według tytułu lub daty. Klawisz **Esc** przeniesie Cię z powrotem do listy.
+
+### Telewizja z podglądem
+
+W ustawieniach widoku telewizji na żywo wybierz listę z podglądem. Przeciągnij linię podziału, aby powiększyć obraz lub listę kanałów. Włącz wyświetlanie bieżącego i następnego programu.
+
+### Napisy i język migowy
+
+Jeśli jesteś osobą głuchą lub słabosłyszącą albo chcesz oglądać program bez dźwięku, wyszukaj wersję z napisami lub tłumaczeniem na język migowy. Podczas odtwarzania filmu wybierz język napisów w menu kontekstowym. **Alt+U** włącza lub wyłącza głośne odczytywanie napisów tekstowych.
+
+### Czytnik ekranu i audiodeskrypcja
+
+Naciśnij **F1** i otwórz ustawienia dostępności w kreatorze konfiguracji. Wybierz, jak szczegółowe mają być komunikaty. **Tab** przechodzi do następnego pola, a **F6** do następnego obszaru. Jeśli program ma ścieżkę z audiodeskrypcją, wybierz ją, aby w przerwach między dialogami usłyszeć opis scen.
+
+![Po lewej stronie kreatora wybrano dostępność. Po prawej można ustawić długość komunikatów oraz włączyć odczytywanie pozycji na liście i informacji o programie.](bilder/ansagen-pl.png)
+
+### Tekst i kontrast
+
+W ustawieniach wyszukaj rozmiar czcionki. Porównaj jasny i ciemny motyw na tej samej liście kanałów. Sprawdź z miejsca, z którego oglądasz telewizję, czy wyraźnie widzisz zaznaczony wiersz.
+
+### Książki DAISY
+
+W książce DAISY możesz przejść do rozdziału, a jeśli zawiera znaczniki stron, również do konkretnej strony.
+
+1. Wybierz **Moja biblioteka → DAISY** i otwórz plik ZIP z całą książką.
+2. Jeśli książka jest rozpakowana, wybierz **ncc.html** lub plik **.opf** w folderze z nagraniami.
+3. Wybierz rozdział i rozpocznij odtwarzanie. Dodaj zakładkę, żeby później wrócić do tego miejsca.
+
+Jeśli brakuje spisu treści, sprawdź, czy zamiast całej książki nie otwarto pojedynczego pliku MP3.
+
 ## Spis treści
 
 - [Pierwsze kroki](#pierwsze-kroki)

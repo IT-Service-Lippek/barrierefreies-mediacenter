@@ -6,6 +6,58 @@ Press F1, select the online manual and press Enter to open it in your browser. H
 
 [Latest version](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Prices and licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter for everyone
+
+[Contents](#contents)
+
+Play your favourite songs for friends tonight. Catch up on a series tomorrow. On Monday, pick up your audiobook where you left off. Choose one task to get started. You can always press **F1** to return to Help.
+
+- [Play music or watch a series](#music-and-series)
+- [Keep the picture beside the channel list](#watch-tv-while-browsing)
+- [Find captions and sign language](#captions-and-sign-language)
+- [Navigate by sound](#screen-readers-and-audio-description)
+- [Change text size and contrast](#text-size-and-contrast)
+- [Read a DAISY book](#daisy-audiobooks)
+
+### Music and series
+
+**Be the DJ tonight.** Press **F4**, choose your media sources and enable Spotify. Open **Online media → Spotify**. Sign in through **Manage** if prompted. Open a playlist and press **Enter** on the first song. Press **Esc** to return to the list. Availability depends on your account and the service.
+
+**Missed an episode?** Open a broadcaster’s library, search for the series and choose an episode by title or date. Under **Settings → General → Playback** you can turn on automatic playback of the next episode. When the player reports the end, you have ten seconds to press **Esc** to stop the next episode from starting.
+
+### Watch TV while browsing
+
+In **Live TV**, open **Customize Live TV view** and select the list with a preview. Drag the divider to give the picture or channel names more space. Show the current and next programme in the channel list. You can keep spoken announcements shorter than the text you see.
+
+### Captions and sign language
+
+If you are deaf, hard of hearing or watching with the sound off, try filtering the broadcaster’s library by subtitles or sign language. Choose the matching edition. For a local video, open the context menu during playback and choose a subtitle track. If the track is missing, try loading a matching SRT file where supported.
+
+**Alt+U** switches spoken subtitles on or off. For on-screen text, select the subtitle track.
+
+### Screen readers and audio description
+
+Press **F1**, open the setup assistant and select **Accessibility**. **Tab** goes to the next control, **Shift+Tab** goes back and **F6** moves to another area. Start with short announcements. Turn on list positions if you want to hear where you are in a long list.
+
+![Accessibility is selected on the left. On the right you can choose announcement length, hints, list positions and programme information.](bilder/ansagen-en.png)
+
+Audio description tells you what happens on screen between lines of dialogue. Select the corresponding audio track or search for a described edition. Availability varies by programme.
+
+### Text size and contrast
+
+Try the large text layout in **Live TV → Customize Live TV view**. Search Settings for font size and appearance. Compare light and dark themes on the same list. Check that you can see which channel is selected from your usual seat.
+
+### DAISY audiobooks
+
+A DAISY audiobook lets you jump to a chapter or, if the book has page markers, a page.
+
+1. Go to **My media library → DAISY** and choose the option to open a book.
+2. Select the complete ZIP file. For an extracted book, select **ncc.html** or the **.opf** file inside its folder. Keep the audio files in place.
+3. Pick a chapter and select **Play**. Try the page list if available.
+4. Save a bookmark for a passage you want to hear again. Next time you open the same book, choose **Resume**.
+
+**No chapters?** You may have opened a single MP3. Open the complete book with its navigation file. DAISY is included in Free.
+
 ## Contents
 
 - [Getting started](#getting-started)

@@ -6,6 +6,53 @@ Druk op F1, kies de online handleiding en druk op Enter om deze in de browser te
 
 [Nieuwste versie](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Prijzen en licenties](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter voor iedereen
+
+[Inhoud](#inhoud)
+
+Vanavond draait u muziek voor vrienden. Morgen kijkt u een serie en maandag luistert u verder naar uw luisterboek. Kies waarmee u wilt beginnen. Met **F1** opent u steeds de hulp.
+
+- [Muziek en series](#muziek-en-series)
+- [Tv blijven kijken terwijl u een zender kiest](#tv-met-voorbeeld)
+- [Ondertiteling en gebarentaal](#ondertiteling-en-gebarentaal)
+- [Schermlezer en audiodescriptie](#schermlezer-en-audiodescriptie)
+- [Tekst en contrast](#tekst-en-contrast)
+- [DAISY-boeken](#daisy-boeken)
+
+### Muziek en series
+
+Druk op **F4** en zet Spotify aan bij de mediabronnen. Open Spotify bij de online media, meld u zo nodig aan en kies uw afspeellijst. Druk op **Enter** bij het eerste nummer. Wat u kunt afspelen hangt af van de dienst en uw account.
+
+Een aflevering gemist? Zoek de serie in de mediatheek van de omroep. Kies de aflevering op titel of datum. Met **Esc** keert u terug naar de lijst.
+
+### Tv met voorbeeld
+
+Kies in de weergave van live-tv voor de lijst met voorbeeld. Sleep de scheidingslijn om de zenderlijst of het beeld te vergroten. Laat het huidige en het volgende programma zien om te kiezen wat u wilt kijken.
+
+### Ondertiteling en gebarentaal
+
+Bent u doof of slechthorend of kijkt u graag zonder geluid? Filter de resultaten op ondertiteling of gebarentaal. Kies bij een video de ondertiteltaal in het contextmenu. Met **Alt+U** zet u het voorlezen van tekstondertitels aan of uit.
+
+### Schermlezer en audiodescriptie
+
+Druk op **F1** en open de toegankelijkheidsopties van de instelwizard. Kies hoe uitgebreid u de meldingen wilt horen. Met **Tab** gaat u naar het volgende veld en met **F6** naar het volgende onderdeel. Kies een geluidsspoor met audiodescriptie als u tussen de gesprekken door wilt horen wat er in beeld gebeurt, indien beschikbaar.
+
+![In de wizard is links toegankelijkheid gekozen. Rechts staan de lengte van meldingen en de opties voor positie in lijsten en programma-informatie.](bilder/ansagen-nl.png)
+
+### Tekst en contrast
+
+Zoek in de instellingen naar de lettergrootte. Vergelijk de lichte en de donkere weergave met dezelfde zenderlijst. Controleer vanaf de bank of u de gekozen regel goed herkent.
+
+### DAISY-boeken
+
+In een DAISY-boek gaat u rechtstreeks naar een hoofdstuk of, als het boek paginamarkeringen heeft, naar een pagina.
+
+1. Open **Mijn bibliotheek → DAISY** en kies het ZIP-bestand van het hele boek.
+2. Is het boek al uitgepakt? Kies **ncc.html** of het **.opf**-bestand in de map met de geluidsbestanden.
+3. Kies een hoofdstuk en start het afspelen. Voeg een bladwijzer toe om de passage later terug te vinden.
+
+Ontbreekt de inhoudsopgave? Controleer of u het hele boek hebt geopend in plaats van één MP3-bestand.
+
 ## Inhoud
 
 - [Aan de slag](#aan-de-slag)

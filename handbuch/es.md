@@ -6,6 +6,53 @@ Pulsa F1, selecciona el manual en línea y pulsa Intro para abrirlo en el navega
 
 [Última versión](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Precios y licencias](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter para todos
+
+[Índice](#índice)
+
+Hoy pone la música en una fiesta. Mañana ve una serie y el lunes sigue escuchando su audiolibro. Elija por dónde empezar. Con **F1** puede volver a la ayuda en cualquier momento.
+
+- [Música y series](#música-y-series)
+- [Ver la televisión mientras elige](#televisión-con-vista-previa)
+- [Subtítulos y lengua de signos](#subtítulos-y-lengua-de-signos)
+- [Lector de pantalla y audiodescripción](#lector-de-pantalla-y-audiodescripción)
+- [Texto y contraste](#texto-y-contraste)
+- [Audiolibros DAISY](#audiolibros-daisy)
+
+### Música y series
+
+Pulse **F4** y habilite Spotify entre las fuentes multimedia. Abra Spotify en la sección de medios en línea, inicie sesión si se le pide y elija una lista. Pulse **Intro** sobre la primera canción. La reproducción depende del servicio y de su cuenta.
+
+Para recuperar un capítulo, busque el nombre de la serie en la mediateca de la cadena. Elija el episodio por título o fecha. **Esc** vuelve a la lista.
+
+### Televisión con vista previa
+
+En los ajustes de la vista de televisión en directo, elija la lista con vista previa. Arrastre la línea divisoria para tener más espacio para el vídeo o para los canales. Muestre el programa actual y el siguiente para decidir qué ver.
+
+### Subtítulos y lengua de signos
+
+Si es una persona sorda, tiene dificultades auditivas o prefiere ver el programa sin sonido, filtre las emisiones por subtítulos o lengua de signos. En un vídeo, abra el menú contextual y elija el idioma de los subtítulos. **Alt+U** activa o desactiva la lectura en voz alta de los subtítulos de texto.
+
+### Lector de pantalla y audiodescripción
+
+Pulse **F1** y abra la sección de accesibilidad del asistente de configuración. Ajuste el nivel de detalle. **Tab** avanza un campo y **F6** cambia de sección. Para oír una descripción de las imágenes, elija la pista de audiodescripción si está disponible.
+
+![En el asistente se ha seleccionado accesibilidad. A la derecha puede ajustar la duración de los avisos y activar la posición en las listas y la información del programa.](bilder/ansagen-es.png)
+
+### Texto y contraste
+
+Busque el tamaño de letra en los ajustes. Pruebe el tema claro y el oscuro con la misma lista de canales. Desde su asiento, compruebe si reconoce la fila seleccionada.
+
+### Audiolibros DAISY
+
+DAISY permite ir a un capítulo o, si el libro lo admite, a una página concreta.
+
+1. Abra **Mi biblioteca → DAISY** y seleccione el archivo ZIP completo.
+2. Si el libro ya está descomprimido, elija **ncc.html** o el archivo **.opf** de la carpeta que contiene los audios.
+3. Elija un capítulo e inicie la reproducción. Guarde un marcador para volver a ese punto otro día.
+
+Si no aparece el índice, compruebe que ha abierto el libro completo en lugar de una pista MP3 suelta.
+
 ## Índice
 
 - [Primeros pasos](#primeros-pasos)

@@ -6,6 +6,60 @@ Mit F1 öffnen Sie die Hilfe. Wählen Sie „Handbuch – Online-Version im Brow
 
 [Aktuelle Version](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Preise und Lizenzen](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter für alle
+
+[Inhalt](#inhalt)
+
+Heute legen Sie mit Ihrer Lieblingsplaylist auf. Morgen machen Sie es sich mit einer Serie gemütlich. Am Montag hören Sie auf dem Weg zur Arbeit das Kapitel zu Ende, bei dem Sie gestern aufgehört haben.
+
+**Womit möchten Sie anfangen?** Wählen Sie eine der folgenden Aufgaben. Sie können den Rest des Handbuchs später nachschlagen. Mit **F1** kommen Sie aus der App wieder zur Hilfe.
+
+- [Eine Playlist oder eine Serie starten](#musik-und-serien)
+- [Das Bild für den Fernsehabend einrichten](#fernsehen-mit-vorschau)
+- [Untertitel und Gebärdensprache finden](#untertitel-und-gebärdensprache)
+- [Ohne Blick auf den Bildschirm navigieren](#screenreader-und-audiodeskription)
+- [Schrift und Kontrast anpassen](#schrift-und-kontrast)
+- [Ein DAISY-Hörbuch lesen](#daisy-hörbücher)
+
+### Musik und Serien
+
+**Sie sind heute der DJ.** Drücken Sie **F4**, wählen Sie **Medienquellen auswählen** und schalten Sie Spotify ein. Öffnen Sie **Online-Medien → Spotify**. Über **Verwalten** melden Sie sich bei Bedarf an. Öffnen Sie Ihre Playlist, wählen Sie das erste Lied und drücken Sie **Enter**. Mit **Esc** kommen Sie zur Titelliste zurück. Die verfügbaren Titel und die Wiedergabe hängen vom Anbieter und Ihrem Konto ab.
+
+**Sie haben eine Folge verpasst?** Öffnen Sie eine Mediathek und suchen Sie nach dem Namen der Serie. Wählen Sie die Folge nach Datum oder Titel aus. Für einen Serienabend lässt sich unter **Einstellungen → Allgemein → Wiedergabe** die nächste Folge automatisch starten. Wenn der Player das Ende meldet, haben Sie zehn Sekunden Zeit, mit **Esc** abzubrechen.
+
+### Fernsehen mit Vorschau
+
+Öffnen Sie **Live-TV → Live-TV-Ansicht anpassen → Liste mit Vorschau**. Ziehen Sie die Trennlinie mit der Maus, bis Senderliste und Bild gut nebeneinander passen. Unter **Sichtbare Senderzeile** wählen Sie **Jetzt** und **Danach**. So sehen Sie beim Stöbern, was gleich beginnt. Die Ansage können Sie unabhängig davon kurz halten.
+
+### Untertitel und Gebärdensprache
+
+Wer gehörlos oder schwerhörig ist oder abends leise fernsehen möchte, kann schon bei der Suche in der Mediathek nach **Untertitel** oder **Gebärdensprache** filtern. Wählen Sie die passende Fassung. Bei einer Videodatei öffnen Sie während der Wiedergabe das Kontextmenü und wählen die Untertitelspur in Ihrer Sprache. Fehlt die Spur, können Sie eine passende SRT-Datei laden, sofern der Player diese Funktion anbietet.
+
+**Alt+U** schaltet das Vorlesen von Textuntertiteln ein oder aus. Für sichtbare Untertitel genügt die Auswahl der Spur.
+
+### Screenreader und Audiodeskription
+
+Mit **F1 → Einrichtungsassistent → Barrierefreiheit** wählen Sie, welche Hinweise Sie hören möchten. **Tab** wechselt zum nächsten Feld, **Umschalt+Tab** zum vorigen und **F6** zum nächsten Bereich. Testen Sie zunächst kurze Ansagen. Wenn Sie sich in langen Senderlisten orientieren möchten, schalten Sie **Position in Listen ansagen** ein.
+
+![Im Assistenten ist links Barrierefreiheit gewählt. Rechts stehen die Länge der Ansagen und die Optionen für Bedienhinweise, Listenposition und Sendungsinfos.](bilder/ansagen-de.png)
+
+Eine **Audiodeskription** beschreibt in den Sprechpausen, was im Bild passiert. Suchen Sie in der Mediathek nach dieser Fassung oder wählen Sie die entsprechende Tonspur. Das Angebot hängt von der Sendung ab.
+
+### Schrift und Kontrast
+
+Wenn Sie den Bildschirm aus größerer Entfernung lesen, probieren Sie **Live-TV → Live-TV-Ansicht anpassen → Großschrift**. Suchen Sie in den Einstellungen nach **Schriftgröße** und **Design**. Vergleichen Sie die helle und die dunkle Ansicht an derselben Senderliste. Prüfen Sie dabei, ob Sie den ausgewählten Sender auch aus Ihrer Sitzposition erkennen.
+
+### DAISY-Hörbücher
+
+In einem DAISY-Buch können Sie von Kapitel zu Kapitel springen. Enthält das Buch Seitenmarken, können Sie auch direkt eine bestimmte Seite aufschlagen.
+
+1. Öffnen Sie **Meine Mediathek → DAISY → DAISY-Buch öffnen**.
+2. Wählen Sie die komplette ZIP-Datei. Liegt das Buch bereits als Ordner vor, wählen Sie darin **ncc.html** oder die Datei mit der Endung **.opf**. Lassen Sie die Audiodateien im Ordner.
+3. Wählen Sie im Kapitelbaum ein Kapitel und dann **Abspielen**. Probieren Sie die Seitenliste aus, falls das Buch eine enthält.
+4. Setzen Sie ein Lesezeichen für eine Stelle, die Sie wiederfinden möchten. Wenn Sie später dasselbe Buch öffnen, wählen Sie **Fortsetzen**.
+
+**Das Kapitelverzeichnis fehlt?** Prüfen Sie, ob Sie nur eine MP3-Datei geöffnet haben. Öffnen Sie das vollständige Buch mit seiner Inhaltsdatei. DAISY ist bereits in Free enthalten.
+
 ## Inhalt
 
 - [Erste Schritte](#erste-schritte)

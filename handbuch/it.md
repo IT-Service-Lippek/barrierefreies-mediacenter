@@ -6,6 +6,53 @@ Premi F1, seleziona il manuale online e premi Invio per aprirlo nel browser. Gli
 
 [Ultima versione](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter/releases/latest) · [Prezzi e licenze](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter per tutti
+
+[Indice](#indice)
+
+Stasera scegli la musica per gli amici, domani guardi una serie e lunedì riprendi il tuo audiolibro. Scegli da dove iniziare. Con **F1** puoi sempre tornare alla guida.
+
+- [Musica e serie](#musica-e-serie)
+- [Guardare la TV mentre si sceglie un canale](#tv-con-anteprima)
+- [Sottotitoli e lingua dei segni](#sottotitoli-e-lingua-dei-segni)
+- [Lettore di schermo e audiodescrizione](#lettore-di-schermo-e-audiodescrizione)
+- [Testo e contrasto](#testo-e-contrasto)
+- [Audiolibri DAISY](#audiolibri-daisy)
+
+### Musica e serie
+
+Premi **F4** e attiva Spotify tra le sorgenti multimediali. Apri Spotify nella sezione dei contenuti online, accedi se richiesto e scegli una playlist. Premi **Invio** sul primo brano. La riproduzione dipende dal servizio e dal tuo account.
+
+Per recuperare una puntata cerca la serie nella mediateca dell’emittente. Scegli l’episodio in base al titolo o alla data. **Esc** ti riporta ai risultati.
+
+### TV con anteprima
+
+Nelle impostazioni della vista TV in diretta scegli l’elenco con anteprima. Trascina il divisore per dare più spazio ai canali o all’immagine. Mostra il programma in corso e quello successivo per decidere cosa guardare.
+
+### Sottotitoli e lingua dei segni
+
+Se sei una persona sorda o ipoacusica o vuoi guardare la TV senza audio, filtra i risultati per sottotitoli o lingua dei segni. Per un video scegli la lingua dei sottotitoli dal menu contestuale. **Alt+U** attiva o disattiva la lettura ad alta voce dei sottotitoli di testo.
+
+### Lettore di schermo e audiodescrizione
+
+Premi **F1** e apri le opzioni di accessibilità della configurazione guidata. Scegli il livello di dettaglio degli annunci. **Tab** passa al campo successivo e **F6** alla sezione successiva. Per ascoltare una descrizione delle scene fra i dialoghi scegli la traccia di audiodescrizione, se disponibile.
+
+![Nella configurazione guidata è selezionata l’accessibilità. A destra si regolano la lunghezza degli annunci, la posizione negli elenchi e le informazioni sui programmi.](bilder/ansagen-it.png)
+
+### Testo e contrasto
+
+Cerca la dimensione del testo nelle impostazioni. Confronta il tema chiaro e quello scuro sullo stesso elenco di canali. Controlla se distingui bene la riga selezionata dal divano.
+
+### Audiolibri DAISY
+
+Un libro DAISY ti permette di andare a un capitolo e, se il libro lo prevede, a una pagina precisa.
+
+1. Apri **La mia raccolta → DAISY** e scegli lo ZIP del libro completo.
+2. Se il libro è già estratto, apri **ncc.html** o il file **.opf** nella cartella che contiene le tracce audio.
+3. Scegli un capitolo, avvia la riproduzione e inserisci un segnalibro per ritrovare quel punto.
+
+Se manca l’indice, controlla di aver aperto il libro completo invece di una singola traccia MP3.
+
 ## Indice
 
 - [Primi passi](#primi-passi)
