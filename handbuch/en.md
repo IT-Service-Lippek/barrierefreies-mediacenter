@@ -1,4 +1,4 @@
-# MediaCenter · User manual · Windows 2.76.2
+# MediaCenter · User manual · Windows 2.76.3
 
 [Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -203,6 +203,16 @@ Open Programme timeline in Live TV. To compare the evening schedules, select Fav
 ### Multiview and personal prime time (Pro)
 
 Check two to four Live TV channels with Space and open Multiview (Pro). Press 1 to 4 or use a channel’s audio button to hear it. Each picture reports its connection status. Escape closes all Multiview streams. Choose Set prime time (Pro) in the timeline and save your preferred time. The time button jumps to it on the selected date. The default is 20:15.
+
+### Playback options · waipu.tv · RTL+ · Joyn · Media libraries
+
+Choose Home under waipu.tv and press Enter. Use the arrow keys to select a live recommendation and press Enter to play the channel. “Search waipu.tv” searches for the title. The website preview setting stays unchanged.
+
+The Playback options button opens a menu. From the list, you can also press Shift+F10 and choose Playback options. Depending on your plan, programme and player, you can restart, switch audio tracks or toggle subtitles. Alt+A opens the audio tracks in the embedded TV player. Right Arrow opens a submenu. A tick marks the current track. Press Enter to confirm or Esc to go back one level.
+
+The Playback options button controls the current video even if you move to another list item. RTL+ and Joyn decide which controls are available. For live streams in the standard player, the programme start must be known and still buffered. If a video from a media library lacks the language you want, try “Play with different quality or audio”.
+
+Under “Defaults for this source”, choose your preferred audio track and whether to show subtitles automatically. “Use general setting” follows your accessibility settings. Alt+B plays from the beginning when available. Ctrl+Shift+U shows or hides subtitles. Alt+U still controls the subtitle reader. “Video quality” lists available options. Press Shift+F10 in a list and choose “Title details”. Read line by line with the arrow keys. Use the channel context menu to search within that channel. For public YouTube channels the search covers loaded entries.
 
 ### Guide and recordings
 
@@ -717,6 +727,8 @@ H.266 requires FFmpeg with libvvenc. Optionally put ffmpeg.exe and ffprobe.exe f
 ## Licences and support
 
 ### Interface and license
+
+If you already own Pro, choose “Activate device via customer account”. Sign in using your browser, select the licence and compare the last six characters of the device ID. Confirm to activate this PC automatically. The request expires after 15 minutes. If all slots are occupied, open the device and plan options to review a release or see available upgrades. Then choose “Continue in shop” in MediaCenter.
 
 Open Licence to buy Pro and activate it automatically after payment. Check the last six characters of the device ID in the shop. Tick the box only if they match. Open MediaCenter within one hour. For earlier purchases, choose Enter order key. Switch licence opens your shop account for other licences or upgrades. Switching keeps the previous slot occupied. Use Manage Pro devices with your order key or invitation code to review devices.
 

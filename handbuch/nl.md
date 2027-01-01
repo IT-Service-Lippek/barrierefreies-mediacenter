@@ -1,4 +1,4 @@
-# MediaCenter · Handleiding · Windows 2.76.2
+# MediaCenter · Handleiding · Windows 2.76.3
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md)
 
@@ -198,6 +198,16 @@ Open in Live-TV ‘Programmraster’. Kies favorieten en 20:15. Omhoog en Omlaag
 ### Multiview en eigen primetime (Pro)
 
 Vink met de spatiebalk twee tot vier zenders aan en open Multiview. Kies het geluid met 1 tot 4. Escape sluit de streams. Sla in de gids met ‘Primetime einstellen (Pro)’ de gewenste tijd op. De standaard is 20:15.
+
+### Afspeelopties · waipu.tv · RTL+ · Joyn · Mediatheken
+
+Open bij waipu.tv de startpagina met Enter. Kies met de pijltoetsen een live-aanbeveling en druk op Enter om de zender af te spelen. Met ‘Zoeken op waipu.tv’ zoekt u op titel. De voorbeeldweergave op de website blijft ongewijzigd.
+
+De knop ‘Afspeelopties’ opent een menu. In de lijst kunt u ook op Shift+F10 drukken en ‘Afspeelopties’ kiezen. Afhankelijk van abonnement, programma en speler kunt u vanaf het begin afspelen, een ander audiospoor kiezen of ondertiteling in- en uitschakelen. Alt+A opent de audiosporen in de ingebouwde tv-speler. Met Pijl-rechts opent u een submenu. Een vinkje geeft het huidige spoor aan. Druk op Enter om te bevestigen of op Esc om één niveau terug te gaan.
+
+De knop ‘Afspeelopties’ bedient de huidige video, ook als u door de lijst bladert. RTL+ en Joyn bepalen welke opties beschikbaar zijn. Bij live-uitzendingen in de gewone speler moet het begintijdstip bekend zijn en het begin nog in de buffer staan. Ontbreekt de gewenste taal bij een video uit een mediatheek, probeer dan ‘Afspelen met andere kwaliteit of audiospoor’.
+
+Kies bij ‘Voorkeuren voor deze bron’ het geluidsspoor en of ondertitels automatisch worden weergegeven. ‘Algemene instelling gebruiken’ volgt uw toegankelijkheidsinstellingen. Alt+B speelt waar mogelijk vanaf het begin af. Ctrl+Shift+U toont of verbergt de ondertitels. Alt+U bedient nog steeds de voorlezer. ‘Beeldkwaliteit’ toont de beschikbare opties. Druk in de lijst op Shift+F10 en kies ‘Titelinformatie’. Lees met de pijltjestoetsen regel voor regel. Via het contextmenu van een kanaal kunt u binnen dat kanaal zoeken. Bij openbare YouTube-kanalen doorzoekt u de geladen items.
 
 ### Gids en opnamen
 
@@ -704,6 +714,8 @@ H.266 vereist FFmpeg met libvvenc. Plaats eventueel ffmpeg.exe en ffprobe.exe ui
 ## Licenties en ondersteuning
 
 ### Interface en licentie
+
+Hebt u al Pro? Kies ‘Apparaat via klantaccount activeren’. Meld u in de browser aan, kies de licentie en vergelijk de laatste zes tekens van de apparaat-ID. Na bevestiging wordt deze pc automatisch geactiveerd. De aanvraag blijft 15 minuten geldig. Zijn alle plaatsen bezet, bekijk dan de opties om een plaats vrij te geven of een upgrade te kiezen. Ga daarna vanuit MediaCenter verder in de winkel.
 
 Koop Pro via Licentie en activeer na betaling. Vink het vakje alleen aan als de laatste zes tekens van de apparaat-ID overeenkomen. Open MediaCenter binnen een uur. Voer bij eerdere aankopen de bestelsleutel in. Via Licentie wisselen ziet u andere licenties en upgrades in uw winkelaccount. De oude plaats blijft bezet. Beheer apparaten met de bestelsleutel of uitnodigingscode.
 

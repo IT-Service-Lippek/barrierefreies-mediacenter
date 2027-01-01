@@ -1,4 +1,4 @@
-# MediaCenter · Handbuch · Windows 2.76.2
+# MediaCenter · Handbuch · Windows 2.76.3
 
 **Deutsch** · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -207,6 +207,16 @@ Geben Sie z. B. http://vuplus.local oder die IP-Adresse ein. Ein abweichender We
 ### Multiview und persönliche Primetime (Pro)
 
 Markieren Sie in der Live-TV-Liste zwei bis vier Sender mit der Leertaste und öffnen Sie „Multiview (Pro)“. Die Zahlen 1 bis 4 wählen das Bild, dessen Ton Sie hören. Das gilt auch für den jeweiligen Tonschalter. Ein belegter Anbieteranschluss wird beim betroffenen Bild gemeldet. Escape schließt alle Multiview-Streams. Im Programmraster öffnet „Primetime einstellen (Pro)“ die Uhrzeit. Nach dem Speichern springt der Uhrzeitschalter am gewählten Datum zu dieser Zeit. Die Voreinstellung ist 20:15 Uhr.
+
+### Wiedergabeoptionen · waipu.tv · RTL+ · Joyn · Mediatheken
+
+Wählen Sie unter waipu.tv die Startseite und drücken Sie Enter. Mit den Pfeiltasten wählen Sie einen Live-Tipp und starten den Sender mit Enter. Der Schalter „Bei waipu.tv suchen“ öffnet eine Suche nach dem Titel. Die automatische Vorschau auf der Webseite bleibt unverändert.
+
+Der Schalter „Wiedergabeoptionen“ öffnet ein Menü. In der Liste erreichen Sie es auch mit Umschalt+F10 und „Wiedergabeoptionen“. Je nach Tarif, Sendung und Player können Sie von vorn abspielen, eine Audiospur wählen oder Untertitel ein- und ausschalten. Alt+A öffnet im eingebetteten TV-Player die Audiospuren. Pfeil rechts öffnet ein Untermenü. Ein Häkchen kennzeichnet die aktuelle Spur. Mit Enter bestätigen Sie die Auswahl. Esc geht eine Ebene zurück.
+
+Der Schalter „Wiedergabeoptionen“ steuert die laufende Wiedergabe, auch wenn Sie in der Liste weitergehen. Bei RTL+ und Joyn entscheidet der Anbieter, welche Funktionen der Player freigibt. Für einen Livestream im normalen Player muss der Sendungsanfang bekannt und noch im Puffer sein. Fehlt bei einem Video aus einer Mediathek die gewünschte Sprache, prüfen Sie „Mit anderer Qualität oder Tonspur abspielen“.
+
+Unter „Vorgaben für diese Quelle“ wählen Sie die bevorzugte Tonspur und ob Untertitel automatisch erscheinen sollen. „Allgemeine Einstellung“ übernimmt Ihre Auswahl aus den Einstellungen zur Barrierefreiheit. Alt+B spielt von vorn ab, falls möglich. Strg+Umschalt+U schaltet sichtbare Untertitel um. Alt+U bedient weiterhin den Vorleser. „Bildqualität“ zeigt verfügbare Stufen an. Wählen Sie in der Liste mit Umschalt+F10 „Titelinformationen“. Mit den Pfeiltasten lesen Sie Zeile für Zeile. Im Kontextmenü eines Senders können Sie innerhalb des Senders suchen. Bei öffentlichen YouTube-Kanälen durchsuchen Sie die geladenen Beiträge.
 
 ### EPG und Aufnahmen
 
@@ -725,6 +735,8 @@ Für H.266 brauchen Sie FFmpeg mit libvvenc. Als Alternative zur normalen Instal
 ## Lizenz und Support
 
 ### Oberfläche und Lizenz
+
+Wenn Sie bereits eine Pro-Lizenz haben, wählen Sie „Gerät über Kundenkonto aktivieren“. Melden Sie sich im Browser an. Wählen Sie bei mehreren Lizenzen die gewünschte aus und vergleichen Sie die letzten sechs Zeichen der Gerätekennung. Nach Ihrer Bestätigung übernimmt dieser PC die Lizenz automatisch. Die Anfrage gilt 15 Minuten. Sind alle Plätze belegt, öffnen Sie „Geräteplätze und Tarifoptionen“. Dort können Sie eine Freigabe prüfen oder ein verfügbares Upgrade wählen. Danach wählen Sie im MediaCenter „Im Shop fortfahren“.
 
 Über „Lizenz“ können Sie Pro kaufen und nach Zahlungseingang automatisch übernehmen. Vergleichen Sie im Shop die letzten sechs Zeichen der Gerätekennung und setzen Sie das Häkchen nur bei Übereinstimmung. Öffnen Sie das MediaCenter innerhalb einer Stunde. Bei älteren Bestellungen wählen Sie „Bestellschlüssel eingeben“. Unter „Lizenz wechseln“ sehen Sie im angemeldeten Shopkonto weitere Lizenzen oder Upgrades. Ein Wechsel gibt den alten Platz nicht frei. Unter „Pro-Geräte verwalten“ prüfen Sie die Geräte mit Ihrem Bestellschlüssel oder Einladungscode.
 

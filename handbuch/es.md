@@ -1,4 +1,4 @@
-# MediaCenter · Manual · Windows 2.76.2
+# MediaCenter · Manual · Windows 2.76.3
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · **Español** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -198,6 +198,16 @@ En Live-TV abra «Programmraster». Elija sus favoritos y las 20:15. Arriba y Ab
 ### Multiview y horario preferido (Pro)
 
 Marque de dos a cuatro canales con Espacio y abra Multiview. Las teclas 1 a 4 seleccionan el sonido. Escape cierra los canales. En la guía, «Primetime einstellen (Pro)» guarda su hora preferida. La hora inicial es 20:15.
+
+### Opciones de reproducción · waipu.tv · RTL+ · Joyn · Mediatecas
+
+En waipu.tv, abra Inicio con Intro. Seleccione una recomendación en directo con las flechas y pulse Intro para ver el canal. «Buscar en waipu.tv» busca el título. La vista previa del sitio sigue igual.
+
+El botón «Opciones de reproducción» abre un menú. En la lista también puede pulsar Mayús+F10 y elegir «Opciones de reproducción». Según el plan, el programa y el reproductor, puede volver al principio, cambiar la pista de audio o activar y desactivar los subtítulos. Alt+A abre las pistas de audio del reproductor de TV integrado. La flecha derecha abre un submenú. Una marca indica la pista actual. Pulse Intro para confirmar o Esc para volver al nivel anterior.
+
+El botón «Opciones de reproducción» controla el vídeo en curso aunque se desplace por la lista. RTL+ y Joyn deciden qué opciones ofrece su reproductor. En las emisiones en directo del reproductor habitual, el inicio del programa debe ser conocido y seguir en el búfer. Si falta un idioma en un vídeo de una mediateca, pruebe «Reproducir con otra calidad o pista de audio».
+
+En «Preferencias para esta fuente» elija la pista de audio y si desea mostrar subtítulos automáticamente. «Usar el ajuste general» aplica los ajustes de accesibilidad. Alt+B reproduce desde el principio cuando es posible. Ctrl+Mayús+U muestra u oculta los subtítulos. Alt+U sigue controlando el lector. «Calidad de vídeo» indica las opciones disponibles. En una lista, pulse Mayús+F10 y elija «Información del título». Lea línea a línea con las flechas. El menú contextual del canal permite buscar en ese canal. En canales públicos de YouTube se busca en el contenido cargado.
 
 ### Guía y grabaciones
 
@@ -704,6 +714,8 @@ H.266 requiere FFmpeg con libvvenc. Puede poner ffmpeg.exe y ffprobe.exe de la m
 ## Licencias y soporte
 
 ### Interfaz y licencia
+
+Si ya tiene Pro, elija «Activar dispositivo desde la cuenta de cliente». Inicie sesión en el navegador y seleccione la licencia. Compare los últimos seis caracteres del identificador del dispositivo. Tras la confirmación, el PC se activa automáticamente. La solicitud caduca a los 15 minutos. Si no quedan plazas, consulte las opciones para liberar una plaza o mejorar su plan. Después vuelva a la tienda desde MediaCenter.
 
 En Licencia puedes comprar Pro y activarlo tras el pago. Marca la casilla solo si los seis últimos caracteres del identificador coinciden. Abre MediaCenter en el plazo de una hora. En compras anteriores, introduce la clave del pedido. Cambiar licencia abre tu cuenta con otras licencias o mejoras sin liberar la plaza anterior. Gestiona los dispositivos con la clave o el código de invitación.
 

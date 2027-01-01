@@ -1,4 +1,4 @@
-# MediaCenter · Manuel · Windows 2.76.2
+# MediaCenter · Manuel · Windows 2.76.3
 
 [Deutsch](de.md) · [English](en.md) · **Français** · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -198,6 +198,16 @@ Dans Live-TV, ouvrez « Programmraster ». Choisissez vos favoris et 20:15. Haut
 ### Multiview et horaire préféré (Pro)
 
 Cochez deux à quatre chaînes avec Espace et ouvrez Multiview. Les chiffres 1 à 4 choisissent le son. Échap ferme les flux. Dans la grille, « Primetime einstellen (Pro) » mémorise votre heure préférée. L’heure initiale est 20:15.
+
+### Options de lecture · waipu.tv · RTL+ · Joyn · Médiathèques
+
+Dans waipu.tv, ouvrez la page d’accueil avec Entrée. Sélectionnez une recommandation en direct avec les flèches et appuyez sur Entrée pour lancer la chaîne. « Rechercher sur waipu.tv » recherche le titre. L’aperçu du site reste inchangé.
+
+Le bouton « Options de lecture » ouvre un menu. Dans la liste, vous pouvez aussi appuyer sur Maj+F10 et choisir « Options de lecture ». Selon votre abonnement, le programme et le lecteur, vous pouvez reprendre au début, changer de piste audio ou activer et désactiver les sous-titres. Alt+A ouvre les pistes audio dans le lecteur TV intégré. La flèche droite ouvre un sous-menu. La piste actuelle est cochée. Appuyez sur Entrée pour confirmer ou sur Échap pour revenir au niveau précédent.
+
+Le bouton « Options de lecture » agit sur la vidéo en cours même si vous parcourez la liste. RTL+ et Joyn déterminent les commandes disponibles. Pour un direct dans le lecteur habituel, le début de l’émission doit être connu et encore en mémoire tampon. Si la langue souhaitée manque dans une vidéo de médiathèque, essayez « Lire avec une autre qualité ou piste audio ».
+
+Dans « Préférences pour cette source », choisissez la piste audio et l’affichage automatique des sous-titres. « Utiliser le réglage général » reprend vos réglages d’accessibilité. Alt+B relance la lecture au début si possible. Ctrl+Maj+U affiche ou masque les sous-titres. Alt+U commande toujours la lecture vocale. « Qualité vidéo » indique les choix disponibles. Dans une liste, appuyez sur Maj+F10 et choisissez « Détails du titre ». Les flèches permettent de lire ligne par ligne. Le menu contextuel d’une chaîne permet de rechercher dans cette chaîne. Pour les chaînes YouTube publiques, la recherche porte sur les contenus chargés.
 
 ### Guide et enregistrements
 
@@ -704,6 +714,8 @@ H.266 nécessite FFmpeg avec libvvenc. Vous pouvez placer ffmpeg.exe et ffprobe.
 ## Licences et assistance
 
 ### Interface et licence
+
+Si vous avez déjà Pro, choisissez « Activer l’appareil via le compte client ». Connectez-vous dans le navigateur et sélectionnez la licence. Comparez les six derniers caractères de l’identifiant de l’appareil. Après confirmation, ce PC est activé automatiquement. La demande expire au bout de 15 minutes. Si toutes les places sont prises, consultez les options de gestion des appareils pour libérer une place ou changer de formule, puis poursuivez dans la boutique depuis MediaCenter.
 
 Ouvrez Licence pour acheter Pro et l’activer après paiement. Cochez la case dans la boutique uniquement si les six derniers caractères de l’identifiant correspondent. Ouvrez MediaCenter dans l’heure. Pour un achat antérieur, saisissez la clé de commande. Changer de licence affiche les licences et mises à niveau du compte sans libérer la place précédente. Pour gérer les appareils, utilisez la clé ou le code d’invitation.
 

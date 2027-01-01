@@ -1,4 +1,4 @@
-# MediaCenter · Podręcznik · Windows 2.76.2
+# MediaCenter · Podręcznik · Windows 2.76.3
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski**
 
@@ -198,6 +198,16 @@ W sekcji Live-TV otwórz „Programmraster”. Wybierz ulubione kanały i godzin
 ### Multiview i własna pora wieczorna (Pro)
 
 Zaznacz spacją od dwóch do czterech kanałów i otwórz Multiview. Wybierz dźwięk cyfrą od 1 do 4. Escape zamyka strumienie. W przewodniku opcja „Primetime einstellen (Pro)” zapisuje preferowaną godzinę. Domyślna godzina to 20:15.
+
+### Opcje odtwarzania · waipu.tv · RTL+ · Joyn · Biblioteki multimediów
+
+W waipu.tv otwórz stronę główną klawiszem Enter. Strzałkami wybierz polecaną audycję na żywo i naciśnij Enter, aby włączyć kanał. „Szukaj w waipu.tv” wyszukuje tytuł. Ustawienie podglądu w witrynie nie zmienia się.
+
+Przycisk „Opcje odtwarzania” otwiera menu. Na liście możesz też nacisnąć Shift+F10 i wybrać „Opcje odtwarzania”. W zależności od abonamentu, programu i odtwarzacza możesz zacząć od początku, zmienić ścieżkę audio albo włączyć lub wyłączyć napisy. Alt+A otwiera ścieżki audio we wbudowanym odtwarzaczu TV. Strzałka w prawo otwiera podmenu. Znacznik wyboru wskazuje bieżącą ścieżkę. Naciśnij Enter, aby potwierdzić, lub Esc, aby wrócić o jeden poziom.
+
+Przycisk „Opcje odtwarzania” steruje odtwarzanym materiałem nawet podczas przeglądania listy. RTL+ i Joyn decydują o dostępności poszczególnych funkcji. W standardowym odtwarzaczu czas rozpoczęcia programu na żywo musi być znany, a początek programu nadal dostępny w buforze. Jeśli w filmie z biblioteki brakuje wybranego języka, spróbuj opcji „Odtwórz z inną jakością lub ścieżką dźwiękową”.
+
+W menu „Ustawienia dla tego źródła” wybierz ścieżkę dźwiękową i automatyczne wyświetlanie napisów. „Użyj ustawienia ogólnego” stosuje ustawienia dostępności. Alt+B odtwarza od początku, jeśli jest to możliwe. Ctrl+Shift+U pokazuje lub ukrywa napisy. Alt+U nadal steruje ich odczytywaniem. „Jakość obrazu” pokazuje dostępne opcje. Na liście naciśnij Shift+F10 i wybierz „Informacje o tytule”. Strzałkami czytaj wiersz po wierszu. Menu kontekstowe kanału umożliwia wyszukiwanie w tym kanale. W publicznych kanałach YouTube wyszukiwanie obejmuje wczytane materiały.
 
 ### Program i nagrania
 
@@ -704,6 +714,8 @@ H.266 wymaga FFmpeg z libvvenc. Możesz umieścić ffmpeg.exe i ffprobe.exe z te
 ## Licencje i pomoc
 
 ### Interfejs i licencja
+
+Jeśli masz już Pro, wybierz „Aktywuj urządzenie przez konto klienta”. Zaloguj się w przeglądarce, wybierz licencję i porównaj sześć ostatnich znaków identyfikatora urządzenia. Po potwierdzeniu komputer aktywuje się automatycznie. Żądanie wygasa po 15 minutach. Jeśli wszystkie miejsca są zajęte, sprawdź opcje zwolnienia miejsca lub zmiany planu. Następnie wróć do sklepu z MediaCenter.
 
 W sekcji Licencja kup Pro i aktywuj po płatności. Zaznacz pole tylko wtedy, gdy sześć ostatnich znaków identyfikatora się zgadza. Otwórz MediaCenter w ciągu godziny. Przy wcześniejszych zakupach wpisz klucz zamówienia. Opcja Zmień licencję otwiera konto z innymi licencjami lub rozszerzeniami. Poprzednie miejsce pozostaje zajęte. Zarządzaj urządzeniami za pomocą klucza lub kodu zaproszenia.
 
