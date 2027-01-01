@@ -1,4 +1,4 @@
-# MediaCenter · Handbuch · Windows 2.76.3
+# MediaCenter · Handbuch · Windows 2.76.4
 
 **Deutsch** · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -416,6 +416,14 @@ Vor dem Start „Ausgänge suchen“ wählen. Für das Vorhören Hauptausgang un
 
 Bei regelmäßigem Takt passt das Mischpult Tempo und Einsatz näherungsweise an. Bei unklarer Taktlage oder mehr als 16 Prozent Tempoänderung bleibt die normale Überblendung möglich.
 
+#### Wellenform und Sprungmarken
+
+Laden Sie einen Titel mit Strg+1 oder Strg+2. Analysieren Sie zuerst lokale Titel. Die Wellenform markiert die Position und gespeicherte Sprungmarken. Das Überspringen von Stille gilt beim nächsten Laden. Mit einem eigenen Startpunkt bestimmen Sie den Anfang selbst. Bei Servermusik sehen Sie den Positionsbalken.
+
+Wählen Sie Cue oder einen der vier Hotcues. Mit „Setzen“ speichern Sie die aktuelle Position für diesen Titel. „Anspringen“ spult dorthin. Ein Hotcue setzt auch einen pausierten Titel fort. Mit „Position und Marke vorlesen“ hören Sie Position und Restzeit. „Schleife“ wiederholt ab dieser Stelle 4, 8, 16 oder 32 Takte im Viervierteltakt. Dazu muss das Tempo bekannt sein. Erneut drücken beendet die Schleife.
+
+Wählen Sie zuerst den Ausgang. Schalten Sie das Mikrofon am PC vor der Wiedergabe ein. Die Stimme geht auch an verbundene Netzwerklautsprecher. Verwenden Sie Kopfhörer gegen Rückkopplungen. Nur mit „Meine Stimme mit aufnehmen“ gelangt sie in die Aufnahme. Bei einem Verbindungsverlust versucht das Programm bis zu dreimal, den eigenen Stream wiederherzustellen. Die M3U8-Liste enthält lokale Dateien. Alle Titel und das Zeitprotokoll können Sie separat als Text speichern.
+
 #### Webserver und Netzwerk → DJ-Mischpult → DJ-Sets, Titelvorschlag und Lautstärkeausgleich
 
 Tempo und Takt analysieren → Lautstärke analysierter lokaler Titel angleichen
@@ -728,7 +736,9 @@ Wählen Sie für einen lokalen Film über Umschalt+F10 „AV2-Test“. Mit Tab e
 
 ### H.266 und AV2-Test
 
-Für H.266 brauchen Sie FFmpeg mit libvvenc. Als Alternative zur normalen Installation können Sie ffmpeg.exe und ffprobe.exe aus derselben vollständigen Ausgabe in den Unterordner tools/ffmpeg-full des Datenordners legen. Das MediaCenter verwendet dieses Paar nur für H.266. Für „AV2-Test“ benötigen Sie avmenc.exe und avmdec.exe unter tools/avm. Verwenden Sie nur vertrauenswürdige Programme. Wählen Sie unter Lokale Medien ein einzelnes Video aus und drücken Sie Umschalt+F10. „AV2-Test“ erstellt nach Bestätigung eine stumme IVF-Probe neben dem Original und prüft das Ergebnis. Die Probe dauert höchstens eine Sekunde und lässt sich im MediaCenter nicht abspielen.
+Für lokale Dateien prüft F2 die Ton- und Bildspuren. Bei H.266 wechselt das MediaCenter automatisch zu einem kompatiblen mpv. FFmpeg Full und FFprobe sind jetzt Standard. Damit können Sie H.266 mit libvvenc exportieren. Ihre eigene Programmauswahl bleibt erhalten.
+
+Für „AV2-Test“ unter Lokale Medien → Umschalt+F10 wählen Sie im Codec-Dialog einen vertrauenswürdigen Ordner mit avmenc.exe und avmdec.exe (Windows x64). Vergleichen Sie beide Prüfsummen mit der Quelle. Der Test erzeugt 1, 2, 4 oder 8 Sekunden stummes IVF-Video und auf Wunsch eine abspielbare FFV1-Prüfkopie mit Ton. Für den Test brauchen Sie Pro. Öffnen Sie den IVF-Testclip unter „Lokale Medien“. Das MediaCenter verwendet die AV2-Werkzeuge und FFmpeg für eine vorübergehende Wiedergabekopie. Das Original bleibt unverändert. Für Ton öffnen Sie die separate MKV-Prüfkopie.
 
 [Zum Inhalt](#inhalt)
 

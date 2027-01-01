@@ -1,4 +1,4 @@
-# MediaCenter · Handleiding · Windows 2.76.3
+# MediaCenter · Handleiding · Windows 2.76.4
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md)
 
@@ -399,6 +399,14 @@ Zoek uitgangen voor de start. Kies aparte uitgangen voor hoofdtelefoon en luidsp
 
 Bij een vast ritme schat de mixer tempo en inzet. Overvloeien kan ook bij een onzeker ritme of meer dan 16 procent verschil.
 
+#### Golfvorm en markeringen
+
+Laad met Ctrl+1 of Ctrl+2. Analyseer lokale nummers voor golfvorm en markeringen. Stilte overslaan werkt bij opnieuw laden. Een eigen startpunt heeft voorrang. Servermuziek toont de positie.
+
+Kies Cue of een van vier Hotcues. Stel de huidige positie in en spring ernaar terug. Een Hotcue hervat ook na pauze. Laat positie en resterende tijd voorlezen. Bij bekend tempo herhaalt de lus 4, 8, 16 of 32 maten in vierkwartsmaat. Druk opnieuw om te stoppen.
+
+Kies de uitgang en activeer voor het afspelen de microfoon op de pc. Ook netwerkluidsprekers ontvangen de stem. Gebruik een hoofdtelefoon. Schakel stemopname apart in. Bij uitval zijn er drie pogingen om de eigen stream te herstellen. Exporteer lokale bestanden als M3U8 en titels en tijdlogboek als tekst.
+
 #### Webserver en netwerk → DJ-mengpaneel → DJ-sets, tracksuggestie en volumenormalisatie
 
 Tempo en ritme analyseren → Volume van geanalyseerde lokale nummers gelijkmaken
@@ -707,7 +715,9 @@ Druk bij een lokale video op Shift+F10 en kies de AV2-test. Kies met Tab duur, r
 
 ### H.266 en AV2-test
 
-H.266 vereist FFmpeg met libvvenc. Plaats eventueel ffmpeg.exe en ffprobe.exe uit dezelfde volledige versie in tools/ffmpeg-full in de gegevensmap. Deze worden alleen voor H.266 gebruikt. De AV2-test vereist avmenc.exe en avmdec.exe in tools/avm. Gebruik alleen betrouwbare programma’s. Kies één lokale video, druk op Shift+F10 en bevestig de AV2-test. Er wordt een stil IVF-fragment naast het origineel gemaakt en gecontroleerd. Het duurt hoogstens één seconde en is niet afspeelbaar in MediaCenter.
+Met F2 controleert u de sporen van een lokaal bestand. Lokale H.266-video’s gebruiken automatisch een geschikte versie van mpv. FFmpeg Full en FFprobe zijn nu standaard en maken H.266-export met libvvenc mogelijk. Uw eigen programmakeuze blijft behouden.
+
+Kies voor de AV2-test in Pro een betrouwbare map met avmenc.exe en avmdec.exe (Windows x64). Controleer beide hashes. Met Shift+F10 bij lokale media maakt u 1, 2, 4 of 8 seconden stil IVF-beeld en optioneel een afspeelbare FFV1-kopie met geluid. Open de IVF-testclip bij Lokale media. MediaCenter gebruikt de AV2-tools en FFmpeg om een tijdelijke afspeelkopie te maken. Het origineel blijft ongewijzigd. Open voor geluid de aparte MKV-kopie.
 
 [Terug naar de inhoud](#inhoud)
 

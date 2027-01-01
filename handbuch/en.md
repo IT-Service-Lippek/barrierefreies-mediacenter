@@ -1,4 +1,4 @@
-# MediaCenter · User manual · Windows 2.76.3
+# MediaCenter · User manual · Windows 2.76.4
 
 [Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -408,6 +408,14 @@ Find outputs before starting. Select separate main and headphone outputs for pre
 
 On a steady beat the mixer estimates timing and tempo. A normal fade works even with an unclear beat or speed changes over 16 percent.
 
+#### Waveform and cue points
+
+Load a track with Ctrl+1 or Ctrl+2. Analyse local tracks first. The waveform shows position and markers. Silence skipping applies on the next load. A manual start point has priority. Server tracks show a position bar.
+
+Choose Cue or one of four hotcues. Set saves the current point for this track. Jump seeks to it. A hotcue also resumes paused playback. Read position and cue reports elapsed and remaining time. Loop repeats 4, 8, 16 or 32 bars in 4/4 from this point if tempo is known. Press again to exit.
+
+Choose the output, then turn on the microphone on the PC before playback. Network speakers receive voice too. Use headphones to prevent feedback. Enable voice recording separately. If disconnected, MediaCenter retries its own stream up to three times. Export local files as M3U8 and save all titles and the mix timeline as separate text files.
+
 #### Web server and network → DJ mixer → DJ sets, track suggestion and volume levelling
 
 Analyse tempo and beat → Match volume of analysed local tracks
@@ -720,7 +728,9 @@ For a local video, press Shift+F10 and choose AV2 test. Tab through duration, re
 
 ### H.266 and AV2 test
 
-H.266 requires FFmpeg with libvvenc. Optionally put ffmpeg.exe and ffprobe.exe from the same full build in tools/ffmpeg-full in the data folder. This pair is used only for H.266. The AV2 test requires avmenc.exe and avmdec.exe under tools/avm. Use trusted tools only. Select one video in Local media, press Shift+F10 and confirm AV2 test. It writes and checks a silent IVF sample next to the original. It lasts up to one second and cannot be played in MediaCenter.
+Press F2 to check the tracks of a local file. Local H.266 videos automatically use compatible mpv. FFmpeg Full and FFprobe are now the default, enabling H.266 export with libvvenc. Your own tool selection is preserved.
+
+For the Pro AV2 test select a trusted folder with avmenc.exe and avmdec.exe (Windows x64) in the codec dialog. Check both hashes. In Local media press Shift+F10. Choose 1, 2, 4 or 8 seconds of silent IVF and optionally a playable FFV1 copy with audio. Open the IVF sample in Local media. MediaCenter uses the AV2 tools and FFmpeg to make a temporary playback copy. The original stays unchanged. For audio, open the separate MKV copy.
 
 [Back to contents](#contents)
 

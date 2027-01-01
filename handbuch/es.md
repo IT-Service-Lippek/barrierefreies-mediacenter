@@ -1,4 +1,4 @@
-# MediaCenter · Manual · Windows 2.76.3
+# MediaCenter · Manual · Windows 2.76.4
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · **Español** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -399,6 +399,14 @@ Busca salidas antes de empezar. Usa salidas separadas para auriculares y altavoz
 
 El mezclador estima el tempo y el ritmo estable. Con ritmo incierto o diferencias superiores al 16 % sigue disponible el fundido.
 
+#### Forma de onda y marcas
+
+Cargue un tema con Ctrl+1 o Ctrl+2. Analice los temas locales para ver la onda y las marcas. El silencio se omite al volver a cargar. El inicio manual tiene prioridad. Las pistas del servidor muestran la posición.
+
+Elija Cue o uno de cuatro Hotcues. Marque el punto actual y use Saltar para volver. Un Hotcue también reanuda la pausa. Puede oír la posición y el tiempo restante. Con tempo conocido active un bucle de 4, 8, 16 o 32 compases de 4 tiempos. Pulse de nuevo para salir.
+
+Elija la salida y active el micrófono en el PC antes de reproducir. La voz llega también a los altavoces de red. Use auriculares. Active la grabación de voz por separado. Hay tres intentos de reconexión al flujo propio. Exporte archivos locales en M3U8 y títulos y tiempos como texto.
+
 #### Servidor web y red → Mezclador DJ → Sets de DJ, sugerencia y ajuste de volumen
 
 Analizar tempo y ritmo → Igualar el volumen de las pistas locales analizadas
@@ -707,7 +715,9 @@ En un vídeo local, pulse Mayús+F10 y elija la prueba AV2. Use Tab para elegir 
 
 ### H.266 y prueba AV2
 
-H.266 requiere FFmpeg con libvvenc. Puede poner ffmpeg.exe y ffprobe.exe de la misma versión completa en tools/ffmpeg-full en la carpeta de datos. Solo se usarán para H.266. La prueba AV2 requiere avmenc.exe y avmdec.exe en tools/avm. Use solo programas de confianza. Seleccione un vídeo local, pulse Mayús+F10 y confirme la prueba AV2. Se crea y verifica una muestra IVF sin sonido junto al original. Dura como máximo un segundo y no se puede reproducir en MediaCenter.
+F2 comprueba las pistas de archivos locales. Los vídeos H.266 locales usan automáticamente un mpv compatible. FFmpeg Full y FFprobe se usan de forma predeterminada y permiten exportar H.266 con libvvenc. Se mantiene la selección manual de programas.
+
+Para la prueba AV2 Pro seleccione una carpeta fiable con avmenc.exe y avmdec.exe (Windows x64). Verifique las sumas. En medios locales, Mayús+F10 genera 1, 2, 4 u 8 segundos de IVF sin sonido y una copia FFV1 con audio opcional. Abra el clip IVF en Medios locales. MediaCenter usa las herramientas AV2 y FFmpeg para crear una copia temporal de reproducción. El original se conserva. Para escuchar el sonido, abra la copia MKV independiente.
 
 [Volver al índice](#índice)
 
