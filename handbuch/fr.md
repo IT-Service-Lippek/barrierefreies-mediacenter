@@ -1,4 +1,4 @@
-# MediaCenter · Manuel · Windows 2.76.4
+# MediaCenter · Manuel · Windows 2.76.5
 
 [Deutsch](de.md) · [English](en.md) · **Français** · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -166,6 +166,20 @@ Appuyez sur F2 et sélectionnez « Microsoft Edge WebView2 » pour consulter son
 ### Mises à jour des outils
 
 Dans Paramètres → Mises à jour, choisissez un intervalle de 1 à 365 jours, 7 par défaut. Vous pouvez aussi vérifier à chaque démarrage et après une mise à jour de MediaCenter. Choisissez la confirmation, l’installation automatique, la notification seule ou l’installation automatique uniquement après une mise à jour de MediaCenter. Plus tard ou Échap reporte l’installation. Reprenez-la dans la fenêtre des versions et de la progression. Les outils absents, les fichiers gérés manuellement et le programme d’installation de VLC sont exclus de l’automatisation. La lecture de la progression indique les versions détectées à la fin.
+
+### Filtrer les contrôles · Photos par description IA
+
+Appuyez sur F2 puis Maj+Tab pour filtrer les diagnostics par problèmes ou changements depuis le dernier contrôle complet. Le rapport des mises à jour indique les versions et l’espace disque. Après une mise à jour locale, la version précédente sauvegardée peut être restaurée si les fichiers sont intacts.
+
+#### Pro · Longueur de la description IA
+
+Dans Photos, utilisez Ctrl+Maj+P pour régler la longueur et la reconnaissance de texte. L’IA locale utilise la langue de l’application et peut se tromper. Maj+F10 permet de décrire une zone ou de créer des suggestions pour la vue ou la collection dans les tâches photo. Le temps restant est estimé après la première photo. Comparez les textes et choisissez pour chaque photo. Échap reporte la décision.
+
+#### Photos par description IA
+
+Recherchez dans les descriptions enregistrées des photos chargées sur le PC. Tous les mots sont requis.
+
+Sur le réseau local, #photos affiche les noms et descriptions enregistrées avec le texte ajouté. L’administration doit autoriser la recherche pour les autres membres ou leurs groupes.
 
 ### Programmes complémentaires manquants
 

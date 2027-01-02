@@ -1,4 +1,4 @@
-# MediaCenter · Handbuch · Windows 2.76.4
+# MediaCenter · Handbuch · Windows 2.76.5
 
 **Deutsch** · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -175,6 +175,20 @@ Drücken Sie F2 und wählen Sie in der Ergebnisliste „Microsoft Edge WebView2�
 ### Updates für Zusatzprogramme
 
 Unter Einstellungen → Updates → Zusatzprogramme wählen Sie den Prüfabstand von 1 bis 365 Tagen. Voreingestellt sind 7 Tage. Sie können zusätzlich bei jedem Start und nach MediaCenter-Updates prüfen lassen. Wählen Sie, ob das MediaCenter vor der Installation fragt, automatisch aktualisiert, nur benachrichtigt oder nur nach MediaCenter-Updates automatisch installiert. Mit „Später“ oder Esc verschieben Sie die Installation. Unter „Versionen, Aktualisierungen und Fortschritt anzeigen“ können Sie sie später starten. Fehlende Programme, manuell verwaltete Dateien und das VLC-Setup bleiben von der Automatik ausgenommen. „Fortschritt vorlesen“ nennt nach Abschluss die ermittelten Versionen.
+
+### Diagnose filtern · Fotos nach KI-Beschreibung
+
+Öffnen Sie die Diagnose mit F2. Mit Umschalt+Tab kommen Sie zum Filter. Wählen Sie Fehler und Warnungen oder die Änderungen seit dem letzten vollständigen Durchlauf. Unter „Updatebericht der Zusatzprogramme“ finden Sie die Versionen und den Speicherplatz. Nach einem lokalen Update können Sie die Vorversion wiederherstellen, sofern sie gesichert wurde und die Dateien unverändert sind.
+
+#### Pro · Länge der KI-Beschreibung
+
+Öffnen Sie in Fotos mit Strg+Umschalt+P die Fotoansagen. Wählen Sie die Länge und bei Bedarf die Texterkennung. Die lokale KI verwendet die Programmsprache und kann sich irren. Über Umschalt+F10 beschreiben Sie einen Bildausschnitt. Unter „Fotoaufgaben“ erstellen Sie neue Vorschläge für die Auswahl oder die Sammlung. Nach dem ersten Bild erscheint die geschätzte Restzeit. Vergleichen Sie die Texte und entscheiden Sie für jedes Foto. Esc lässt die Entscheidung offen.
+
+#### Fotos nach KI-Beschreibung
+
+Durchsucht gespeicherte Beschreibungen der am PC geladenen Fotos. Alle Suchwörter müssen vorkommen.
+
+Im Heimnetz finden Sie die Suche unter #photos. Sie zeigt Dateinamen und gespeicherte Beschreibungen einschließlich angehängter Texte. Die Administration muss diese Suche für weitere Mitglieder oder deren Gruppen eigens freigeben.
 
 ### Fehlende Zusatzprogramme
 

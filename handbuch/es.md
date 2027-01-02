@@ -1,4 +1,4 @@
-# MediaCenter · Manual · Windows 2.76.4
+# MediaCenter · Manual · Windows 2.76.5
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · **Español** · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -166,6 +166,20 @@ Pulse F2 y seleccione «Microsoft Edge WebView2» para ver el estado y la versi�
 ### Actualizaciones de herramientas
 
 En Ajustes → Actualizaciones elija entre 1 y 365 días. El valor inicial es de 7 días. También puede comprobar al iniciar y tras actualizar MediaCenter. Elija si se pregunta antes de instalar, se instala automáticamente, solo se avisa o se instala automáticamente solo tras actualizar MediaCenter. Más tarde o Esc pospone la instalación. Retómela en el diálogo de versiones y progreso. Las herramientas ausentes, los archivos gestionados manualmente y el instalador de VLC quedan fuera de la instalación automática. Al finalizar, la lectura del progreso indica las versiones detectadas.
+
+### Filtrar comprobaciones · Fotos por descripción de IA
+
+Pulse F2 y luego Mayús+Tab para filtrar los problemas o cambios desde la última comprobación completa. El informe de actualizaciones muestra versiones y espacio en disco. Tras una actualización local puede restaurar una versión anterior guardada si los archivos no han cambiado.
+
+#### Pro · Longitud de la descripción de IA
+
+En Fotos, pulse Ctrl+Mayús+P para ajustar longitud y reconocimiento de texto. La IA local usa el idioma del programa y puede equivocarse. Con Mayús+F10 describa una zona o cree propuestas para la vista o colección en las tareas de fotos. Tras la primera foto verá el tiempo restante estimado. Compare los textos y elija para cada foto. Esc aplaza la decisión.
+
+#### Fotos por descripción de IA
+
+Busca en las descripciones guardadas de las fotos cargadas en el PC. Deben aparecer todas las palabras.
+
+En la red local, #photos muestra nombres y descripciones guardadas con el texto añadido. La administración debe autorizar la búsqueda para otros miembros o grupos.
 
 ### Programas adicionales ausentes
 

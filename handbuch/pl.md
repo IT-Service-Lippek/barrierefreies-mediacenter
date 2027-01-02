@@ -1,4 +1,4 @@
-# MediaCenter · Podręcznik · Windows 2.76.4
+# MediaCenter · Podręcznik · Windows 2.76.5
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · **Polski**
 
@@ -166,6 +166,20 @@ Naciśnij F2 i wybierz „Microsoft Edge WebView2”, aby sprawdzić stan i wers
 ### Aktualizacje programów dodatkowych
 
 W ustawieniach aktualizacji wybierz odstęp od 1 do 365 dni. Domyślnie jest to 7 dni. Możesz też sprawdzać przy każdym uruchomieniu i po aktualizacji MediaCenter. Wybierz pytanie przed instalacją, automatyczną instalację, same powiadomienia lub instalację automatyczną tylko po aktualizacji MediaCenter. Później lub Esc odkłada instalację. Uruchom ją później w oknie wersji i postępu. Automatyczna instalacja pomija brakujące programy, pliki zarządzane ręcznie i instalator VLC. Po zakończeniu odczyt postępu podaje wykryte wersje.
+
+### Filtruj wyniki · Zdjęcia według opisu AI
+
+Naciśnij F2, a potem Shift+Tab, aby wyświetlić problemy lub zmiany od ostatniej pełnej kontroli. Raport aktualizacji pokazuje wersje i zajęte miejsce. Po lokalnej aktualizacji możesz przywrócić zapisaną poprzednią wersję, jeśli pliki nie zostały zmienione.
+
+#### Pro · Długość opisu AI
+
+W Zdjęciach naciśnij Ctrl+Shift+P, aby ustawić długość i rozpoznawanie tekstu. Lokalna AI korzysta z języka programu i może się mylić. Shift+F10 pozwala opisać fragment lub utworzyć propozycje dla widoku albo kolekcji w zadaniach zdjęć. Po pierwszym zdjęciu pojawi się szacowany czas. Porównaj i wybierz opis dla każdego zdjęcia. Esc odkłada decyzję.
+
+#### Zdjęcia według opisu AI
+
+Szukaj w zapisanych opisach zdjęć wczytanych na komputerze. Wymagane są wszystkie słowa.
+
+W sieci domowej #photos pokazuje nazwy i zapisane opisy z dołączonym tekstem. Administrator musi osobno przyznać dostęp pozostałym członkom lub grupom.
 
 ### Brakujące programy dodatkowe
 

@@ -1,4 +1,4 @@
-# MediaCenter · Manuale · Windows 2.76.4
+# MediaCenter · Manuale · Windows 2.76.5
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · **Italiano** · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -166,6 +166,20 @@ Premere F2 e selezionare «Microsoft Edge WebView2» per lo stato e la versione.
 ### Aggiornamenti degli strumenti
 
 In Impostazioni → Aggiornamenti scegli un intervallo da 1 a 365 giorni. Il valore predefinito è 7 giorni. Puoi controllare anche a ogni avvio e dopo gli aggiornamenti di MediaCenter. Puoi scegliere la conferma, l’installazione automatica, le sole notifiche o l’installazione automatica solo dopo gli aggiornamenti di MediaCenter. Più tardi o Esc rimanda l’installazione. Riprendila nella finestra delle versioni e dello stato di avanzamento. Sono esclusi gli strumenti mancanti, i file gestiti manualmente e il programma di installazione di VLC. Al termine la lettura dello stato indica le versioni rilevate.
+
+### Filtra controlli · Foto per descrizione IA
+
+Premi F2 e poi Maiusc+Tab per filtrare errori e avvisi o modifiche dall’ultimo controllo completo. Il rapporto degli aggiornamenti mostra versioni e spazio su disco. Dopo un aggiornamento locale puoi ripristinare la versione precedente salvata se i file sono intatti.
+
+#### Pro · Lunghezza descrizione IA
+
+In Foto premi Ctrl+Maiusc+P per impostare lunghezza e riconoscimento del testo. L’IA locale usa la lingua del programma e può sbagliare. Con Maiusc+F10 descrivi una zona o crea proposte per la vista o raccolta nelle attività foto. Il tempo residuo viene stimato dopo la prima foto. Confronta e scegli per ogni foto. Esc rinvia la decisione.
+
+#### Foto per descrizione IA
+
+Cerca nelle descrizioni salvate delle foto caricate sul PC. Sono richieste tutte le parole.
+
+Nella rete locale #photos mostra nomi e descrizioni salvate con il testo aggiunto. L’amministratore deve abilitare la ricerca per altri membri o gruppi.
 
 ### Programmi aggiuntivi mancanti
 

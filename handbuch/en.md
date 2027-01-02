@@ -1,4 +1,4 @@
-# MediaCenter · User manual · Windows 2.76.4
+# MediaCenter · User manual · Windows 2.76.5
 
 [Deutsch](de.md) · **English** · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md)
 
@@ -171,6 +171,20 @@ Press F2 and select “Microsoft Edge WebView2” in the results for the status 
 ### Tool updates
 
 In Settings → Updates → Additional tools, choose an interval of 1 to 365 days. The default is 7 days. You can also check at each launch and after a MediaCenter update. Choose whether to ask before installing, install automatically, notify only or install automatically only after MediaCenter updates. Choose Later or press Esc to postpone. Open the versions, updates and progress dialog to install later. Missing tools, manually managed files and VLC setup are excluded from automatic installation. Read progress announces the detected versions when finished.
+
+### Filter checks · Photos by AI description
+
+Press F2, then Shift+Tab to filter diagnostics by issues or changes since the last complete check. Open the component update report for versions and disk space. After a local update you can restore a saved previous version if its files are unchanged.
+
+#### Pro · AI description length
+
+In Photos press Ctrl+Shift+P to set length and optional text recognition. Local AI uses the app language and can make mistakes. Press Shift+F10 for a crop or use Photo tasks to regenerate suggestions for the current view or collection. Remaining time is estimated after the first photo. Compare texts and choose for each photo. Esc defers your decision.
+
+#### Photos by AI description
+
+Search saved descriptions of photos loaded on the PC. All search words must match.
+
+Use #photos on the home network to search by description. Results show file names, saved descriptions and any appended text. An administrator must grant photo search separately to other members or their groups.
 
 ### Missing auxiliary programs
 

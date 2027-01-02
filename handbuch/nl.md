@@ -1,4 +1,4 @@
-# MediaCenter · Handleiding · Windows 2.76.4
+# MediaCenter · Handleiding · Windows 2.76.5
 
 [Deutsch](de.md) · [English](en.md) · [Français](fr.md) · [Español](es.md) · [Italiano](it.md) · **Nederlands** · [Polski](pl.md)
 
@@ -166,6 +166,20 @@ Druk op F2 en selecteer ‘Microsoft Edge WebView2’ voor de status en versie. 
 ### Updates voor hulpprogramma’s
 
 Kies bij Instellingen → Updates een periode van 1 tot 365 dagen. Standaard is dit 7 dagen. Controleer desgewenst ook bij elke start en na MediaCenter-updates. Kies voor eerst vragen, automatisch installeren, alleen melden of alleen automatisch installeren na een MediaCenter-update. Kies Later of druk op Esc om uit te stellen. Start de installatie later in het venster voor versies en voortgang. Ontbrekende programma’s, handmatig beheerde bestanden en het VLC-installatieprogramma zijn uitgesloten van de automatische installatie. Na afloop leest de voortgangsfunctie de gevonden versies voor.
+
+### Controles filteren · Foto’s op AI-beschrijving
+
+Druk op F2 en dan Shift+Tab om problemen of wijzigingen sinds de vorige volledige controle te zien. Het updaterapport toont versies en schijfruimte. Na een lokale update kunt u de vorige opgeslagen versie herstellen als de bestanden ongewijzigd zijn.
+
+#### Pro · Lengte AI-beschrijving
+
+Druk in Foto’s op Ctrl+Shift+P voor de lengte en tekstherkenning. De lokale AI gebruikt de programmataal en kan fouten maken. Gebruik Shift+F10 voor een uitsnede of maak bij fototaken voorstellen voor de huidige weergave of verzameling. Na de eerste foto wordt de resterende tijd geschat. Vergelijk en kies per foto. Esc stelt de keuze uit.
+
+#### Foto’s op AI-beschrijving
+
+Zoek in opgeslagen beschrijvingen van foto’s geladen op de pc. Alle woorden moeten voorkomen.
+
+Op het thuisnetwerk toont #photos bestandsnamen en opgeslagen beschrijvingen inclusief toegevoegde tekst. De beheerder moet deze zoekfunctie apart delen met andere leden of groepen.
 
 ### Ontbrekende hulpprogramma’s
 
